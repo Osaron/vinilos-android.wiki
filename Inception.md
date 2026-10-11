@@ -138,11 +138,47 @@ Para el MVP se seleccionaron 8 historias de usuario del listado proporcionado pa
 
 ## 3. Listado de tareas
 
-*(Pendiente: tareas de diseño, implementación, integración y pruebas por HU, con su sprint (milestone) y responsable.)*
+Las historias de usuario fueron descompuestas en tareas que cubren diseño, implementación, integración y pruebas. Estas tareas servirán como base para la creación y asignación de Issues en GitHub.
 
 | Tarea | HU | Sprint | Responsable | Issue |
 |---|---|---|---|---|
-| | | | | |
+| Diseñar interfaz del catálogo de álbumes | HU01 | Sprint 1 | Por asignar | Pendiente |
+| Implementar consumo del servicio de álbumes | HU01 | Sprint 1 | Por asignar | Pendiente |
+| Implementar visualización del catálogo de álbumes | HU01 | Sprint 1 | Por asignar | Pendiente |
+| Implementar pruebas de HU01 | HU01 | Sprint 1 | Por asignar | Pendiente |
+| Diseñar interfaz del detalle de álbum | HU02 | Sprint 1 | Por asignar | Pendiente |
+| Implementar consulta del detalle de álbum | HU02 | Sprint 1 | Por asignar | Pendiente |
+| Implementar navegación catálogo → detalle | HU02 | Sprint 1 | Por asignar | Pendiente |
+| Implementar pruebas de HU02 | HU02 | Sprint 1 | Por asignar | Pendiente |
+| Diseñar interfaz del listado de artistas | HU03 | Sprint 2 | Por asignar | Pendiente |
+| Implementar consumo del servicio de artistas | HU03 | Sprint 2 | Por asignar | Pendiente |
+| Implementar visualización del listado de artistas | HU03 | Sprint 2 | Por asignar | Pendiente |
+| Implementar pruebas de HU03 | HU03 | Sprint 2 | Por asignar | Pendiente |
+| Diseñar interfaz del detalle de artista | HU04 | Sprint 2 | Por asignar | Pendiente |
+| Implementar consulta del detalle de artista | HU04 | Sprint 2 | Por asignar | Pendiente |
+| Implementar navegación listado → detalle de artista | HU04 | Sprint 2 | Por asignar | Pendiente |
+| Implementar pruebas de HU04 | HU04 | Sprint 2 | Por asignar | Pendiente |
+| Diseñar formulario de creación de álbum | HU07 | Sprint 2 | Por asignar | Pendiente |
+| Implementar validaciones del formulario de álbum | HU07 | Sprint 2 | Por asignar | Pendiente |
+| Implementar consumo del servicio para crear álbum | HU07 | Sprint 2 | Por asignar | Pendiente |
+| Implementar manejo de éxito y error de creación | HU07 | Sprint 2 | Por asignar | Pendiente |
+| Implementar pruebas de HU07 | HU07 | Sprint 2 | Por asignar | Pendiente |
+| Diseñar interfaz del listado de coleccionistas | HU05 | Sprint 3 | Por asignar | Pendiente |
+| Implementar consumo del servicio de coleccionistas | HU05 | Sprint 3 | Por asignar | Pendiente |
+| Implementar visualización del listado de coleccionistas | HU05 | Sprint 3 | Por asignar | Pendiente |
+| Implementar pruebas de HU05 | HU05 | Sprint 3 | Por asignar | Pendiente |
+| Diseñar interfaz del detalle de coleccionista | HU06 | Sprint 3 | Por asignar | Pendiente |
+| Implementar consulta del detalle de coleccionista | HU06 | Sprint 3 | Por asignar | Pendiente |
+| Implementar navegación listado → detalle de coleccionista | HU06 | Sprint 3 | Por asignar | Pendiente |
+| Implementar pruebas de HU06 | HU06 | Sprint 3 | Por asignar | Pendiente |
+| Diseñar interfaz para asociar tracks a un álbum | HU08 | Sprint 3 | Por asignar | Pendiente |
+| Implementar selección del álbum | HU08 | Sprint 3 | Por asignar | Pendiente |
+| Implementar formulario y validaciones del track | HU08 | Sprint 3 | Por asignar | Pendiente |
+| Implementar consumo del servicio para asociar track | HU08 | Sprint 3 | Por asignar | Pendiente |
+| Implementar manejo de éxito y error | HU08 | Sprint 3 | Por asignar | Pendiente |
+| Implementar pruebas de HU08 | HU08 | Sprint 3 | Por asignar | Pendiente |
+
+> Los responsables y enlaces a Issues se actualizarán una vez se realice la distribución de trabajo en el equipo y se creen los Issues correspondientes en GitHub.
 
 ## 4. Plan por sprint
 
