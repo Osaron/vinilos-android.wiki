@@ -182,11 +182,23 @@ Las historias de usuario fueron descompuestas en tareas que cubren diseño, impl
 
 ## 4. Plan por sprint
 
-| Sprint | Fechas | Historias de usuario |
-|---|---|---|
-| Sprint 1 | _ | _ |
-| Sprint 2 | _ | _ |
-| Sprint 3 | _ | _ |
+## 4. Plan por sprint
+
+La distribución busca entregar funcionalidades de forma incremental, cumpliendo la restricción de contar con al menos 5 historias de usuario acumuladas al finalizar el Sprint 2 y las 8 historias del MVP al finalizar el Sprint 3.
+
+| Sprint | Historias de usuario | Cantidad | SP estimados |
+|---|---|---:|---:|
+| Sprint 1 | HU01 – Consultar catálogo de álbumes; HU02 – Consultar información detallada de un álbum | 2 | 6 |
+| Sprint 2 | HU03 – Consultar listado de artistas; HU04 – Consultar información detallada de un artista; HU07 – Crear un álbum | 3 | 11 |
+| Sprint 3 | HU05 – Consultar listado de coleccionistas; HU06 – Consultar información detallada de un coleccionista; HU08 – Asociar tracks con un álbum | 3 | 11 |
+
+### Justificación de la distribución
+
+El **Sprint 1** establece el flujo base de consulta catálogo → detalle y permite validar tempranamente la integración de la aplicación Android con el backend.
+
+El **Sprint 2** reutiliza el patrón de consulta listado → detalle para artistas e incorpora la primera funcionalidad de escritura mediante la creación de álbumes. Al finalizar este sprint se tendrán 5 historias de usuario acumuladas.
+
+El **Sprint 3** completa las funcionalidades de consulta de coleccionistas e incorpora la asociación de tracks a álbumes. Al finalizar este sprint se completan las 8 historias de usuario seleccionadas para el MVP.
 
 ## 5. Diseño UX/UI
 
