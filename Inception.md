@@ -7,7 +7,6 @@
 - Franja de reunión obligatoria de los lunes y reglas de trabajo: ver [[Reglas de trabajo y contrato|Reglas de trabajo y contrato]].
 - Evidencia de las reuniones: ver [[Actas de reunión|Actas de reunión]].
 
-## 2. Backlog de producto
 
 ## 2. Backlog de producto
 
@@ -179,8 +178,6 @@ Las historias de usuario fueron descompuestas en tareas que cubren diseño, impl
 | Implementar pruebas de HU08 | HU08 | Sprint 3 | Por asignar | Pendiente |
 
 > Los responsables y enlaces a Issues se actualizarán una vez se realice la distribución de trabajo en el equipo y se creen los Issues correspondientes en GitHub.
-
-## 4. Plan por sprint
 
 ## 4. Plan por sprint
 
