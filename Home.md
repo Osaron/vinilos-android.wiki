@@ -28,5 +28,5 @@ Wiki del proyecto **Vinilos móvil**, desarrollado por el **ChatGP Team** para *
 ## Enlaces
 
 - Tablero del proyecto: *(pendiente)*
-- Prototipo UX/UI (Figma): *(pendiente)*
+- Prototipo UX/UI (Figma): *([pendiente](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=0-1&p=f))*
 - API backend: [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)
