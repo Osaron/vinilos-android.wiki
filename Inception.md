@@ -1,3 +1,4 @@
+
 # Inception (Sprint 0) – Semanas 1 y 2
 
 **Objetivos:** (i) planear los sprints de desarrollo y (ii) tener una versión inicial del diseño UX/UI de la app.
@@ -6,7 +7,6 @@
 
 - Franja de reunión obligatoria de los lunes y reglas de trabajo: ver [[Reglas de trabajo y contrato|Reglas de trabajo y contrato]].
 - Evidencia de las reuniones: ver [[Actas de reunión|Actas de reunión]].
-
 
 ## 2. Backlog de producto
 
@@ -130,54 +130,52 @@ Para el MVP se seleccionaron 8 historias de usuario del listado proporcionado pa
 - La aplicación debe enviar la información al backend.
 - El usuario debe recibir confirmación cuando el track sea asociado correctamente al álbum.
 
-
 **Estimación inicial:** 5 SP  
-
 **Sprint:** Sprint 3
 
 ## 3. Listado de tareas
 
-Las historias de usuario fueron descompuestas en tareas que cubren diseño, implementación, integración y pruebas. Estas tareas servirán como base para la creación y asignación de Issues en GitHub.
+Las historias de usuario fueron descompuestas en tareas que cubren diseño, implementación, integración y pruebas. Los 35 Issues fueron creados en GitHub y asignados a los integrantes del equipo.
 
 | Tarea | HU | Sprint | Responsable | Issue |
 |---|---|---|---|---|
-| Diseñar interfaz del catálogo de álbumes | HU01 | Sprint 1 | Por asignar | Pendiente |
-| Implementar consumo del servicio de álbumes | HU01 | Sprint 1 | Por asignar | Pendiente |
-| Implementar visualización del catálogo de álbumes | HU01 | Sprint 1 | Por asignar | Pendiente |
-| Implementar pruebas de HU01 | HU01 | Sprint 1 | Por asignar | Pendiente |
-| Diseñar interfaz del detalle de álbum | HU02 | Sprint 1 | Por asignar | Pendiente |
-| Implementar consulta del detalle de álbum | HU02 | Sprint 1 | Por asignar | Pendiente |
-| Implementar navegación catálogo → detalle | HU02 | Sprint 1 | Por asignar | Pendiente |
-| Implementar pruebas de HU02 | HU02 | Sprint 1 | Por asignar | Pendiente |
-| Diseñar interfaz del listado de artistas | HU03 | Sprint 2 | Por asignar | Pendiente |
-| Implementar consumo del servicio de artistas | HU03 | Sprint 2 | Por asignar | Pendiente |
-| Implementar visualización del listado de artistas | HU03 | Sprint 2 | Por asignar | Pendiente |
-| Implementar pruebas de HU03 | HU03 | Sprint 2 | Por asignar | Pendiente |
-| Diseñar interfaz del detalle de artista | HU04 | Sprint 2 | Por asignar | Pendiente |
-| Implementar consulta del detalle de artista | HU04 | Sprint 2 | Por asignar | Pendiente |
-| Implementar navegación listado → detalle de artista | HU04 | Sprint 2 | Por asignar | Pendiente |
-| Implementar pruebas de HU04 | HU04 | Sprint 2 | Por asignar | Pendiente |
-| Diseñar formulario de creación de álbum | HU07 | Sprint 2 | Por asignar | Pendiente |
-| Implementar validaciones del formulario de álbum | HU07 | Sprint 2 | Por asignar | Pendiente |
-| Implementar consumo del servicio para crear álbum | HU07 | Sprint 2 | Por asignar | Pendiente |
-| Implementar manejo de éxito y error de creación | HU07 | Sprint 2 | Por asignar | Pendiente |
-| Implementar pruebas de HU07 | HU07 | Sprint 2 | Por asignar | Pendiente |
-| Diseñar interfaz del listado de coleccionistas | HU05 | Sprint 3 | Por asignar | Pendiente |
-| Implementar consumo del servicio de coleccionistas | HU05 | Sprint 3 | Por asignar | Pendiente |
-| Implementar visualización del listado de coleccionistas | HU05 | Sprint 3 | Por asignar | Pendiente |
-| Implementar pruebas de HU05 | HU05 | Sprint 3 | Por asignar | Pendiente |
-| Diseñar interfaz del detalle de coleccionista | HU06 | Sprint 3 | Por asignar | Pendiente |
-| Implementar consulta del detalle de coleccionista | HU06 | Sprint 3 | Por asignar | Pendiente |
-| Implementar navegación listado → detalle de coleccionista | HU06 | Sprint 3 | Por asignar | Pendiente |
-| Implementar pruebas de HU06 | HU06 | Sprint 3 | Por asignar | Pendiente |
-| Diseñar interfaz para asociar tracks a un álbum | HU08 | Sprint 3 | Por asignar | Pendiente |
-| Implementar selección del álbum | HU08 | Sprint 3 | Por asignar | Pendiente |
-| Implementar formulario y validaciones del track | HU08 | Sprint 3 | Por asignar | Pendiente |
-| Implementar consumo del servicio para asociar track | HU08 | Sprint 3 | Por asignar | Pendiente |
-| Implementar manejo de éxito y error | HU08 | Sprint 3 | Por asignar | Pendiente |
-| Implementar pruebas de HU08 | HU08 | Sprint 3 | Por asignar | Pendiente |
+| Diseñar interfaz del catálogo de álbumes | HU01 | Sprint 1 | @Tibisaytarazona | [#1](https://github.com/Osaron/vinilos-android/issues/1) |
+| Implementar consumo del servicio de álbumes | HU01 | Sprint 1 | @Tibisaytarazona | [#2](https://github.com/Osaron/vinilos-android/issues/2) |
+| Implementar visualización del catálogo de álbumes | HU01 | Sprint 1 | @Tibisaytarazona | [#3](https://github.com/Osaron/vinilos-android/issues/3) |
+| Implementar pruebas de HU01 | HU01 | Sprint 1 | @Tibisaytarazona | [#4](https://github.com/Osaron/vinilos-android/issues/4) |
+| Diseñar interfaz del detalle de álbum | HU02 | Sprint 1 | @h-gordillog | [#5](https://github.com/Osaron/vinilos-android/issues/5) |
+| Implementar consulta del detalle de álbum | HU02 | Sprint 1 | @h-gordillog | [#6](https://github.com/Osaron/vinilos-android/issues/6) |
+| Implementar navegación catálogo → detalle | HU02 | Sprint 1 | @h-gordillog | [#7](https://github.com/Osaron/vinilos-android/issues/7) |
+| Implementar pruebas de HU02 | HU02 | Sprint 1 | @h-gordillog | [#8](https://github.com/Osaron/vinilos-android/issues/8) |
+| Diseñar interfaz del listado de artistas | HU03 | Sprint 2 | @Osaron | [#9](https://github.com/Osaron/vinilos-android/issues/9) |
+| Implementar consumo del servicio de artistas | HU03 | Sprint 2 | @Osaron | [#10](https://github.com/Osaron/vinilos-android/issues/10) |
+| Implementar visualización del listado de artistas | HU03 | Sprint 2 | @Osaron | [#11](https://github.com/Osaron/vinilos-android/issues/11) |
+| Implementar pruebas de HU03 | HU03 | Sprint 2 | @Osaron | [#12](https://github.com/Osaron/vinilos-android/issues/12) |
+| Diseñar interfaz del detalle de artista | HU04 | Sprint 2 | @gandaraco | [#13](https://github.com/Osaron/vinilos-android/issues/13) |
+| Implementar consulta del detalle de artista | HU04 | Sprint 2 | @gandaraco | [#14](https://github.com/Osaron/vinilos-android/issues/14) |
+| Implementar navegación listado → detalle de artista | HU04 | Sprint 2 | @gandaraco | [#15](https://github.com/Osaron/vinilos-android/issues/15) |
+| Implementar pruebas de HU04 | HU04 | Sprint 2 | @gandaraco | [#16](https://github.com/Osaron/vinilos-android/issues/16) |
+| Diseñar formulario de creación de álbum | HU07 | Sprint 2 | @Tibisaytarazona | [#17](https://github.com/Osaron/vinilos-android/issues/17) |
+| Implementar validaciones del formulario de álbum | HU07 | Sprint 2 | @Tibisaytarazona | [#18](https://github.com/Osaron/vinilos-android/issues/18) |
+| Implementar consumo del servicio para crear álbum | HU07 | Sprint 2 | @Tibisaytarazona | [#19](https://github.com/Osaron/vinilos-android/issues/19) |
+| Implementar manejo de éxito y error de creación | HU07 | Sprint 2 | @Tibisaytarazona | [#20](https://github.com/Osaron/vinilos-android/issues/20) |
+| Implementar pruebas de HU07 | HU07 | Sprint 2 | @Tibisaytarazona | [#21](https://github.com/Osaron/vinilos-android/issues/21) |
+| Diseñar interfaz del listado de coleccionistas | HU05 | Sprint 3 | @Osaron | [#22](https://github.com/Osaron/vinilos-android/issues/22) |
+| Implementar consumo del servicio de coleccionistas | HU05 | Sprint 3 | @Osaron | [#23](https://github.com/Osaron/vinilos-android/issues/23) |
+| Implementar visualización del listado de coleccionistas | HU05 | Sprint 3 | @Osaron | [#24](https://github.com/Osaron/vinilos-android/issues/24) |
+| Implementar pruebas de HU05 | HU05 | Sprint 3 | @Osaron | [#25](https://github.com/Osaron/vinilos-android/issues/25) |
+| Diseñar interfaz del detalle de coleccionista | HU06 | Sprint 3 | @gandaraco | [#26](https://github.com/Osaron/vinilos-android/issues/26) |
+| Implementar consulta del detalle de coleccionista | HU06 | Sprint 3 | @gandaraco | [#27](https://github.com/Osaron/vinilos-android/issues/27) |
+| Implementar navegación listado → detalle de coleccionista | HU06 | Sprint 3 | @gandaraco | [#28](https://github.com/Osaron/vinilos-android/issues/28) |
+| Implementar pruebas de HU06 | HU06 | Sprint 3 | @gandaraco | [#29](https://github.com/Osaron/vinilos-android/issues/29) |
+| Diseñar interfaz para asociar tracks a un álbum | HU08 | Sprint 3 | @h-gordillog | [#30](https://github.com/Osaron/vinilos-android/issues/30) |
+| Implementar selección del álbum | HU08 | Sprint 3 | @h-gordillog | [#31](https://github.com/Osaron/vinilos-android/issues/31) |
+| Implementar formulario y validaciones del track | HU08 | Sprint 3 | @h-gordillog | [#32](https://github.com/Osaron/vinilos-android/issues/32) |
+| Implementar consumo del servicio para asociar track | HU08 | Sprint 3 | @h-gordillog | [#33](https://github.com/Osaron/vinilos-android/issues/33) |
+| Implementar manejo de éxito y error | HU08 | Sprint 3 | @h-gordillog | [#34](https://github.com/Osaron/vinilos-android/issues/34) |
+| Implementar pruebas de HU08 | HU08 | Sprint 3 | @h-gordillog | [#35](https://github.com/Osaron/vinilos-android/issues/35) |
 
-> Los responsables y enlaces a Issues se actualizarán una vez se realice la distribución de trabajo en el equipo y se creen los Issues correspondientes en GitHub.
+> Los 35 Issues están creados en GitHub, asignados a los cuatro integrantes y asociados a sus respectivos sprints.
 
 ## 4. Plan por sprint
 
