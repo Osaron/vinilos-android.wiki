@@ -6,10 +6,10 @@ Wiki del proyecto **Vinilos móvil**, desarrollado por el **ChatGP Team** para *
 
 | Integrante | Usuario institucional | Usuario GitHub | Rol en el Inception |
 |---|---|---|---|
-| Hernán Enrique Gordillo Garzón | h.gordillog | [@h-gordillog](https://github.com/h-gordillog) | Por definir |
-| Tibisay Paola Tarazona Uribe | t.tarazona | [@Tibisaytarazona](https://github.com/Tibisaytarazona) | Por definir |
+| Hernán Enrique Gordillo Garzón | h.gordillog | [@h-gordillog](https://github.com/h-gordillog) | Backlog de producto |
+| Tibisay Paola Tarazona Uribe | t.tarazona | [@Tibisaytarazona](https://github.com/Tibisaytarazona) | Tablero, issues y actas |
 | Oscar Andrés Rondón Estupiñán | o.rondon | [@Osaron](https://github.com/Osaron) | Repositorio y wiki |
-| Donaldo Andrés Gándara Correa | d.gandara | [@gandaraco](https://github.com/gandaraco) | Por definir |
+| Donaldo Andrés Gándara Correa | d.gandara | [@gandaraco](https://github.com/gandaraco) | Diseño UX/UI |
 
 ## Documentación por sprint
 
