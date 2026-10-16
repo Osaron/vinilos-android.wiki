@@ -1,0 +1,11 @@
+# Sprint 2 – Diseño arquitectónico
+
+*(Se completa durante el Sprint 2.)*
+
+## Contenido esperado
+
+- Vista general de la arquitectura de la aplicación (capas y componentes).
+- Diagramas que soportan las historias de usuario del sprint.
+- Decisiones de diseño y su justificación.
+
+[[← Volver a Sprint 2|Sprint 2]]
