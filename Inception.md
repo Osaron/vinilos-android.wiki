@@ -224,4 +224,4 @@ Wireframe de media fidelidad en escala de grises (Material Design 3), con las 8 
 
 ## 6. Retrospectiva
 
-*(Se completa al cierre del Inception.)*
+Ver [[Retrospectiva del Inception|Inception - Retrospectiva]].
