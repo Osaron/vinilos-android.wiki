@@ -4,8 +4,8 @@
 
 ## Subsecciones
 
-- [[Historias de usuario|Sprint 2 - Historias de usuario]]
-- [[Diseño arquitectónico|Sprint 2 - Diseño arquitectónico]]
-- [[Estrategia de pruebas|Sprint 2 - Estrategia de pruebas]]
-- [[Artefactos de prueba|Sprint 2 - Artefactos de prueba]]
-- [[Retrospectiva|Sprint 2 - Retrospectiva]]
+- [[Historias de usuario|Sprint 2 ‐ Historias de usuario]]
+- [[Diseño arquitectónico|Sprint 2 ‐ Diseño arquitectónico]]
+- [[Estrategia de pruebas|Sprint 2 ‐ Estrategia de pruebas]]
+- [[Artefactos de prueba|Sprint 2 ‐ Artefactos de prueba]]
+- [[Retrospectiva|Sprint 2 ‐ Retrospectiva]]
