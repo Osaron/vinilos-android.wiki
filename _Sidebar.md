@@ -1,14 +1,23 @@
-**Vinilos móvil**
+**VINILOS · ChatGP Team**
 
-- [[Inicio|Home]]
-- [[Reglas de trabajo y contrato|Reglas de trabajo y contrato]]
-- [[Actas de reunión|Actas de reunión]]
-- [[Retroalimentación semana 1|Retroalimentación semana 1]]
+[Inicio](Home)
 
-**Sprints**
+### Inception · Entrega actual
 
-- [[Inception]]
-  - [[Retrospectiva|Inception ‐ Retrospectiva]]
+- [Índice del Inception](Inception)
+- [Backlog y plan por sprint](https://github.com/Osaron/vinilos-android/wiki/Backlog-de-producto)
+- [Diseño UX/UI](https://github.com/Osaron/vinilos-android/wiki/Dise%C3%B1o-UX-UI)
+- [[Retrospectiva|Inception ‐ Retrospectiva]]
+- [Retroalimentación](Retroalimentación-semana-1)
+
+### Trabajo en equipo
+
+- [Reglas y contrato](Reglas-de-trabajo-y-contrato)
+- [Actas de semanas 1 y 2](Actas-de-reunión)
+- [Tablero](https://github.com/users/Osaron/projects/2)
+
+### Sprints de desarrollo
+
 - [[Sprint 1]]
   - [[Historias de usuario|Sprint 1 ‐ Historias de usuario]]
   - [[Diseño arquitectónico|Sprint 1 ‐ Diseño arquitectónico]]
