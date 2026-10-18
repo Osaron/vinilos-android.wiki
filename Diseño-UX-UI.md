@@ -4,7 +4,7 @@
 
 Wireframe de media fidelidad en escala de grises (Material Design 3), con las 8 pantallas del MVP y navegación conectada (bottom navigation con las secciones Álbumes / Artistas / Coleccionistas, y transiciones listado → detalle y formularios).
 
-- **Prototipo navegable (Figma, modo presentación):** https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=2-5381&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A5381
+- **Prototipo navegable (Figma, modo presentación):** https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=42-1272&starting-point-node-id=42-1272&show-proto-sidebar=1
 - **Archivo de diseño (Figma):** https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI
 
 ### Pantallas, componentes gráficos y transiciones que soportan las 8 HU
