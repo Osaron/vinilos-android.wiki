@@ -1,5 +1,7 @@
 [← Backlog de producto](Backlog-de-producto) · [Inception](Inception)
 
+**Rol:** Visitante
+
 **Historia de usuario:** Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan.
 
 **Criterios de aceptación definidos por el equipo:**
@@ -22,6 +24,6 @@
 
 ## Diseño asociado
 
-![Artistas](images/03-artistas.jpg) |
+![Artistas](images/03-artistas.jpg)
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
