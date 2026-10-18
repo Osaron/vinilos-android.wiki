@@ -13,7 +13,7 @@
 
 | Día | Hora (Colombia, GMT-5) | Duración | Medio | Asistencia |
 |---|---|---|---|---|
-| **Lunes** | **8:00 p. m. – 9:00 p. m.** | 1 hora (mínimo) | Google Meet | Obligatoria para los 4 integrantes |
+| **Lunes** | **8:00 p. m. – 9:00 p. m.** | 1 hora (mínimo) | Slack | Obligatoria para los 4 integrantes |
 
 Cada reunión queda registrada en [[Actas de reunión|Actas de reunión]].
 
@@ -30,7 +30,7 @@ Cada reunión queda registrada en [[Actas de reunión|Actas de reunión]].
 El equipo adoptará una metodología de trabajo colaborativa, apoyada en prácticas ágiles para organizar, desarrollar y hacer seguimiento a las actividades del curso.
 
 - **Reuniones:** Realizaremos una reunión semanal obligatoria los **lunes**, con una duración mínima de una hora y participación de todos los integrantes, entre las **8:00 p. m. y las 9:00 p. m.** Podremos programar reuniones adicionales según las necesidades del proyecto.
-- **Medios de comunicación:** Utilizaremos WhatsApp para la comunicación diaria y Google Meet para las reuniones virtuales.
+- **Medios de comunicación:** Utilizaremos WhatsApp para la comunicación diaria y Slack para las reuniones virtuales.
 - **Gestión de actividades:** Al inicio de cada semana revisaremos los requerimientos y entregables, distribuiremos las tareas de manera equitativa y estableceremos responsables y fechas de cumplimiento.
 - **Colaboración y seguimiento:** Utilizaremos GitHub para gestionar el código fuente y dar seguimiento a los cambios realizados. Los documentos y demás recursos del proyecto se compartirán mediante Microsoft OneDrive.
 - **Revisión y entrega:** Antes de cada entrega, realizaremos una revisión conjunta para verificar el cumplimiento de los requerimientos, la integración de los componentes desarrollados y la calidad del resultado final.
