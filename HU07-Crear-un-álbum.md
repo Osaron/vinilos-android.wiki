@@ -1,5 +1,7 @@
 [← Backlog de producto](Backlog-de-producto) · [Inception](Inception)
 
+**Rol:** Coleccionista
+
 **Historia de usuario:** Como coleccionista quiero agregar un álbum al listado.
 
 **Criterios de aceptación definidos por el equipo:**
@@ -24,6 +26,6 @@
 
 ## Diseño asociado
 
-![Crear álbum](images/07-crear-album.jpg) |
+![Crear álbum](images/07-crear-album.jpg)
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
