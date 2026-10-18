@@ -1,5 +1,7 @@
 [← Backlog de producto](Backlog-de-producto) · [Inception](Inception)
 
+**Rol:** Visitante
+
 **Historia de usuario:** Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.
 
 **Criterios de aceptación definidos por el equipo:**
@@ -22,6 +24,6 @@
 
 ## Diseño asociado
 
-![Detalle de álbum](images/02-detalle-album.jpg) |
+![Detalle de álbum](images/02-detalle-album.jpg)
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
