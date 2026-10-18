@@ -16,6 +16,16 @@ Para el MVP se seleccionaron 8 historias de usuario del listado proporcionado pa
 > **Nota de estimación:** los Story Points corresponden a una estimación inicial del equipo y serán validados mediante Planning Poker. La distribución propuesta permite completar 5 HU acumuladas al finalizar el Sprint 2 y las 8 HU del MVP al finalizar el Sprint 3.
 
 
+## Calendario oficial de cierres
+
+| Sprint | Entrega en Coursera | Fecha límite |
+|---|---|---|
+| Sprint 1 | Iteración 1 · W4 · módulo 5 | 1 de noviembre de 2026 |
+| Sprint 2 | Iteración 2 · W6 · módulo 7 | 15 de noviembre de 2026 |
+| Sprint 3 | Iteración 3 · W8 · módulo 9 | 28 de noviembre de 2026 |
+
+**Hora límite para las tres entregas:** 11:59 p. m., Colombia (GMT-5). Fechas consultadas en Coursera el 18 de octubre de 2026 y registradas en los milestones del repositorio.
+
 ## Plan por sprint
 
 
