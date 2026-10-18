@@ -1,5 +1,7 @@
 [← Backlog de producto](Backlog-de-producto) · [Inception](Inception)
 
+**Rol:** Visitante
+
 **Historia de usuario:** Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.
 
 **Criterios de aceptación definidos por el equipo:**
@@ -22,6 +24,6 @@
 
 ## Diseño asociado
 
-![Álbumes](images/01-albumes.jpg) |
+![Álbumes](images/01-albumes.jpg)
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
