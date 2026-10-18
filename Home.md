@@ -1,6 +1,22 @@
-# Vinilos – Aplicación móvil Android (Kotlin)
+# Vinilos · Android
 
-Wiki del proyecto **Vinilos móvil**, desarrollado por el **ChatGP Team** para *The Software Design Company (TSDC)* en el curso Ingeniería de Software para Aplicaciones Móviles (MISO – Universidad de los Andes).
+Aplicación móvil en **Kotlin** del **ChatGP Team**, desarrollada para *The Software Design Company (TSDC)* en Ingeniería de Software para Aplicaciones Móviles · MISO, Universidad de los Andes.
+
+## Inception · Semanas 1 y 2
+
+| Consulta | Documento |
+|---|---|
+| Qué incluye la entrega | [Índice del Inception](Inception) |
+| Qué construiremos y en qué sprint | [Backlog de producto](https://github.com/Osaron/vinilos-android/wiki/Backlog-de-producto) |
+| Cómo se verá y navegará la app | [Diseño UX/UI](https://github.com/Osaron/vinilos-android/wiki/Dise%C3%B1o-UX-UI) |
+| Qué ajustamos de la primera revisión | [Retroalimentación semana 1](Retroalimentación-semana-1) |
+| Qué aprendimos | [[Retrospectiva del Inception|Inception ‐ Retrospectiva]] |
+
+## Trabajo en equipo
+
+[Tablero del proyecto](https://github.com/users/Osaron/projects/2) · [Reglas y contrato](Reglas-de-trabajo-y-contrato) · [Actas de reunión](Actas-de-reunión)
+
+La franja habitual de reunión es **lunes, 8:00–9:00 p. m., hora Colombia, por Slack**. Las sesiones adicionales se registran en las actas.
 
 ## Equipo
 
@@ -11,22 +27,18 @@ Wiki del proyecto **Vinilos móvil**, desarrollado por el **ChatGP Team** para *
 | Oscar Andrés Rondón Estupiñán | o.rondon | [@Osaron](https://github.com/Osaron) | Repositorio y wiki |
 | Donaldo Andrés Gándara Correa | d.gandara | [@gandaraco](https://github.com/gandaraco) | Diseño UX/UI |
 
-## Documentación por sprint
 
-| Sprint | Contenido |
-|---|---|
-| [[Inception]] | Backlog de producto, puntos de HU, listado de tareas, plan por sprint, diseño UX/UI, retrospectiva |
-| [[Sprint 1]] | HU implementadas, diseño arquitectónico, estrategia y artefactos de pruebas, retrospectiva |
-| [[Sprint 2]] | HU implementadas (5 acumuladas), pruebas, análisis de desempeño, retrospectiva |
-| [[Sprint 3]] | HU implementadas (8 acumuladas), pruebas, accesibilidad, desempeño, retrospectiva |
+## Sprints de desarrollo
 
-## Trabajo en equipo
+| Iteración | Alcance planificado | HU acumuladas al cierre |
+|---|---|---:|
+| [Sprint 1](Sprint-1) | Consulta de álbumes: HU01 y HU02 | 2 |
+| [Sprint 2](Sprint-2) | Artistas y creación de álbumes: HU03, HU04 y HU07 | 5 |
+| [Sprint 3](Sprint-3) | Coleccionistas y asociación de tracks: HU05, HU06 y HU08 | 8 |
 
-- [[Reglas de trabajo y contrato|Reglas de trabajo y contrato]] (incluye la franja de reunión de los lunes)
-- [[Actas de reunión|Actas de reunión]]
+Cada sprint agrupa sus historias, arquitectura, estrategia de pruebas, artefactos y retrospectiva. El alcance indicado corresponde a la planeación, no a una declaración de funcionalidades implementadas.
 
-## Enlaces
+## Recursos técnicos
 
-- Tablero del proyecto: *([Board](https://github.com/users/Osaron/projects/2))*
-- Prototipo UX/UI (Figma): *([Wireframe](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=0-1&p=f))*
-- API backend: [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)
+- [API backend · BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)
+- [Repositorio del proyecto](https://github.com/Osaron/vinilos-android)
