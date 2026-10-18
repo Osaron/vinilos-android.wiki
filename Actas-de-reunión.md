@@ -1,20 +1,41 @@
+Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **Slack**; la franja habitual de los lunes y las reglas vigentes están en [Reglas de trabajo y contrato](Reglas-de-trabajo-y-contrato).
 
-# Actas de reunión
-
-Registro de las reuniones del equipo **ChatGP Team** para el desarrollo del proyecto **Vinilos**, como parte de las actividades de seguimiento, coordinación y toma de decisiones.
-
-## Registro de reuniones
-
-| Fecha | Tipo | Acta |
+| Semana | Fecha y horario (Colombia) | Registro |
 |---|---|---|
-| 2026-10-09 | Reunión inicial – Inception semana 1 | [Acta N.º 01](#acta-n-01---reunión-inicial-de-inception) |
-| Pendiente | Reunión de lunes – Inception semana 2 | Pendiente |
+| 1 | 9 de octubre de 2026 · 1:00–2:00 p. m. | [Acta 01](#acta-01--inception-semana-1) |
+| 2 | 14 de octubre de 2026 · 8:00–10:00 p. m. | [Acta 02](#acta-02--inception-semana-2) |
+
+## Acta 02 · Inception semana 2
+
+| Campo | Información |
+|---|---|
+| Fecha | Miércoles, 14 de octubre de 2026 |
+| Horario | 8:00–10:00 p. m. · Colombia (GMT-5) |
+| Medio | Slack |
+| Participantes | Hernán Enrique Gordillo Garzón; Donaldo Andrés Gándara Correa; Oscar Andrés Rondón Estupiñán; Tibisay Paola Tarazona Uribe |
+| Objetivo | Distribuir los ajustes para cerrar el Inception y atender la retroalimentación de la semana 1. |
+| Elaboración del acta | 18 de octubre de 2026, a partir de los datos y conclusiones confirmados por Tibisay. |
+
+### Acuerdos y compromisos
+
+| Responsable | Compromisos para el cierre de la semana 2 |
+|---|---|
+| Donaldo · UX/UI | Incorporar el selector Visitante/Coleccionista; separar HU01–HU06 de las acciones exclusivas de HU07–HU08; exportar las capturas y compartirlas con Hernán. |
+| Hernán · Backlog | Consolidar el backlog y el plan por sprint; reunir en una página por HU su historia, criterios, puntos, sprint, tareas enlazadas y diseño; dejar Inception como índice. |
+| Tibisay · Tablero y actas | Verificar acceso al tablero, fechas de milestones, campos visibles y etiquetas HU de los 35 issues; documentar las reuniones de ambas semanas y corregir el medio de reunión a Slack. |
+| Óscar · Wiki y entrega | Organizar secciones y navegación por sprint; mantener la trazabilidad de la retroalimentación; revisar el acceso sin sesión y enviar por Coursera el enlace del repositorio. |
+
+Los compromisos corresponden al reparto de trabajo confirmado de la sesión; su registro no implica que estuvieran terminados durante la reunión. El seguimiento de las correcciones se consulta en [Retroalimentación semana 1](Retroalimentación-semana-1).
+
+### Evidencia documental
+
+Esta acta documenta la sesión. No se dispone de captura ni grabación de la reunión. La fecha, el horario, los participantes y el reparto de responsabilidades fueron proporcionados por Tibisay para elaborar este registro.
 
 ---
 
-# Acta N.º 01 - Reunión inicial de Inception
+## Acta 01 · Inception semana 1
 
-## 1. Información general
+### 1. Información general
 
 | Campo | Información |
 |---|---|
@@ -29,7 +50,7 @@ Registro de las reuniones del equipo **ChatGP Team** para el desarrollo del proy
 | **Medio** | Slack |
 | **Tema** | Definición del contrato y acuerdos de trabajo del equipo |
 
-## 2. Integrantes del equipo
+### 2. Integrantes del equipo
 
 | Integrante | Correo institucional | Usuario GitHub |
 |---|---|---|
@@ -38,13 +59,13 @@ Registro de las reuniones del equipo **ChatGP Team** para el desarrollo del proy
 | Oscar Andrés Rondón Estupiñán | o.rondon@uniandes.edu.co | [@Osaron](https://github.com/Osaron) |
 | Donaldo Andrés Gándara Correa | d.gandara@uniandes.edu.co | [@gandaraco](https://github.com/gandaraco) |
 
-## 3. Objetivo de la reunión
+### 3. Objetivo de la reunión
 
 Establecer los acuerdos de trabajo del equipo ChatGP Team para el desarrollo del proyecto Vinilos, definiendo los mecanismos de comunicación, colaboración, organización, seguimiento de actividades, control de calidad y gestión del repositorio.
 
-## 4. Temas tratados y decisiones
+### 4. Temas tratados y decisiones
 
-### 4.1. Comunicación efectiva
+#### 4.1. Comunicación efectiva
 
 Se establecieron los siguientes acuerdos:
 
@@ -53,7 +74,7 @@ Se establecieron los siguientes acuerdos:
 - Responder oportunamente los mensajes relacionados con las actividades del curso.
 - Informar cualquier dificultad, retraso o impedimento que pueda afectar el cumplimiento de las actividades.
 
-### 4.2. Cumplimiento de responsabilidades
+#### 4.2. Cumplimiento de responsabilidades
 
 Se acordó que cada integrante deberá:
 
@@ -62,7 +83,7 @@ Se acordó que cada integrante deberá:
 - Participar activamente en las reuniones, decisiones y actividades del proyecto.
 - Colaborar con los demás integrantes cuando se presenten dificultades.
 
-### 4.3. Calidad del trabajo
+#### 4.3. Calidad del trabajo
 
 Antes de integrar o entregar cualquier actividad, el equipo verificará:
 
@@ -71,7 +92,7 @@ Antes de integrar o entregar cualquier actividad, el equipo verificará:
 - Los estándares de calidad acordados.
 - La correcta integración de los componentes desarrollados.
 
-### 4.4. Reuniones semanales
+#### 4.4. Reuniones semanales
 
 Se definió una franja obligatoria de reunión semanal:
 
@@ -80,14 +101,14 @@ Se definió una franja obligatoria de reunión semanal:
 | **Día** | Lunes |
 | **Horario** | 8:00 p. m. a 9:00 p. m. |
 | **Duración** | 1 hora |
-| **Medio** | Google Meet |
+| **Medio** | Slack |
 | **Asistencia** | Obligatoria para los cuatro integrantes |
 
 Se podrán programar reuniones adicionales según las necesidades del proyecto.
 
 Cada reunión se documentará en la página de Actas de reunión de la Wiki.
 
-### 4.5. Metodología de trabajo
+#### 4.5. Metodología de trabajo
 
 El equipo adoptará una metodología colaborativa apoyada en prácticas ágiles.
 
@@ -102,7 +123,7 @@ Se establecieron las siguientes prácticas:
 - Tomar decisiones técnicas y organizativas mediante discusión y consenso.
 - Evaluar el desempeño del equipo al finalizar cada iteración e identificar oportunidades de mejora.
 
-### 4.6. Gestión de actividades en GitHub
+#### 4.6. Gestión de actividades en GitHub
 
 Se acordó que toda actividad deberá registrarse como un Issue en el tablero del proyecto.
 
@@ -123,13 +144,13 @@ El tablero utilizará los siguientes estados:
 
 Cada tarjeta deberá actualizarse conforme avance el trabajo.
 
-### 4.7. Estrategia de ramas
+#### 4.7. Estrategia de ramas
 
 Cada funcionalidad se desarrollará en una rama creada desde `develop`, utilizando la convención:
 
 `feature/HUxx-descripcion`
 
-### 4.8. Pull Requests e integración
+#### 4.8. Pull Requests e integración
 
 Se establecieron las siguientes reglas:
 
@@ -139,7 +160,7 @@ Se establecieron las siguientes reglas:
 - La integración a `develop` se realizará mediante **squash and merge**.
 - El paso a `main` para generar releases requerirá ejecutar todas las pruebas en diferentes versiones de dispositivos y APIs de Android.
 
-## 5. Compromisos del equipo
+### 5. Compromisos del equipo
 
 | N.º | Compromiso | Responsable | Plazo o frecuencia |
 |---|---|---|---|
@@ -152,20 +173,20 @@ Se establecieron las siguientes reglas:
 | 7 | Cumplir las reglas de ramas, Pull Requests e integración | Integrantes que desarrollen código | Durante el desarrollo |
 | 8 | Evaluar el desempeño e identificar oportunidades de mejora | Todos los integrantes | Al finalizar cada iteración |
 
-## 6. Conclusiones
+### 6. Conclusiones
 
 Se estableció el contrato de equipo de ChatGP Team como documento de referencia para organizar el trabajo colaborativo del proyecto Vinilos.
 
 Los acuerdos contemplan la comunicación, la participación, el cumplimiento de responsabilidades, la calidad de los entregables, la gestión de actividades y las prácticas de desarrollo e integración de código.
 
-La franja de reunión semanal quedó establecida para los lunes de 8:00 p. m. a 9:00 p. m., mediante Google Meet, con asistencia obligatoria de los cuatro integrantes.
+La franja de reunión semanal quedó establecida para los lunes de 8:00 p. m. a 9:00 p. m., mediante Slack, con asistencia obligatoria de los cuatro integrantes.
 
-## 7. Documentos relacionados
+### 7. Documentos relacionados
 
 - [Contrato de equipo – ChatGP Team](https://github.com/Osaron/vinilos-android/wiki/Reglas-de-trabajo-y-contrato)
 - [Repositorio GitHub – Vinilos](https://github.com/Osaron/vinilos-android)
 
-## 8. Seguimiento
+### 8. Seguimiento
 
 Los compromisos establecidos en el contrato de equipo serán objeto de seguimiento durante las reuniones semanales.
 
