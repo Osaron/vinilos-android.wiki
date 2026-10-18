@@ -1,5 +1,7 @@
 [← Backlog de producto](Backlog-de-producto) · [Inception](Inception)
 
+**Rol:** Visitante
+
 **Historia de usuario:** Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese.
 
 **Criterios de aceptación definidos por el equipo:**
@@ -22,6 +24,6 @@
 
 ## Diseño asociado
 
-![Coleccionistas](images/05-coleccionistas.jpg) |
+![Coleccionistas](images/05-coleccionistas.jpg)
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
