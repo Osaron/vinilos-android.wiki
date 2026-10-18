@@ -1,5 +1,7 @@
 [← Backlog de producto](Backlog-de-producto) · [Inception](Inception)
 
+**Rol:** Coleccionista
+
 **Historia de usuario:** Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo.
 
 **Criterios de aceptación definidos por el equipo:**
@@ -25,6 +27,6 @@
 
 ## Diseño asociado
 
-![Agregar canción](images/08-agregar-cancion.jpg) |
+![Agregar canción](images/08-agregar-cancion.jpg)
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
