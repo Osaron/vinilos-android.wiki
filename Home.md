@@ -10,7 +10,7 @@ Aplicación móvil en **Kotlin** del **ChatGP Team**, desarrollada para *The Sof
 | Qué construiremos y en qué sprint | [Backlog de producto](https://github.com/Osaron/vinilos-android/wiki/Backlog-de-producto) |
 | Cómo se verá y navegará la app | [Diseño UX/UI](https://github.com/Osaron/vinilos-android/wiki/Dise%C3%B1o-UX-UI) |
 | Qué ajustamos de la primera revisión | [Retroalimentación semana 1](Retroalimentación-semana-1) |
-| Qué aprendimos | [[Retrospectiva del Inception|Inception ‐ Retrospectiva]] |
+| Qué aprendimos | [Retrospectiva del Inception](Inception-%E2%80%90-Retrospectiva) |
 
 ## Trabajo en equipo
 
