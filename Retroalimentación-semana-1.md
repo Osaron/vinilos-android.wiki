@@ -10,7 +10,7 @@ Comentarios recibidos del equipo Uniandes sobre la entrega de la semana 1 del In
 
 | Comentario del evaluador | Qué se cambió | Enlace |
 |---|---|---|
-| El tablero tiene (mínimo) las columnas solicitadas: 0/4 | 🔄 El tablero se deja público y enlazado desde Home e Inception. Columnas: TO-DO, Diseño, Implementación, Integración, Pruebas, Done. | [Tablero](https://github.com/users/Osaron/projects/2) |
+| El tablero tiene (mínimo) las columnas solicitadas: 0/4 | ✅ El tablero es público y está enlazado desde Home e Inception. Columnas: TO-DO, Diseño, Implementación, Integración, Pruebas, Done. | [Tablero](https://github.com/users/Osaron/projects/2) |
 | El tablero tiene todas las tareas de implementación de las 8 HU: 0/4 | ✅ Los 35 issues de las 8 HU están en el tablero; se verificaron las etiquetas por HU para identificarlos. | [Tablero](https://github.com/users/Osaron/projects/2) · [Issues](https://github.com/Osaron/vinilos-android/issues) |
 | Las tareas están asignadas a las iteraciones (milestones): 0/4 | ✅ Los 35 issues tienen milestone y el tablero lo muestra. Se registraron los cierres oficiales consultados en Coursera: Sprint 1, 01/11/2026; Sprint 2, 15/11/2026; Sprint 3, 28/11/2026. Hora límite: 11:59 p. m., Colombia (GMT-5). | [Milestones](https://github.com/Osaron/vinilos-android/milestones) |
 | Las tareas están asignadas a los miembros del equipo: 0/4 | ✅ Cada issue tiene responsable; la vista del tablero muestra el responsable de cada tarea. | [Tablero](https://github.com/users/Osaron/projects/2) |
@@ -28,7 +28,7 @@ Comentarios recibidos del equipo Uniandes sobre la entrega de la semana 1 del In
 
 | Comentario del evaluador | Qué se cambió | Enlace |
 |---|---|---|
-| "Recuerde que los coleccionistas y visitantes no tienen las mismas HU, ¿cómo se separa esto? Podrían crear un chooser al principio del flujo." | 🔄 Se agrega al prototipo una pantalla inicial de selección de rol (Visitante / Coleccionista) y se separan los flujos: el visitante accede a HU01–HU06 y el coleccionista además a HU07 y HU08. | [Prototipo (Figma)](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI) |
+| "Recuerde que los coleccionistas y visitantes no tienen las mismas HU, ¿cómo se separa esto? Podrían crear un chooser al principio del flujo." | ✅ Se agregó al prototipo una pantalla inicial de selección de rol (Visitante / Coleccionista) y se separaron los flujos: el visitante accede a HU01–HU06 y el coleccionista además a HU07 y HU08. | [Prototipo (Figma)](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI) |
 
 ## Seguimiento para las siguientes entregas
 
