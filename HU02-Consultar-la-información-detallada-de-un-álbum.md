@@ -24,6 +24,6 @@
 
 ## Diseño asociado
 
-![Detalle de álbum](images/02-detalle-album.jpg)
+![Detalle de álbum del flujo Visitante](images/10-detalle-album-visitante.png)
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
