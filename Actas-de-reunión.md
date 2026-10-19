@@ -14,7 +14,7 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | Medio | Slack |
 | Participantes | Hernán Enrique Gordillo Garzón; Donaldo Andrés Gándara Correa; Oscar Andrés Rondón Estupiñán; Tibisay Paola Tarazona Uribe |
 | Objetivo | Distribuir los ajustes para cerrar el Inception y atender la retroalimentación de la semana 1. |
-| Elaboración del acta | 18 de octubre de 2026, a partir de los datos y conclusiones confirmados por Tibisay. |
+| Elaboración del acta | 18 de octubre de 2026. |
 
 ### Acuerdos y compromisos
 
@@ -29,7 +29,7 @@ Los compromisos corresponden al reparto de trabajo confirmado de la sesión; su 
 
 ### Evidencia documental
 
-Esta acta documenta la sesión. No se dispone de captura ni grabación de la reunión. La fecha, el horario, los participantes y el reparto de responsabilidades fueron proporcionados por Tibisay para elaborar este registro.
+Esta acta documenta la sesión. No se dispone de captura ni grabación de la reunión.
 
 ---
 
