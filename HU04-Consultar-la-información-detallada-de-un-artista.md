@@ -24,6 +24,6 @@
 
 ## Diseño asociado
 
-![Detalle de artista](images/04-detalle-artista.jpg)
+![Detalle de artista del flujo Visitante](images/12-detalle-artista-visitante.png)
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
