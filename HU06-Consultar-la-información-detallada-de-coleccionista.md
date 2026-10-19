@@ -24,6 +24,6 @@
 
 ## Diseño asociado
 
-![Detalle de coleccionista](images/06-detalle-coleccionista.jpg)
+![Detalle de coleccionista del flujo Visitante](images/14-detalle-coleccionista-visitante.png)
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
