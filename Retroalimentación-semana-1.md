@@ -15,7 +15,7 @@ Comentarios recibidos del equipo Uniandes sobre la entrega de la semana 1 del In
 | Las tareas están asignadas a las iteraciones (milestones): 0/4 | ✅ Los 35 issues tienen milestone y el tablero lo muestra. Se registraron los cierres oficiales consultados en Coursera: Sprint 1, 01/11/2026; Sprint 2, 15/11/2026; Sprint 3, 28/11/2026. Hora límite: 11:59 p. m., Colombia (GMT-5). | [Milestones](https://github.com/Osaron/vinilos-android/milestones) |
 | Las tareas están asignadas a los miembros del equipo: 0/4 | ✅ Cada issue tiene responsable; la vista del tablero muestra el responsable de cada tarea. | [Tablero](https://github.com/users/Osaron/projects/2) |
 | "Lo dejo en 0 por ahora, esto se cambia para la siguiente entrega" (comentarios tenidos en cuenta) | ✅ Se creó esta página para registrar cada comentario y el cambio correspondiente. | [Retroalimentación semana 1](https://github.com/Osaron/vinilos-android/wiki/Retroalimentación-semana-1) |
-| Evidencia de reunión: "Hay evidencia de la reunión de una de las semanas" (3/6) | ✅ Se publicaron las actas de semanas 1 y 2. El Acta 02 documenta la sesión del 14 de octubre por Slack, a partir de los datos y acuerdos confirmados por Tibisay; no se dispone de captura ni grabación. | [Actas de reunión](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reunión) |
+| Evidencia de reunión: "Hay evidencia de la reunión de una de las semanas" (3/6) | ✅ Se publicaron las actas de semanas 1 y 2. El Acta 02 documenta la sesión del 14 de octubre por Slack; no se dispone de captura ni grabación. | [Actas de reunión](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reunión) |
 
 ## Documentación
 
