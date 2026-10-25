@@ -31,7 +31,16 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 
 ### Evidencia documental
 
-Captura del huddle de Slack: pendiente de adjuntar.
+La sesión del lunes 19 de octubre no quedó en captura. Como evidencia de la reunión del equipo en la semana 3 se adjunta la captura de la **sesión de revisión final de la entrega**:
+
+| Campo | Información |
+|---|---|
+| Fecha | Domingo, 25 de octubre de 2026 · 4:14 p. m. (GMT-5) |
+| Medio | Huddle de Slack, con pantalla compartida de la wiki |
+| Participantes | Donaldo Gándara, Hernán Gordillo, Tibisay Tarazona y Óscar Rondón |
+| Objetivo | Revisar en conjunto el repositorio y la wiki antes del cierre del avance de la iteración 1. |
+
+<!-- PEGAR-CAPTURA-AQUI -->
 
 ---
 
