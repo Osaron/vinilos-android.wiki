@@ -40,7 +40,7 @@ La sesión del lunes 19 de octubre no quedó en captura. Como evidencia de la re
 | Participantes | Donaldo Gándara, Hernán Gordillo, Tibisay Tarazona y Óscar Rondón |
 | Objetivo | Revisar en conjunto el repositorio y la wiki antes del cierre del avance de la iteración 1. |
 
-<!-- PEGAR-CAPTURA-AQUI -->
+<img width="1100" height="662" alt="acta03-huddle-25oct" src="https://github.com/user-attachments/assets/129f534e-0489-4739-babe-d9402c9f1036" />
 
 ---
 
