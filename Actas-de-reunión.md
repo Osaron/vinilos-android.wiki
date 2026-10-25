@@ -4,6 +4,36 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 |---|---|---|
 | 1 | 9 de octubre de 2026 · 1:00–2:00 p. m. | [Acta 01](#acta-01--inception-semana-1) |
 | 2 | 14 de octubre de 2026 · 8:00–10:00 p. m. | [Acta 02](#acta-02--inception-semana-2) |
+| 3 | 19 de octubre de 2026 · 8:00–9:00 p. m. | [Acta 03](#acta-03--iteración-1-semana-3) |
+
+## Acta 03 · Iteración 1, semana 3
+
+| Campo | Información |
+|---|---|
+| Fecha | Lunes, 19 de octubre de 2026 |
+| Horario | 8:00–9:00 p. m. · Colombia (GMT-5) |
+| Medio | Huddle de Slack |
+| Participantes | Hernán Enrique Gordillo Garzón; Donaldo Andrés Gándara Correa; Oscar Andrés Rondón Estupiñán; Tibisay Paola Tarazona Uribe |
+| Objetivo | Planear el avance de la primera semana de la iteración 1 y repartir responsabilidades. |
+| Elaboración del acta | 25 de octubre de 2026. |
+
+### Acuerdos y compromisos
+
+| Responsable | Compromisos para el domingo 25 de octubre (11:59 p. m., GMT-5) |
+|---|---|
+| Tibisay | Avanzar HU01 (catálogo de álbumes) y organizar el tablero con responsables y la planificación de las tres iteraciones. |
+| Hernán | Avanzar HU02 (detalle del álbum) y la integración inicial con la API REST, coordinando modelos con HU01. |
+| Donaldo | Preparar la arquitectura y la estructura base: diagramas de clases, paquetes y componentes con MVVM, Repository y Service Adapter. |
+| Óscar | Preparar la estrategia de pruebas (E2E manual y automatizada con Espresso) con los escenarios iniciales, el README de construcción, el acta W3 y la retrospectiva del Inception. |
+| Todos | Aportar código mediante GitFlow (PR hacia `develop` con squash and merge) y comprobar que el proyecto compila localmente. |
+
+**Actividades individuales recordadas:** Parcial 1, Retrospectiva Inception W3 y autoevaluación/coevaluación del Inception (cuatro formularios por integrante), con vencimiento el 25 de octubre.
+
+### Evidencia documental
+
+Captura del huddle de Slack: pendiente de adjuntar.
+
+---
 
 ## Acta 02 · Inception semana 2
 
