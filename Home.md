@@ -26,12 +26,12 @@ La franja habitual de reunión es **lunes, 8:00–9:00 p. m., hora Colombia, por
 
 ## Equipo
 
-| Integrante | Usuario institucional | Usuario GitHub | Rol en el Inception |
-|---|---|---|---|
-| Hernán Enrique Gordillo Garzón | h.gordillog | [@h-gordillog](https://github.com/h-gordillog) | Backlog de producto |
-| Tibisay Paola Tarazona Uribe | t.tarazona | [@Tibisaytarazona](https://github.com/Tibisaytarazona) | Tablero, issues y actas |
-| Oscar Andrés Rondón Estupiñán | o.rondon | [@Osaron](https://github.com/Osaron) | Repositorio y wiki |
-| Donaldo Andrés Gándara Correa | d.gandara | [@gandaraco](https://github.com/gandaraco) | Diseño UX/UI |
+| Integrante | Código estudiantil | Usuario institucional | Usuario GitHub | Rol en el Inception |
+|---|---|---|---|---|
+| Hernán Enrique Gordillo Garzón | 202612420 | h.gordillog | [@h-gordillog](https://github.com/h-gordillog) | Backlog de producto |
+| Tibisay Paola Tarazona Uribe | 202612662 | t.tarazona | [@Tibisaytarazona](https://github.com/Tibisaytarazona) | Tablero, issues y actas |
+| Oscar Andrés Rondón Estupiñán | 201225267 | o.rondon | [@Osaron](https://github.com/Osaron) | Repositorio y wiki |
+| Donaldo Andrés Gándara Correa | 202611106 | d.gandara | [@gandaraco](https://github.com/gandaraco) | Diseño UX/UI |
 
 
 ## Sprints de desarrollo
