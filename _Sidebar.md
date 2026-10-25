@@ -13,7 +13,8 @@
 ### Trabajo en equipo
 
 - [Reglas y contrato](Reglas-de-trabajo-y-contrato)
-- [Actas de semanas 1 y 2](Actas-de-reunión)
+- [Actas de semanas 1, 2 y 3](Actas-de-reunión)
+  - [Semana 3 · Acta 03](Actas-de-reuni%C3%B3n#acta-03--iteraci%C3%B3n-1-semana-3)
 - [Tablero](https://github.com/users/Osaron/projects/2)
 
 ### Sprints de desarrollo
