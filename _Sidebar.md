@@ -1,4 +1,4 @@
-**VINILOS · ChatGP Team**
+**VINILOS · Equipo 11 · ChatGP Team**
 
 [Inicio](Home)
 
