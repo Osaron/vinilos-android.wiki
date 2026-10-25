@@ -2,7 +2,7 @@
 
 Aplicación móvil en **Kotlin** del **ChatGP Team**, desarrollada para *The Software Design Company (TSDC)* en Ingeniería de Software para Aplicaciones Móviles · MISO, Universidad de los Andes.
 
-## Inception · Semanas 1 y 2; cierre en semana 3; cierre en semana 3
+## Inception · Semanas 1 y 2; cierre en semana 3
 
 | Consulta | Documento |
 |---|---|
