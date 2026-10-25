@@ -1,6 +1,6 @@
 # Sprint 1 – Diseño arquitectónico
 
-**Responsable:** Donaldo Gándara ([@gandaraco](https://github.com/gandaraco)) · Elaborado sobre el código de la rama `feature/HU01-catalogo-albumes` (PR [#36](https://github.com/Osaron/vinilos-android/pull/36)) el 25 de octubre de 2026.
+**Responsable:** Donaldo Gándara ([@gandaraco](https://github.com/gandaraco)) · Elaborado sobre el código de la rama `feature/HU01-catalogo-albumes` (PR [#36](https://github.com/Osaron/vinilos-android/pull/36)).
 
 ## Arquitectura y estructura base
 
