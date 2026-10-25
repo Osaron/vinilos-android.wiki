@@ -29,4 +29,15 @@ Retrospectiva del sprint de Inception (semanas 1 y 2), realizada a partir del tr
 | Organizar la wiki con subsecciones por sprint y registrar cómo se atiende la retroalimentación | Oscar | Semana 2 del Inception y cada sprint |
 | Revisar la entrega en una ventana de incógnito antes de enviarla | Todos | Antes de cada entrega |
 
+## Aporte de cada integrante
+
+| Integrante | Qué aportó | Qué mejorar en la iteración 1 |
+|---|---|---|
+| Donaldo | Prototipo navegable en Figma (20/20) y separación de los flujos Visitante/Coleccionista tras la retroalimentación. | Mantener el diseño sincronizado con la arquitectura y el código de cada HU. |
+| Hernán | Estimación y estructura inicial del backlog. | Avisar a tiempo si una tarea no se puede terminar, para redistribuirla sin afectar la entrega. |
+| Tibisay | Tablero público con milestones, etiquetas y responsables; consolidación del backlog y de las páginas por HU. | Repartir la carga de documentación para no concentrarla en el último día. |
+| Óscar | Repositorio, GitFlow, organización de la wiki por sprint y seguimiento de la retroalimentación. | Revisar la entrega en incógnito antes del día límite, no solo a última hora. |
+
+**Resultado del Inception:** todos los comentarios de la semana 1 quedaron atendidos en la entrega final (ver [Retroalimentación semana 1](Retroalimentación-semana-1)).
+
 [[← Volver a Inception|Inception]]
