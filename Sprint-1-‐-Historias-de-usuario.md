@@ -14,7 +14,7 @@ Al cierre del sprint se tendrán **2 historias de usuario acumuladas**.
 
 | Id | Estado | Pull request |
 |---|---|---|
-| HU01 | Pendiente | – |
-| HU02 | Pendiente | – |
+| HU01 | Integrada en develop | [#36](https://github.com/Osaron/vinilos-android/pull/36) |
+| HU02 | Integrada en develop; escenarios Espresso adicionales en revisión | [#38](https://github.com/Osaron/vinilos-android/pull/38), [#40](https://github.com/Osaron/vinilos-android/pull/40), [#41](https://github.com/Osaron/vinilos-android/pull/41) |
 
 [[← Volver a Sprint 1|Sprint 1]]

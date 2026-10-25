@@ -159,7 +159,7 @@ Los cuatro integrantes cursaron *Pruebas Automatizadas de Software*, donde dise�
 | Emulador API 29 (Android 10) | Versión intermedia | — |
 | Emulador API 34 (Android 14) | Versión objetivo (targetSdk) y ejecución diaria | — |
 | Backend BackVynils ejecutado localmente | Sesiones E2E manuales contra datos reales | Cada integrante lo levanta en su equipo. |
-| GitHub Actions | Integración continua en cada PR | Compila las pruebas instrumentadas pero no las ejecuta (no hay emulador en CI). |
+| GitHub Actions | Integración continua en cada PR | Ejecuta unitarias, lint y APK; desde el PR #40 también ejecuta la suite instrumentada en emuladores API 21, 29 y 34. |
 
 #### Recursos económicos para la contratación de servicios o personal
 No hay presupuesto para tercerizar pruebas. Todas las herramientas son gratuitas (Android Studio, AndroidX Test, Espresso, MockWebServer y GitHub Actions para repositorios públicos), así que el costo adicional es **0 COP**.
