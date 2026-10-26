@@ -18,7 +18,7 @@ Cada integrante diligenció cuatro formularios (uno sobre sí mismo y uno por ca
 ## 2. Valoración del grupo sobre su proceso
 
 - **Clima de equipo:** el resultado unánime muestra que el equipo se percibe comprometido, respetuoso y colaborativo. No hubo conflictos y las decisiones se tomaron por consenso, como establece el contrato.
-- **Brecha entre percepción y resultado:** la primera revisión del Inception obtuvo **54/100**. Las fallas no fueron de actitud sino de **organización, visibilidad y verificación**: tablero no visible, wiki dispersa, actas sin evidencia y falta de revisión previa a la entrega.
+- **Brecha entre percepción y resultado:** la primera revisión del Inception obtuvo **54/100**. Las fallas no fueron de actitud sino de **organización, visibilidad y verificación**: tablero no visible, wiki dispersa, bitácora de una sola semana y falta de revisión previa a la entrega.
 - **Limitación de la coevaluación:** una escala Sí/No respondida "Sí" por todos no permite distinguir fortalezas ni oportunidades de mejora individuales. Para la iteración 1 se necesita una coevaluación con más detalle.
 - **Lo que confirma la segunda semana:** una vez repartidas las correcciones con responsable, todos los comentarios de la semana 1 quedaron atendidos (ver [Retroalimentación semana 1](Retroalimentaci%C3%B3n-semana-1)). Las tareas con responsable y fecha se cumplen; las que dependen de "alguien" se acumulan al final.
 
@@ -35,7 +35,7 @@ Cada integrante diligenció cuatro formularios (uno sobre sí mismo y uno por ca
 - **Visibilidad del tablero:** el tablero no estaba accesible ni enlazado de forma clara para el evaluador, por lo que no se reconoció el trabajo de columnas, milestones y responsables.
 - **Organización de la wiki:** la información de cada HU estaba repartida en varias secciones (detalle, tareas y diseño), y los sprints no tenían subsecciones.
 - **Diseño por rol:** el prototipo no diferenciaba las funcionalidades del visitante y del coleccionista.
-- **Evidencia de reuniones:** solo quedó documentada la reunión de una de las dos semanas, y sin captura.
+- **Bitácora de reuniones:** en la primera revisión solo estaba documentada la reunión de una de las dos semanas.
 - **Revisión previa a la entrega:** no se verificó la entrega como la vería el evaluador (sin sesión iniciada) antes de enviarla.
 - **Carga al final:** buena parte de la documentación se concentró en el último día antes de la entrega.
 
@@ -54,7 +54,7 @@ Cada integrante diligenció cuatro formularios (uno sobre sí mismo y uno por ca
 
 | # | Decisión | Por qué (insumo) | Responsable | Cuándo |
 |---|---|---|---|---|
-| 1 | Tomar una captura del huddle al inicio de cada reunión de los lunes y adjuntarla al acta ese mismo día. | Evidencia de reuniones (54/100) | Tibisay | Cada lunes |
+| 1 | Tomar una captura del huddle al inicio de cada reunión de los lunes y adjuntarla al acta ese mismo día. | Evidencia de reuniones exigida desde la semana 3 | Tibisay | Cada lunes |
 | 2 | Cada integrante entrega su parte (PR o página de la wiki) a más tardar el **viernes** anterior a cada entrega; el sábado se hace la revisión conjunta. | Carga concentrada al final | Todos | Cada entrega |
 | 3 | Revisar repositorio, wiki y tablero sin sesión iniciada antes del cierre. | Revisión previa a la entrega | Óscar | Sábado anterior a cada entrega |
 | 4 | Toda tarea se trabaja como issue con responsable, milestone y estado actualizado en el tablero; los bloqueos se avisan en Slack en menos de 24 horas y se redistribuyen en la reunión del lunes. | Visibilidad del tablero y tareas sin responsable | Todos | Permanente |
