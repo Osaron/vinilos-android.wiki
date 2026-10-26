@@ -46,7 +46,7 @@ Cada integrante diligenció cuatro formularios (uno sobre sí mismo y uno por ca
 | Separar los flujos de visitante y coleccionista con una pantalla inicial de selección de rol | Donaldo | ✅ Hecho |
 | Reorganizar el backlog en una subsección con una página por HU (criterios, puntos, sprint, tareas y diseño) | Hernán | ✅ Hecho |
 | Hacer público el tablero, poner fechas a los milestones y mostrar milestone, responsable y etiquetas | Tibisay | ✅ Hecho |
-| Documentar el acta de cada reunión con evidencia (captura o grabación) | Tibisay | 🔄 Parcial: actas 01 y 02 sin captura; el Acta 03 ya tiene evidencia |
+| Documentar el acta de cada reunión con evidencia (captura o grabación) | Tibisay | ✅ Completo: actas 01, 02, 03 ya tiene evidencia |
 | Organizar la wiki con subsecciones por sprint y registrar cómo se atiende la retroalimentación | Óscar | ✅ Hecho |
 | Revisar la entrega sin sesión iniciada antes de enviarla | Todos | ✅ Hecho en las entregas siguientes |
 
