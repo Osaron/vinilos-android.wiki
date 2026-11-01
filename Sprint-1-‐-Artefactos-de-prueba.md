@@ -66,7 +66,7 @@ Resultado de las pruebas unitarias y de integración en CI: 10 de 10 en verde.
 
 ### Validación de la release W4
 
-La ejecución [41266010789](https://github.com/Osaron/vinilos-android/actions/runs/41266010789) corresponde al PR #48, rama release/0.1.0-sprint1, head 4e1d578. Iniciada el 31 de octubre (Colombia); compilación/unitarias/lint y emuladores API 21/29/34 están en curso. No se declara aprobada hasta revisar sus resultados. El código de app y pruebas coincide exactamente con develop 700475e; las diferencias adicionales son documentales. Los resultados históricos siguientes conservan su fecha y versión.
+La ejecución [41266010789](https://github.com/Osaron/vinilos-android/actions/runs/41266010789) corresponde al PR #48, rama release/0.1.0-sprint1, head 4e1d578. Iniciada el 31 de octubre (Colombia). Compilación, unitarias, lint, APK y suites en API 29 y API 34 aprobados. API 21 continúa en ejecución; última salida revisada: 11 de 17 casos completados, sin fallos reportados hasta ese punto. No se declara aprobada la matriz completa. El artefacto vinilos-debug fue generado por el job build para head 4e1d578; no es todavía una release final sobre main. El código de app y pruebas coincide exactamente con develop 700475e; las diferencias adicionales son documentales. Los resultados históricos siguientes conservan su fecha y versión.
 
 
 | Versión de Android | Emulador | Fecha | Resultado | Evidencia |
