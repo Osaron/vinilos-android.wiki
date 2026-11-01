@@ -27,10 +27,10 @@ El [PR #42](https://github.com/Osaron/vinilos-android/pull/42) prepara develop �
 - [x] Evidencia de pruebas registrada en Artefactos de prueba.
 - [x] Guía de construcción y ejecución actualizada en README mediante PR #39.
 - [x] Issues de implementación HU01/HU02 cerrados con trazabilidad.
-- [ ] Comprobar estados finales del tablero del proyecto.
+- [x] Tablero sincronizado: los ocho issues HU01/HU02 cerrados pasaron a Done; vista observada con 9 tarjetas Done, 28 TO-DO y cero en Diseño, Implementación, Integración y Pruebas.
 - [ ] Validar retrospectiva y acciones con los cuatro integrantes.
 - [ ] Revisión de otro integrante e integración del PR de release.
-- [ ] Verificar checks del commit final; publicar tag, release y APK del mismo commit.
+- [ ] Verificar checks del commit final; publicar tag, release y APK del mismo commit. La consulta de checks de develop 700475e devolvió cero checks; las ejecuciones anteriores aprobadas no se atribuyen a ese SHA.
 - [ ] Completar enlaces y evidencias exigidos por la rúbrica vigente y confirmar envío en Coursera.
 
 Antes del envío revisar la rúbrica y el [seguimiento de retroalimentación](Retroalimentación-semana-1). No marcar comentarios como resueltos sin evidencia.
