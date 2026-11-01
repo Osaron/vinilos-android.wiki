@@ -6,6 +6,38 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | 2 | 14 de octubre de 2026 · 8:00–10:00 p. m. | [Acta 02](#acta-02--inception-semana-2) |
 | 3 | 19 de octubre de 2026 · 8:00–9:00 p. m. | [Acta 03](#acta-03--iteración-1-semana-3) |
 
+## Preparación del acta 04 · Cierre de Sprint 1, semana 4
+
+> **Borrador para la reunión prevista el domingo 1 de noviembre de 2026.** No acredita una reunión realizada. Completar los datos y sustituir este aviso después de que el equipo se reúna.
+
+| Campo | Registro a completar durante la reunión |
+|---|---|
+| Fecha prevista | Domingo, 1 de noviembre de 2026 |
+| Horario y duración | Pendiente de registrar hora real de inicio y fin, Colombia (GMT-5) |
+| Medio | Pendiente de confirmar |
+| Asistentes | Registrar únicamente quienes participen efectivamente |
+| Objetivo | Revisar y cerrar HU01/HU02, la release/APK y las evidencias exigidas para W4 |
+
+### Agenda preparada
+
+1. Revisar [PR #48](https://github.com/Osaron/vinilos-android/pull/48), que sustituye al #42 por conflictos; confirmar revisión y checks.
+2. Validar catálogo, búsqueda, detalle y retorno, arquitectura y resultados de pruebas; conservar el reparto ya acordado para el domingo.
+3. Confirmar release final y APK del mismo SHA en main, con configuración del backend e instalación comprobadas.
+4. Revisar la entrega de Retrospectiva Inception W3 y los enlaces de las actividades W4 en Coursera.
+5. Registrar decisiones, bloqueos y compromisos con responsable y plazo real.
+
+### Registro posterior a la reunión
+
+- Temas efectivamente tratados: pendiente.
+- Decisiones y validación del equipo: pendiente.
+- Compromisos, responsables y plazos: pendiente.
+- Release, SHA y resultados revisados: pendiente.
+- Evidencia: añadir captura o enlace si se dispone; el acta final debe describir la reunión real.
+
+[Checklist de entrega](https://github.com/Osaron/vinilos-android/wiki/Sprint-1). La rúbrica admite acta, bitácora o video; no exige video de demostración en las instrucciones revisadas.
+
+---
+
 ## Acta 03 · Iteración 1, semana 3
 
 | Campo | Información |
