@@ -13,20 +13,24 @@
 
 ## Cierre y revisión de la entrega
 
-**Fecha límite oficial:** 1 de noviembre de 2026, 11:59 p. m., Colombia (GMT-5). Consultada en Coursera el 18 de octubre de 2026.
+**Fecha registrada para Sprint 1:** 1 de noviembre de 2026, 11:59 p. m., Colombia (GMT-5), según la consulta documentada el 18 de octubre. Confirmar en Coursera antes del envío. Se retiraron de esta página las fechas contradictorias de otras iteraciones.
 
-Antes del envío, revisar la rúbrica de esta iteración y el [seguimiento de retroalimentación](Retroalimentación-semana-1). Mantener los ajustes anteriores, incorporar los comentarios nuevos y enlazar sus evidencias. Las observaciones pendientes no deben marcarse como resueltas sin verificación.
+### Estado al 31 de octubre de 2026
 
+HU01 y HU02 están implementadas en develop. Los issues #1 a #8 se cerraron con evidencia de implementación y pruebas. El [PR #47](https://github.com/Osaron/vinilos-android/pull/47) agrega escenarios y corrige BUG-01. Los resultados detallados se conservan en Artefactos de prueba; las pruebas contra backend real son opt-in y se distinguen de las pruebas con repositorio controlado.
 
-## Cierre y revisión de la entrega
+El [PR #42](https://github.com/Osaron/vinilos-android/pull/42) prepara develop → main para el cierre. **Release final y APK actualizados pendientes:** el release v0.1.0-w3 es el avance anterior y no incluye automáticamente los cambios posteriores.
 
-**Fecha límite oficial:** 15 de noviembre de 2026, 11:59 p. m., Colombia (GMT-5). Consultada en Coursera el 18 de octubre de 2026.
+### Checklist de entrega
 
-Antes del envío, revisar la rúbrica de esta iteración y el [seguimiento de retroalimentación](Retroalimentación-semana-1). Mantener los ajustes anteriores, incorporar los comentarios nuevos y enlazar sus evidencias. Las observaciones pendientes no deben marcarse como resueltas sin verificación.
+- [x] Catálogo HU01 y detalle HU02 integrados en develop.
+- [x] Evidencia de pruebas registrada en Artefactos de prueba.
+- [x] Guía de construcción y ejecución actualizada en README mediante PR #39.
+- [x] Issues de implementación HU01/HU02 cerrados con trazabilidad.
+- [ ] Comprobar estados finales del tablero del proyecto.
+- [ ] Validar retrospectiva y acciones con los cuatro integrantes.
+- [ ] Revisión de otro integrante e integración del PR de release.
+- [ ] Verificar checks del commit final; publicar tag, release y APK del mismo commit.
+- [ ] Completar enlaces y evidencias exigidos por la rúbrica vigente y confirmar envío en Coursera.
 
-
-## Cierre y revisión de la entrega
-
-**Fecha límite oficial:** 28 de noviembre de 2026, 11:59 p. m., Colombia (GMT-5). Consultada en Coursera el 18 de octubre de 2026.
-
-Antes del envío, revisar la rúbrica de esta iteración y el [seguimiento de retroalimentación](Retroalimentación-semana-1). Mantener los ajustes anteriores, incorporar los comentarios nuevos y enlazar sus evidencias. Las observaciones pendientes no deben marcarse como resueltas sin verificación.
+Antes del envío revisar la rúbrica y el [seguimiento de retroalimentación](Retroalimentación-semana-1). No marcar comentarios como resueltos sin evidencia.
