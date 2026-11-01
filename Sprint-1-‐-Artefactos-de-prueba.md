@@ -64,6 +64,11 @@ Resultado de las pruebas unitarias y de integración en CI: 10 de 10 en verde.
 
 ## 3. Ejecución
 
+### Validación de la release W4
+
+La ejecución [41266010789](https://github.com/Osaron/vinilos-android/actions/runs/41266010789) corresponde al PR #48, rama release/0.1.0-sprint1, head 4e1d578. Iniciada el 31 de octubre (Colombia); compilación/unitarias/lint y emuladores API 21/29/34 están en curso. No se declara aprobada hasta revisar sus resultados. El código de app y pruebas coincide exactamente con develop 700475e; las diferencias adicionales son documentales. Los resultados históricos siguientes conservan su fecha y versión.
+
+
 | Versión de Android | Emulador | Fecha | Resultado | Evidencia |
 |---|---|---|---|---|
 | API 21 (5.0 Lollipop) | Emulador x86_64 en GitHub Actions (Android 5.0.2) | 25 oct 2026 | ✅ 7/7 Espresso (100 %) | [run 40244620879](https://github.com/Osaron/vinilos-android/actions/runs/40244620879) · artefacto android-test-reports-api-21 |
