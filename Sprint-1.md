@@ -40,6 +40,6 @@ Antes del envío revisar la rúbrica y el [seguimiento de retroalimentación](Re
 
 [Fuente oficial](https://www.coursera.org/learn/ingenieria-de-software-para-aplicaciones-moviles/supplement/KVcUl/llego-la-hora-de-la-iteracion-1-de-desarrollo). Prácticas ágiles: 15 puntos; documentación: 5; diseño y construcción: 40; calidad: 40. Se exigen diagramas de clases, paquetes y componentes, patrones MVVM/Repository/Service Adapter, API REST, README reproducible, escenarios por HU, resultados y defectos, compatibilidad desde Android L y release/APK en main.
 
-No se exige video de demostración en estas instrucciones. La evidencia de reuniones W3 y W4 puede ser acta, bitácora o video. Reunión W4 aparece sin enviar: completar el acta después de la reunión real del 1 de noviembre y registrar su enlace en la actividad. La captura es evidencia complementaria si está disponible.
+No se exige video de demostración en estas instrucciones. La evidencia de reuniones W3 y W4 puede ser acta, bitácora o video. La reunión W4 del 1 de noviembre está documentada en el [Acta 04, con captura de los cuatro integrantes](Actas-de-reunión#acta-04--cierre-de-sprint-1-semana-4). Queda por confirmar el registro de este enlace y el envío en la actividad de Coursera.
 
 [Checklist y preparación de cierre en el PR de release](https://github.com/Osaron/vinilos-android/blob/release/0.1.0-sprint1/docs/entrega-sprint1.md). El reparto previamente acordado por el equipo se conserva; la reunión confirma responsables y avances reales.
