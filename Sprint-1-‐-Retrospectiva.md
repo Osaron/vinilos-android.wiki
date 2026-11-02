@@ -22,7 +22,7 @@ Se implementaron el catálogo de álbumes (HU01) y el detalle del álbum con can
 | Situación | Efecto | Aprendizaje |
 |---|---|---|
 | Estados del tablero y de los issues desactualizados frente a los PR integrados | La planificación visible no reflejaba el avance real | Actualizar tarea y evidencia durante cada integración |
-| Fechas contradictorias en el índice del sprint | Riesgo de confusión al organizar el cierre | Mantener una fecha oficial y revisar los índices antes de entregar |
+| APK no disponible como archivo de la release en la evaluación del avance W3 | El profesor indicó adjuntar el APK a los archivos de la release al generar el tag de versión | Observación atendida en W4: APK vinilos-v0.1.0-debug.apk publicado en Assets de la release v0.1.0, descargado e instalado satisfactoriamente en Nexus 5 API 21 |
 | Diferencia entre el avance W3 y los cambios posteriores de develop | Riesgo de entregar un APK anterior al código documentado | Identificar claramente cada release y su código probado |
 | Conflictos del PR #42 después del squash de la entrega anterior | Trabajo adicional de integración al cierre | El PR #48 permitió preparar la release desde main y conservar los cambios de develop; revisar divergencias con anticipación |
 | Diferencias visuales en API 21 | Superposición y contraste inadecuados en pantallas | Probar desde temprano en la versión mínima de Android |
@@ -42,8 +42,22 @@ Plan de seguimiento derivado del análisis del sprint. Los roles corresponden a 
 | Ejecutar pruebas en la API mínima y mantener la matriz de CI | Desarrollo y pruebas | Durante la implementación de cada HU | Resultados de API 21 y versiones adicionales registrados |
 | Probar el APK descargado de la release, además del ejecutado desde Android Studio | Pruebas e integración | Antes del envío de cada iteración | Instalación y recorrido de aceptación comprobados sobre el archivo publicado |
 | Documentar serial del emulador, entorno y procedimiento de instalación | Pruebas | En cada validación manual | Registro reproducible del dispositivo y del resultado |
-| Revisar fechas, navegación, enlaces y nombres de entregables | Documentación | Antes del cierre de cada iteración | Wiki consistente y entregables localizables |
+| Revisar navegación, enlaces y nombres de entregables | Documentación | Antes del cierre de cada iteración | Wiki consistente y entregables localizables |
+| Incorporar una comprobación obligatoria de publicación del APK en el checklist de cada entrega | Integración, con verificación de otro integrante | Antes de enviar cada avance o cierre en Coursera | Tag y release publicados; APK adjunto en Assets; descarga e instalación verificadas; enlace a la release en README |
 | Reservar tiempo para pruebas finales, correcciones y publicación | Coordinación del equipo | Desde la planificación del sprint | Hitos internos previos al vencimiento oficial |
+
+### Control preventivo de publicación del APK
+
+Para evitar repetir la observación de W3, se establece como mejora del proceso revisar la siguiente lista en cada entrega. La revisión debe completarse antes del envío en Coursera y debe comprobarla un integrante distinto de quien publica la release.
+
+- [ ] Crear el tag y publicar la release correspondiente al avance o cierre.
+- [ ] Adjuntar el archivo .apk en Assets de esa release.
+- [ ] Comprobar la correspondencia entre el APK, el código probado y la versión publicada.
+- [ ] Descargar el APK desde la release e instalarlo en el emulador de prueba.
+- [ ] Ejecutar el recorrido básico de aceptación y registrar el resultado.
+- [ ] Verificar que el README enlace a la release y registrar la revisión en la tarea de cierre.
+
+**Aplicación en W4:** la release v0.1.0 contiene el APK descargable; su instalación finalizó con Success en Nexus 5 API 21 y se comprobó catálogo, detalle, canciones y regreso. La lista anterior es reutilizable para las próximas entregas.
 
 ## 5. Prácticas que debemos mantener
 
