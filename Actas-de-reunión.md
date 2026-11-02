@@ -50,7 +50,7 @@ Se conserva el reparto de trabajo documentado previamente. La captura no contien
 
 ### 5. Evidencia de asistencia y pantalla compartida
 
-<img width="2040" height="1136" alt="image(20261102-014817)" src="https://github.com/user-attachments/assets/39262f34-50da-4f65-be1c-f393506ae0de" />
+<img width="1100" alt="Reunión W4 del equipo Vinilos, 1 de noviembre de 2026" src="https://github.com/user-attachments/assets/39262f34-50da-4f65-be1c-f393506ae0de" />
 
 
 **Fuente:** captura de la reunión del equipo. El reloj visible indica 7:59 p. m. y fecha 11/1/2026, consistente con el domingo 1 de noviembre previsto para la sesión.
