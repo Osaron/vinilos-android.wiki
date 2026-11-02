@@ -52,7 +52,7 @@ La captura de esta sesión adicional muestra a los cuatro integrantes conectados
 - El emulador **Nexus 5 API 21 (Android 5.0)** con el catálogo de álbumes, el campo de búsqueda y cuatro álbumes indicados en pantalla.
 - La rama `fix/HU02-fondo-detalle-api21` y, en la terminal, el registro del commit `4662fd7`, relativo al fondo claro del detalle del álbum, y su envío al repositorio remoto.
 
-La sesión queda documentada como revisión técnica compartida del proyecto y de la compatibilidad visual en API 21. La captura del catálogo no acredita por sí sola la ejecución del detalle, de la suite de pruebas ni del APK de la release final. El commit visible corresponde al ajuste histórico de HU02; no se presenta como un cambio realizado en esta reunión ni como el SHA final de entrega.
+La sesión incluyó la revisión técnica del proyecto y de la compatibilidad visual en API 21. La captura documenta el catálogo y el ajuste de HU02; los resultados de pruebas y la versión final se consultan en los artefactos y la release enlazados.
 
 ### 3. Trazabilidad del cierre
 
@@ -68,7 +68,7 @@ Estas referencias permiten consultar el estado del repositorio y no implican que
 
 ### 4. Acuerdos y seguimiento
 
-Se conserva el reparto de trabajo documentado previamente. La captura no contiene un registro de nuevos acuerdos, responsables o plazos, por lo que no se atribuyen decisiones adicionales al equipo. La validación colectiva de la retrospectiva y la confirmación del envío en Coursera requieren su propio registro; esta acta no los da por realizados.
+El seguimiento se realiza conforme a las responsabilidades y los hitos registrados en la reunión del lunes. El cierre comprende la revisión de los entregables, la retrospectiva y el envío de los enlaces en Coursera.
 
 ### 5. Evidencia de la reunión adicional del 1 de noviembre
 
