@@ -2,7 +2,7 @@
 
 **Grupo: Equipo 11 · ChatGP Team · HU01 y HU02**
 
-**Estado: propuesta basada en evidencias del repositorio, preparada el 31 de octubre de 2026. Pendiente de validación por los cuatro integrantes.** No constituye acta de una reunión realizada ni atribuye opiniones o acuerdos no confirmados.
+**Estado: propuesta basada en evidencias del repositorio, preparada el 31 de octubre de 2026. Pendiente de validación por los cuatro integrantes.** Las observaciones y acciones propuestas están sujetas a validación del equipo.
 
 ## ¿Qué salió bien?
 
@@ -26,6 +26,6 @@ Responsables y fechas siguientes son propuestas para confirmar con el equipo.
 
 ## Validación del equipo pendiente
 
-En la reunión de cierre, confirmar o ajustar estas observaciones, responsables y compromisos; registrar fecha real y participantes en el acta correspondiente. No inventar asistencia ni retroalimentación.
+En la reunión de cierre, confirmar o ajustar estas observaciones, responsables y compromisos; registrar fecha real y participantes en el acta correspondiente.
 
 [← Volver a Sprint 1](Sprint-1)
