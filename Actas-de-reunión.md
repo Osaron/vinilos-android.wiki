@@ -1,40 +1,61 @@
-Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **Slack**; la franja habitual de los lunes y las reglas vigentes están en [Reglas de trabajo y contrato](Reglas-de-trabajo-y-contrato).
+Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **Slack** y se documenta el medio utilizado en cada sesión; la franja habitual de los lunes y las reglas vigentes están en [Reglas de trabajo y contrato](Reglas-de-trabajo-y-contrato).
 
 | Semana | Fecha y horario (Colombia) | Registro |
 |---|---|---|
 | 1 | 9 de octubre de 2026 · 1:00–2:00 p. m. | [Acta 01](#acta-01--inception-semana-1) |
 | 2 | 14 de octubre de 2026 · 8:00–10:00 p. m. | [Acta 02](#acta-02--inception-semana-2) |
 | 3 | 19 de octubre de 2026 · 8:00–9:00 p. m. | [Acta 03](#acta-03--iteración-1-semana-3) |
+| 4 | 1 de noviembre de 2026 · captura a las 7:59 p. m. (hora del equipo de captura) | [Acta 04](#acta-04--cierre-de-sprint-1-semana-4) |
 
-## Preparación del acta 04 · Cierre de Sprint 1, semana 4
+## Acta 04 · Cierre de Sprint 1, semana 4
 
-> **Borrador para la reunión prevista el domingo 1 de noviembre de 2026.** No acredita una reunión realizada. Completar los datos y sustituir este aviso después de que el equipo se reúna.
+### 1. Información general
 
-| Campo | Registro a completar durante la reunión |
+| Campo | Información |
 |---|---|
-| Fecha prevista | Domingo, 1 de noviembre de 2026 |
-| Horario y duración | Pendiente de registrar hora real de inicio y fin, Colombia (GMT-5) |
-| Medio | Pendiente de confirmar |
-| Asistentes | Registrar únicamente quienes participen efectivamente |
-| Objetivo | Revisar y cerrar HU01/HU02, la release/APK y las evidencias exigidas para W4 |
+| Proyecto | Vinilos · ChatGP Team |
+| Etapa | Sprint 1 · Semana 4 · HU01 y HU02 |
+| Fecha | Domingo, 1 de noviembre de 2026 |
+| Hora de la evidencia | 7:59 p. m., según el reloj visible del equipo de captura; zona horaria no visible |
+| Inicio, fin y duración | No registrados en la evidencia disponible |
+| Medio | Videollamada con pantalla compartida (interfaz de Google Meet) |
+| Participantes | Tibisay Paola Tarazona Uribe; Donaldo Andrés Gándara Correa; Hernán Enrique Gordillo Garzón; Oscar Andrés Rondón Estupiñán |
+| Objeto del registro | Documentar la sesión del equipo y la revisión técnica visible de Vinilos como evidencia de reunión de la semana 4 |
 
-### Agenda preparada
+### 2. Desarrollo y evidencia de la sesión
 
-1. Revisar [PR #48](https://github.com/Osaron/vinilos-android/pull/48), que sustituye al #42 por conflictos; confirmar revisión y checks.
-2. Validar catálogo, búsqueda, detalle y retorno, arquitectura y resultados de pruebas; conservar el reparto ya acordado para el domingo.
-3. Confirmar release final y APK del mismo SHA en main, con configuración del backend e instalación comprobadas.
-4. Revisar la entrega de Retrospectiva Inception W3 y los enlaces de las actividades W4 en Coursera.
-5. Registrar decisiones, bloqueos y compromisos con responsable y plazo real.
+La captura de la reunión muestra a los cuatro integrantes conectados y una pantalla compartida de Android Studio con el proyecto Vinilos. Se observan:
 
-### Registro posterior a la reunión
+- El README del proyecto y la identificación de los integrantes del ChatGP Team.
+- El emulador **Nexus 5 API 21 (Android 5.0)** con el catálogo de álbumes, el campo de búsqueda y cuatro álbumes indicados en pantalla.
+- La rama `fix/HU02-fondo-detalle-api21` y, en la terminal, el registro del commit `4662fd7`, relativo al fondo claro del detalle del álbum, y su envío al repositorio remoto.
 
-- Temas efectivamente tratados: pendiente.
-- Decisiones y validación del equipo: pendiente.
-- Compromisos, responsables y plazos: pendiente.
-- Release, SHA y resultados revisados: pendiente.
-- Evidencia: añadir captura o enlace si se dispone; el acta final debe describir la reunión real.
+La sesión queda documentada como revisión técnica compartida del proyecto y de la compatibilidad visual en API 21. La captura del catálogo no acredita por sí sola la ejecución del detalle, de la suite de pruebas ni del APK de la release final. El commit visible corresponde al ajuste histórico de HU02; no se presenta como un cambio realizado en esta reunión ni como el SHA final de entrega.
 
-[Checklist de entrega](https://github.com/Osaron/vinilos-android/wiki/Sprint-1). La rúbrica admite acta, bitácora o video; no exige video de demostración en las instrucciones revisadas.
+### 3. Trazabilidad del cierre
+
+| Elemento | Referencia |
+|---|---|
+| Ajuste del detalle visible en la terminal | [PR #44: fondo del detalle en API 21](https://github.com/Osaron/vinilos-android/pull/44) |
+| Integración del cierre del Sprint 1 | [PR #48, fusionado](https://github.com/Osaron/vinilos-android/pull/48) |
+| Versión de cierre | [Release v0.1.0](https://github.com/Osaron/vinilos-android/releases/tag/v0.1.0) |
+| Pruebas y resultados | [Artefactos de prueba del Sprint 1](Sprint-1-‐-Artefactos-de-prueba) |
+| Seguimiento de entrega | [Sprint 1](Sprint-1) |
+
+Estas referencias permiten consultar el estado del repositorio y no implican que todos sus resultados se hayan mostrado durante la videollamada.
+
+### 4. Acuerdos y seguimiento
+
+Se conserva el reparto de trabajo documentado previamente. La captura no contiene un registro de nuevos acuerdos, responsables o plazos, por lo que no se atribuyen decisiones adicionales al equipo. La validación colectiva de la retrospectiva y la confirmación del envío en Coursera requieren su propio registro; esta acta no los da por realizados.
+
+### 5. Evidencia de asistencia y pantalla compartida
+
+<img width="2040" height="1136" alt="image(20261102-014817)" src="https://github.com/user-attachments/assets/39262f34-50da-4f65-be1c-f393506ae0de" />
+
+
+**Fuente:** captura de la reunión del equipo. El reloj visible indica 7:59 p. m. y fecha 11/1/2026, consistente con el domingo 1 de noviembre previsto para la sesión.
+
+[← Volver al seguimiento del Sprint 1](Sprint-1)
 
 ---
 
@@ -262,3 +283,4 @@ La franja de reunión semanal quedó establecida para los lunes de 8:00 p. m. a 
 Los compromisos establecidos en el contrato de equipo serán objeto de seguimiento durante las reuniones semanales.
 
 Las nuevas decisiones, los impedimentos y los acuerdos adicionales se documentarán en las actas correspondientes.
+
