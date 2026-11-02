@@ -29,6 +29,19 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 
 El equipo se reunió el lunes 26 de octubre de 2026, en cumplimiento de la reunión semanal obligatoria establecida en el contrato de trabajo. Esta sesión se registra como la reunión ordinaria de la semana 4.
 
+En esta reunión se distribuyeron las responsabilidades para cerrar HU01 y HU02 durante la semana del 26 de octubre al 1 de noviembre:
+
+| Integrante | Responsabilidades asignadas |
+|---|---|
+| Oscar Andrés Rondón Estupiñán | Liderar las pruebas funcionales de HU01/HU02; completar los escenarios Espresso de catálogo, detalle, estados y navegación; corregir los defectos funcionales encontrados y publicar los reportes, distinguiendo las pruebas controladas de la validación contra BackVynils real. |
+| Donaldo Andrés Gándara Correa | Liderar compatibilidad y construcción; reproducir el proyecto desde un clon limpio; validar Android 5.0/API 21 y las versiones adicionales de CI; corregir problemas de entorno e interfaz, conservar los fondos corregidos, completar el README y generar el APK del corte integrado. |
+| Hernán Enrique Gordillo Garzón | Realizar la revisión técnica de PR y la integración según GitFlow; comprobar la coherencia de MVVM, Repository y Service Adapter; coordinar la aceptación con Tibisay y preparar/publicar la release final en main con APK y trazabilidad al código probado. |
+| Tibisay Paola Tarazona Uribe | Validar los criterios de aceptación sobre el corte integrado; revisar la coherencia entre pantallas, escenarios y evidencias; organizar la revisión final de wiki y tablero y documentar el acta W4. |
+
+**Hitos acordados:** integración del código el jueves 29 de octubre; pruebas y correcciones el viernes 30; cierre y entrega el domingo 1 de noviembre de 2026 antes de las 11:59 p. m., hora Colombia (GMT-5). El alcance de este cierre se mantiene en HU01/HU02 y se conserva la release W3 como evidencia del avance anterior.
+
+El reparto registra los compromisos de la reunión del lunes; su cumplimiento se consulta en los PR, reportes de pruebas y release correspondientes.
+
 #### Reunión adicional de cierre y entrega · Domingo 1 de noviembre
 
 Adicionalmente, el equipo se reunió el domingo 1 de noviembre de 2026 para consolidar los entregables y realizar el cierre de la entrega del Sprint 1.
