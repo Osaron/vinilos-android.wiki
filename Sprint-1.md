@@ -28,7 +28,7 @@ El [PR #48](https://github.com/Osaron/vinilos-android/pull/48), desde release/0.
 - [x] Guía de construcción y ejecución actualizada en README mediante PR #39.
 - [x] Issues de implementación HU01/HU02 cerrados con trazabilidad.
 - [x] Tablero sincronizado: los ocho issues HU01/HU02 cerrados pasaron a Done; vista observada con 9 tarjetas Done, 28 TO-DO y cero en Diseño, Implementación, Integración y Pruebas.
-- [ ] Confirmar la entrega en Coursera de Retrospectiva Inception W3: el documento de la wiki ya existe. La retrospectiva del Sprint 1 permanece como propuesta para validar con el equipo y no reemplaza la del Inception.
+- [ ] Confirmar la entrega en Coursera de Retrospectiva Inception W3: el documento de la wiki ya existe. La [retrospectiva del Sprint 1](Sprint-1-‐-Retrospectiva) está documentada con resultados, dificultades y acciones de mejora; corresponde a una etapa distinta de la retrospectiva del Inception.
 - [ ] Revisión de otro integrante e integración del PR de release.
 - [ ] Verificar checks del commit final; publicar tag, release y APK del mismo commit. La consulta de checks de develop 700475e devolvió cero checks; las ejecuciones anteriores aprobadas no se atribuyen a ese SHA.
 - [ ] Completar enlaces y evidencias exigidos por la rúbrica vigente y confirmar envío en Coursera.
