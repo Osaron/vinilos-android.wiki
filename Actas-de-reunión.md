@@ -5,7 +5,7 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | 1 | 9 de octubre de 2026 · 1:00–2:00 p. m. | [Acta 01](#acta-01--inception-semana-1) |
 | 2 | 14 de octubre de 2026 · 8:00–10:00 p. m. | [Acta 02](#acta-02--inception-semana-2) |
 | 3 | 19 de octubre de 2026 · 8:00–9:00 p. m. | [Acta 03](#acta-03--iteración-1-semana-3) |
-| 4 | 1 de noviembre de 2026 · captura a las 7:59 p. m. (hora del equipo de captura) | [Acta 04](#acta-04--cierre-de-sprint-1-semana-4) |
+| 4 | Lunes 26 de octubre de 2026 · reunión obligatoria; domingo 1 de noviembre · sesión adicional de entrega | [Acta 04](#acta-04--cierre-de-sprint-1-semana-4) |
 
 ## Acta 04 · Cierre de Sprint 1, semana 4
 
@@ -15,16 +15,25 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 |---|---|
 | Proyecto | Vinilos · ChatGP Team |
 | Etapa | Sprint 1 · Semana 4 · HU01 y HU02 |
-| Fecha | Domingo, 1 de noviembre de 2026 |
-| Hora de la evidencia | 7:59 p. m., según el reloj visible del equipo de captura; zona horaria no visible |
+| Reunión semanal obligatoria | Lunes, 26 de octubre de 2026 |
+| Reunión adicional de cierre y entrega | Domingo, 1 de noviembre de 2026 |
+| Hora de la evidencia de la sesión adicional | 7:59 p. m., según el reloj visible del equipo de captura; zona horaria no visible |
 | Inicio, fin y duración | No registrados en la evidencia disponible |
-| Medio | Videollamada con pantalla compartida (interfaz de Google Meet) |
+| Medio de la sesión adicional | Videollamada con pantalla compartida (interfaz de Google Meet) |
 | Participantes | Tibisay Paola Tarazona Uribe; Donaldo Andrés Gándara Correa; Hernán Enrique Gordillo Garzón; Oscar Andrés Rondón Estupiñán |
-| Objeto del registro | Documentar la sesión del equipo y la revisión técnica visible de Vinilos como evidencia de reunión de la semana 4 |
+| Objeto del registro | Documentar la reunión semanal obligatoria y la sesión adicional para consolidar y entregar los productos del Sprint 1 |
 
-### 2. Desarrollo y evidencia de la sesión
+### 2. Desarrollo de las reuniones
 
-La captura de la reunión muestra a los cuatro integrantes conectados y una pantalla compartida de Android Studio con el proyecto Vinilos. Se observan:
+#### Reunión semanal obligatoria · Lunes 26 de octubre
+
+El equipo se reunió el lunes 26 de octubre de 2026, en cumplimiento de la reunión semanal obligatoria establecida en el contrato de trabajo. Esta sesión se registra como la reunión ordinaria de la semana 4.
+
+#### Reunión adicional de cierre y entrega · Domingo 1 de noviembre
+
+Adicionalmente, el equipo se reunió el domingo 1 de noviembre de 2026 para consolidar los entregables y realizar el cierre de la entrega del Sprint 1.
+
+La captura de esta sesión adicional muestra a los cuatro integrantes conectados y una pantalla compartida de Android Studio con el proyecto Vinilos. Se observan:
 
 - El README del proyecto y la identificación de los integrantes del ChatGP Team.
 - El emulador **Nexus 5 API 21 (Android 5.0)** con el catálogo de álbumes, el campo de búsqueda y cuatro álbumes indicados en pantalla.
@@ -48,7 +57,7 @@ Estas referencias permiten consultar el estado del repositorio y no implican que
 
 Se conserva el reparto de trabajo documentado previamente. La captura no contiene un registro de nuevos acuerdos, responsables o plazos, por lo que no se atribuyen decisiones adicionales al equipo. La validación colectiva de la retrospectiva y la confirmación del envío en Coursera requieren su propio registro; esta acta no los da por realizados.
 
-### 5. Evidencia de asistencia y pantalla compartida
+### 5. Evidencia de la reunión adicional del 1 de noviembre
 
 <img width="1100" alt="Reunión W4 del equipo Vinilos, 1 de noviembre de 2026" src="https://github.com/user-attachments/assets/39262f34-50da-4f65-be1c-f393506ae0de" />
 
