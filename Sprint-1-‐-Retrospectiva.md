@@ -1,31 +1,65 @@
 # Sprint 1 – Retrospectiva
 
-**Grupo: Equipo 11 · ChatGP Team · HU01 y HU02**
+**Equipo 11 · ChatGP Team · HU01 y HU02**
 
-**Estado: propuesta basada en evidencias del repositorio, preparada el 31 de octubre de 2026. Pendiente de validación por los cuatro integrantes.** Las observaciones y acciones propuestas están sujetas a validación del equipo.
+**Estado documental: finalizado.** Análisis del cierre de la primera iteración, con base en la implementación, los PR, las pruebas y la instalación del APK publicado.
 
-## ¿Qué salió bien?
+## 1. Resultado de la iteración
 
-El catálogo y el detalle se integraron mediante PR separados (#36 y #38). Las pruebas instrumentadas permitieron detectar problemas de teclado y fondos en API 21 y corregirlos (#40, #43 y #44). La matriz de API 21, 29 y 34 aporta evidencia de compatibilidad. El PR #47 amplió escenarios de estados, búsqueda, navegación y rotación y corrigió BUG-01. La wiki distingue repositorios controlados y pruebas contra BackVynils real. El README recibió una guía de ejecución reproducible (#39).
+Se implementaron el catálogo de álbumes (HU01) y el detalle del álbum con canciones y navegación de regreso (HU02). El cierre se integró en main mediante el [PR #48](https://github.com/Osaron/vinilos-android/pull/48) y se publicó la [release v0.1.0](https://github.com/Osaron/vinilos-android/releases/tag/v0.1.0). La validación manual del APK descargado en Nexus 5 API 21 comprobó instalación, carga del catálogo, apertura del detalle, visualización de canciones y regreso con Atrás. Esta comprobación complementa las pruebas automatizadas y no las sustituye.
 
-## ¿Qué se puede mejorar?
+## 2. ¿Qué salió bien?
 
-El tablero y los issues conservaron estados anteriores a la integración, por lo que no reflejaban el avance real. El índice del sprint contenía tres fechas de entrega contradictorias. La versión publicada v0.1.0-w3 quedó detrás de los cambios de develop. Conviene vincular cada tarea con su PR y evidencia al integrarla y reservar tiempo para el cierre de release y documentación. Estas observaciones describen hechos verificables, no evaluaciones personales.
+- **Desarrollo por historias:** catálogo y detalle se trabajaron mediante PR separados (#36 y #38), facilitando su revisión e integración.
+- **Detección y corrección de defectos:** las pruebas permitieron identificar problemas de teclado y fondos en Android 5.0 y corregirlos (#40, #43 y #44). El PR #47 amplió los escenarios de estados, búsqueda, navegación y rotación y corrigió BUG-01.
+- **Compatibilidad:** se mantuvo minSdk 21 y una matriz automatizada de API 21, 29 y 34. La instalación del APK publicado en Nexus 5 API 21 permitió comprobar el recorrido básico en el mínimo de Android requerido.
+- **Trazabilidad:** los PR, los issues, los reportes de pruebas y la release permiten relacionar las funcionalidades entregadas con sus evidencias.
+- **Reproducción del entorno:** el README incorporó requisitos, configuración del backend, construcción e instalación. La estrategia distingue las pruebas con repositorios controlados de las ejecutadas contra BackVynils real.
+- **Coordinación:** el acta W4 documenta la reunión ordinaria del lunes, el reparto de responsabilidades y la sesión adicional de cierre con pantalla compartida.
 
-## Acciones propuestas para el siguiente sprint
+## 3. ¿Qué dificultades encontramos?
 
-Responsables y fechas siguientes son propuestas para confirmar con el equipo.
+| Situación | Efecto | Aprendizaje |
+|---|---|---|
+| Estados del tablero y de los issues desactualizados frente a los PR integrados | La planificación visible no reflejaba el avance real | Actualizar tarea y evidencia durante cada integración |
+| Fechas contradictorias en el índice del sprint | Riesgo de confusión al organizar el cierre | Mantener una fecha oficial y revisar los índices antes de entregar |
+| Diferencia entre el avance W3 y los cambios posteriores de develop | Riesgo de entregar un APK anterior al código documentado | Identificar claramente cada release y su código probado |
+| Conflictos del PR #42 después del squash de la entrega anterior | Trabajo adicional de integración al cierre | El PR #48 permitió preparar la release desde main y conservar los cambios de develop; revisar divergencias con anticipación |
+| Diferencias visuales en API 21 | Superposición y contraste inadecuados en pantallas | Probar desde temprano en la versión mínima de Android |
+| Dos emuladores conectados durante la instalación | ADB no pudo elegir el dispositivo de destino | Identificar el dispositivo y usar su serial con la opción -s |
+| Conflicto de permiso duplicado con la instalación anterior del emulador | El primer intento de instalar el APK descargado falló | Registrar el procedimiento de instalación limpia para el entorno de prueba; tras retirar la app anterior, la instalación finalizó con Success |
 
-| Acción | Responsable propuesto | Momento objetivo | Evidencia de cierre |
+La instalación limpia elimina los datos locales de la app anterior. Se trata de una medida utilizada en el emulador de pruebas, no de una validación de actualización conservando datos.
+
+## 4. Acciones de mejora para la siguiente iteración
+
+Plan de seguimiento derivado del análisis del sprint. Los roles corresponden a las actividades de desarrollo, revisión, pruebas e integración; no representan una nueva asignación nominal de tareas.
+
+| Acción | Rol de seguimiento | Momento de aplicación | Criterio de cumplimiento |
 |---|---|---|---|
-| Actualizar estado de tareas al integrar PR | Autor y revisor de cada PR | En cada integración | Issue, tablero y PR consistentes |
-| Revisar índice, fechas y enlaces de wiki | Tibisay y Óscar | Antes de cada entrega | Índice sin contradicciones y enlaces comprobados |
-| Preparar release desde el código validado | Óscar, con revisión de un compañero | Cierre de Sprint 1 | Tag, APK y checks del mismo commit |
-| Mantener matriz de compatibilidad | Equipo de desarrollo y pruebas | Cada cambio funcional | Resultados API 21, 29 y 34 |
-| Conservar prueba contra backend real separada de los dobles de prueba | Equipo de desarrollo y pruebas | Antes del cierre de cada sprint | Entorno, ejecución y resultados identificados |
+| Vincular issue, PR y resultado de pruebas y actualizar el tablero | Autor y revisor del PR | En cada integración | Estado y enlaces coherentes con el código integrado |
+| Comprobar divergencias entre main y develop | Integración | Antes de preparar la release | Conflictos identificados y resueltos con revisión de cambios |
+| Ejecutar pruebas en la API mínima y mantener la matriz de CI | Desarrollo y pruebas | Durante la implementación de cada HU | Resultados de API 21 y versiones adicionales registrados |
+| Probar el APK descargado de la release, además del ejecutado desde Android Studio | Pruebas e integración | Antes del envío de cada iteración | Instalación y recorrido de aceptación comprobados sobre el archivo publicado |
+| Documentar serial del emulador, entorno y procedimiento de instalación | Pruebas | En cada validación manual | Registro reproducible del dispositivo y del resultado |
+| Revisar fechas, navegación, enlaces y nombres de entregables | Documentación | Antes del cierre de cada iteración | Wiki consistente y entregables localizables |
+| Reservar tiempo para pruebas finales, correcciones y publicación | Coordinación del equipo | Desde la planificación del sprint | Hitos internos previos al vencimiento oficial |
 
-## Validación del equipo pendiente
+## 5. Prácticas que debemos mantener
 
-En la reunión de cierre, confirmar o ajustar estas observaciones, responsables y compromisos; registrar fecha real y participantes en el acta correspondiente.
+Mantener la revisión por otro integrante, el uso de GitFlow, la integración mediante PR y las pruebas automatizadas. Conservar evidencias diferenciadas de pruebas controladas y backend real, y tratar la documentación, el APK y la release como parte del cierre de cada historia e iteración.
+
+## 6. Conclusión
+
+La primera iteración entregó el recorrido de consulta de álbumes y detalle con canciones. La principal mejora para el siguiente sprint consiste en mantener sincronizados el código, el tablero, la documentación y el APK publicado, y anticipar la integración y las pruebas de compatibilidad. La validación manual del APK en API 21 cerró la comprobación básica de instalación y navegación del artefacto distribuido.
+
+## Referencias
+
+- [Release del Sprint 1](https://github.com/Osaron/vinilos-android/releases/tag/v0.1.0)
+- [PR de integración del cierre](https://github.com/Osaron/vinilos-android/pull/48)
+- [Ampliación de escenarios y corrección de BUG-01](https://github.com/Osaron/vinilos-android/pull/47)
+- [Estrategia de pruebas](Sprint-1-‐-Estrategia-de-pruebas)
+- [Artefactos de prueba](Sprint-1-‐-Artefactos-de-prueba)
+- [Acta W4](Actas-de-reunión#acta-04--cierre-de-sprint-1-semana-4)
 
 [← Volver a Sprint 1](Sprint-1)
