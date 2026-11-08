@@ -187,7 +187,7 @@ Sin presupuesto para tercerizar pruebas. Herramientas gratuitas y dispositivos p
 |---|---|---|---|---|
 | Físico 1 (gama baja) | Samsung Galaxy A10 | Android 10 (API 29) | 2 GB | Óscar Rondón |
 | Físico 2 (gama media) | Motorola moto g54 5G | Android 14 (API 34) | Por confirmar en el catálogo de Test Lab (variantes de 4 a 12 GB) | Óscar Rondón |
-| Físico 3 (gama alta) | Google Pixel 8 | Android 15 (API 35) | 8 GB | Óscar Rondón |
+| Físico 3 (gama alta) | Google Pixel 8 Pro | Android 15 (API 35) | 12 GB | Óscar Rondón |
 
 Los emuladores complementan la compatibilidad, pero **no reemplazan** los tres dispositivos físicos.
 
