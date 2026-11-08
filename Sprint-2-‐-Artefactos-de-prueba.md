@@ -7,7 +7,7 @@
 | Inventario de pruebas | En curso (ver abajo) |
 | Scripts / casos de prueba en Espresso | En curso: regresión de Sprint 1 vigente; HU07 con 7 escenarios E2E ([PR #61](https://github.com/Osaron/vinilos-android/pull/61) y [PR #68](https://github.com/Osaron/vinilos-android/pull/68)) |
 | Reportes de defectos | Pendiente |
-| Análisis de desempeño | Pendiente |
+| Análisis de desempeño | Línea base registrada el 8 nov (ver abajo); medición final al cierre del sprint |
 
 ## Inventario de pruebas (actualizado 5 nov 2026)
 
@@ -60,5 +60,49 @@ Las pruebas instrumentadas de Sprint 1 ([[Sprint 1 ‐ Artefactos de prueba]]) s
 **Incidencia de CI (API 21):** desde el 1 nov, la ejecución en API 21 se queda detenida de forma intermitente en ESC-19 (11/17) hasta agotar el tiempo del job. Pasó en 3 de los 5 últimos runs, incluidos PRs que solo cambiaban documentación. Causa probable: en Android 5, con las animaciones desactivadas, el indicador de carga indeterminado mantiene ocupado el hilo principal, y la espera de inactividad de `onActivity`/Espresso no termina. Corrección en curso en la rama `fix/ESC-19-api21`.
 
 **Actualización 8 nov 2026:** incidencia corregida con el [PR #58](https://github.com/Osaron/vinilos-android/pull/58), fusionado en develop el 6 nov. Las consultas de la pantalla mientras gira un indicador de carga se hacen con `runOnMainSync`, sin esperar a que la app quede inactiva. Desde entonces el job de API 21 no se ha vuelto a detener.
+
+## Análisis de desempeño – línea base (8 nov 2026)
+
+Corrida **"Línea base Sprint 2 – develop 3a53e61"** en Firebase Test Lab ([matriz](https://console.firebase.google.com/project/vinilos-android/testlab/histories/bh.6ed53db4f10b9b3a/matrices/5570460871665067220), visible para los miembros del proyecto de Firebase). Se ejecutó la suite instrumentada completa sobre `develop` en `3a53e61` (versión 0.2.0: HU01 a HU05 y HU07) en los tres dispositivos físicos registrados en la [[estrategia|Sprint 2 ‐ Estrategia de pruebas]]. Responsable: Óscar.
+
+### Resultado funcional
+
+| Dispositivo | Android (API) | Pruebas | Duración de la suite |
+|---|---|---|---|
+| Samsung Galaxy A10 (SM-A105FN) | 10 (API 29) | 41 ✅ · 5 omitidas · 0 fallidas | 1 min 22 s |
+| Motorola moto g54 5G | 14 (API 34) | 41 ✅ · 5 omitidas · 0 fallidas | 1 min 12 s |
+| Google Pixel 8 Pro | 15 (API 35) | 41 ✅ · 5 omitidas · 0 fallidas | 55 s |
+
+Las 5 omitidas son las suites contra BackVynils real (ESC-07, ESC-13, artistas, coleccionistas y portadas reales), que solo corren cuando hay backend disponible. Test Lab no reportó cierres inesperados (crash) ni ANR.
+
+### Métricas por dispositivo
+
+| Métrica | Galaxy A10 | moto g54 5G | Pixel 8 Pro |
+|---|---|---|---|
+| Arranque, tiempo hasta la primera pantalla (PERF-01) | 1 s 316 ms | No reportado por Test Lab | No reportado por Test Lab |
+| CPU de la app durante la suite | 5–15 %, pico ≈ 22 % | 3–13 %, pico ≈ 20 % | 2–8 %, pico ≈ 18 % |
+| Memoria total de la app durante la suite | ≈ 50 → 100 MB, pico ≈ 105 MB | ≈ 150 → 270 MB | ≈ 180 → 320 MB |
+| Red | 0 (las pruebas usan dobles del repositorio) | 0 | 0 |
+| Detalle de artista visible, mediana ciclos 1–10 / 11–20 (PERF-05) | 66 / 64 ms | 83 / 82 ms | 16 / 15 ms |
+| PSS antes → después de 20 ciclos (PERF-05) | 76,4 → 81,5 MB (+5,0 MB) | 192,2 → 196,8 MB (+4,7 MB) | 232,8 → 239,7 MB (+6,9 MB) |
+| Heap Java antes → después de 20 ciclos (PERF-05) | 5,8 → 5,7 MB (−0,1 MB) | 8,7 → 6,9 MB (−1,8 MB) | 10,0 → 8,3 MB (−1,7 MB) |
+
+CPU y memoria total se leyeron de las gráficas de la pestaña *Performance* de Test Lab, por eso son aproximadas. Los valores de PERF-05 salen del registro `HU04_PERFORMANCE` de `ArtistDetailPerformanceTest` (PR #74), con 20 ciclos catálogo de artistas → detalle → regreso.
+
+### Observaciones
+
+- **Sin degradación en navegación repetida:** la mediana de los ciclos 11–20 es igual o menor que la de los ciclos 1–10 en los tres dispositivos.
+- **Sin señales de fuga en el heap Java:** después de 20 ciclos el heap queda igual o por debajo del inicio. El PSS sube entre 4,7 y 6,9 MB, que es esperable por cachés del sistema y de imágenes; se vigila en la medición final.
+- **CPU baja:** la app no supera el 22 % ni en el dispositivo de gama baja.
+- **La memoria no se compara entre dispositivos:** Android asigna más memoria a los procesos en equipos con más RAM y mayor resolución. La comparación válida es el mismo dispositivo antes y después.
+- **El moto g54 abre el detalle más lento que el A10** (83 vs. 66 ms). Con una sola corrida no se puede atribuir la diferencia; se revisará en la medición final.
+
+### Limitaciones y siguientes pasos
+
+- Una sola corrida por dispositivo (cuota gratuita de 5 ejecuciones físicas por día), en lugar de 3 repeticiones; PERF-05 sí usa mediana de 10 ciclos.
+- No hay tiempos de red contra BackVynils; se miden aparte en el emulador.
+- Test Lab solo reportó tiempo de arranque en el Galaxy A10.
+- PERF-02, PERF-03, PERF-04 y PERF-06 quedan cubiertos solo de forma agregada (CPU y memoria de la suite); sus mediciones individuales van en la medición final.
+- **Medición final:** al cierre del Sprint 2, con el APK definitivo, en los mismos tres dispositivos, para comparar contra esta línea base.
 
 [[← Volver a Sprint 2|Sprint 2]]
