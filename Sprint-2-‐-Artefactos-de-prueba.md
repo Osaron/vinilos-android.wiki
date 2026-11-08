@@ -5,7 +5,7 @@
 | Artefacto | Estado |
 |---|---|
 | Inventario de pruebas | En curso (ver abajo) |
-| Scripts / casos de prueba en Espresso | En curso: regresión de Sprint 1 vigente; Espresso de HU07 pendiente de la integración del formulario ([#21](https://github.com/Osaron/vinilos-android/issues/21)) |
+| Scripts / casos de prueba en Espresso | En curso: regresión de Sprint 1 vigente; HU07 con 7 escenarios E2E ([PR #61](https://github.com/Osaron/vinilos-android/pull/61) y [PR #68](https://github.com/Osaron/vinilos-android/pull/68)) |
 | Reportes de defectos | Pendiente |
 | Análisis de desempeño | Pendiente |
 
@@ -32,9 +32,19 @@ Agregadas en el [PR #57](https://github.com/Osaron/vinilos-android/pull/57) para
 
 Resultado local: 22/22 pruebas unitarias del proyecto (12 de HU07 y 10 existentes).
 
-### HU07 – E2E con Espresso (pendiente)
+### HU07 – E2E con Espresso
 
-Se escriben cuando el formulario y el consumo de POST /albums ([#17](https://github.com/Osaron/vinilos-android/issues/17), [#19](https://github.com/Osaron/vinilos-android/issues/19)) estén integrados en develop. Seguimiento en [#21](https://github.com/Osaron/vinilos-android/issues/21).
+El formulario y el consumo de POST /albums ([#17](https://github.com/Osaron/vinilos-android/issues/17), [#19](https://github.com/Osaron/vinilos-android/issues/19)) se integraron en develop con el [PR #61](https://github.com/Osaron/vinilos-android/pull/61). Los escenarios usan dobles del repositorio (`DobleCreacionAlbum`), sin backend. Seguimiento en [#21](https://github.com/Osaron/vinilos-android/issues/21).
+
+| ID | Given | When | Then | Prueba | Estado |
+|---|---|---|---|---|---|
+| – | El catálogo tiene álbumes | El coleccionista llena el formulario y guarda | Vuelve al catálogo y aparece el álbum nuevo | CreateAlbumNavigationTest.creaUnAlbumDesdeElCatalogoYVuelveConLaListaActualizada | Ejecutado ✅ API 21, 29 y 34 ([PR #61](https://github.com/Osaron/vinilos-android/pull/61)) |
+| – | El formulario tiene datos | Pulsa Cancelar | Vuelve al catálogo sin enviar nada | CreateAlbumNavigationTest.cancelarVuelveAlCatalogoSinEnviar | Ejecutado ✅ API 21, 29 y 34 ([PR #61](https://github.com/Osaron/vinilos-android/pull/61)) |
+| ESC-22 | El formulario está vacío | Pulsa Guardar | Los 6 campos muestran "Este campo es obligatorio." y no se envía nada | CreateAlbumValidacionesYErroresTest.esc22_formularioVacioMuestraCamposObligatoriosYNoEnvia | Ejecutado ✅ local API 34 · CI en [PR #68](https://github.com/Osaron/vinilos-android/pull/68) |
+| ESC-23 | Portada sin http(s) y fecha inexistente o futura | Pulsa Guardar | Se muestra el mensaje de cada campo y no se envía nada | CreateAlbumValidacionesYErroresTest.esc23_datosConFormatoInvalidoMuestranSuMensajeYNoSeEnvian | Ejecutado ✅ local API 34 · CI en [PR #68](https://github.com/Osaron/vinilos-android/pull/68) |
+| ESC-24 | El formulario muestra errores | Corrige los campos y guarda | Los mensajes desaparecen y se crea el álbum con los datos corregidos | CreateAlbumValidacionesYErroresTest.esc24_alCorregirLosErroresSeCreaElAlbum | Ejecutado ✅ local API 34 · CI en [PR #68](https://github.com/Osaron/vinilos-android/pull/68) |
+| ESC-25 | El servicio falla (sin red o 400) | Pulsa Guardar y luego reintenta | Se informa el error, se conservan los datos y el reintento crea el álbum | CreateAlbumValidacionesYErroresTest.esc25_siElServicioFallaSeConservanLosDatosYSePuedeReintentar | Ejecutado ✅ local API 34 · CI en [PR #68](https://github.com/Osaron/vinilos-android/pull/68) |
+| ESC-26 | La solicitud está en curso | Pulsa Guardar varias veces | El formulario queda bloqueado y se envía una sola solicitud | CreateAlbumValidacionesYErroresTest.esc26_variasPulsacionesMientrasGuardaCreanUnSoloAlbum | Ejecutado ✅ local API 34 · CI en [PR #68](https://github.com/Osaron/vinilos-android/pull/68) |
 
 ### Regresión de Sprint 1 (HU01 y HU02)
 
@@ -48,5 +58,7 @@ Las pruebas instrumentadas de Sprint 1 ([[Sprint 1 ‐ Artefactos de prueba]]) s
 | BackVynilsRealE2ETest | ESC-07, ESC-13 | 2 | BackVynils real (solo con `backendReal=true`) |
 
 **Incidencia de CI (API 21):** desde el 1 nov, la ejecución en API 21 se queda detenida de forma intermitente en ESC-19 (11/17) hasta agotar el tiempo del job. Pasó en 3 de los 5 últimos runs, incluidos PRs que solo cambiaban documentación. Causa probable: en Android 5, con las animaciones desactivadas, el indicador de carga indeterminado mantiene ocupado el hilo principal, y la espera de inactividad de `onActivity`/Espresso no termina. Corrección en curso en la rama `fix/ESC-19-api21`.
+
+**Actualización 8 nov 2026:** incidencia corregida con el [PR #58](https://github.com/Osaron/vinilos-android/pull/58), fusionado en develop el 6 nov. Las consultas de la pantalla mientras gira un indicador de carga se hacen con `runOnMainSync`, sin esperar a que la app quede inactiva. Desde entonces el job de API 21 no se ha vuelto a detener.
 
 [[← Volver a Sprint 2|Sprint 2]]
