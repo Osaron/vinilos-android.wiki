@@ -185,11 +185,13 @@ Sin presupuesto para tercerizar pruebas. Herramientas gratuitas y dispositivos p
 
 | Dispositivo | Modelo | Android (API) | RAM | Responsable |
 |---|---|---|---|---|
-| Físico 1 | Por registrar | Por registrar | Por registrar | Por registrar |
-| Físico 2 | Por registrar | Por registrar | Por registrar | Por registrar |
-| Físico 3 | Por registrar | Por registrar | Por registrar | Por registrar |
+| Físico 1 (gama baja) | Samsung Galaxy A10 | Android 10 (API 29) | 2 GB | Óscar Rondón |
+| Físico 2 (gama media) | Motorola moto g54 5G | Android 14 (API 34) | Por confirmar en el catálogo de Test Lab (variantes de 4 a 12 GB) | Óscar Rondón |
+| Físico 3 (gama alta) | Google Pixel 8 | Android 15 (API 35) | 8 GB | Óscar Rondón |
 
 Los emuladores complementan la compatibilidad, pero **no reemplazan** los tres dispositivos físicos.
+
+> **Actualización 8 nov 2026:** para no depender de los teléfonos personales del equipo, las mediciones se hacen en **teléfonos físicos de Firebase Test Lab** (proyecto `vinilos-android`, plan gratuito). Se eligieron tres gamas y tres fabricantes distintos para cubrir la fragmentación: gama baja (Android 10, 2 GB), gama media (Android 14, igual al `targetSdk 34`) y gama alta (Android 15). Ajustes al protocolo: en Test Lab no hay acceso a BackVynils local, así que las pruebas Espresso usan los dobles de los repositorios (mismos datos en cada corrida); Test Lab registra CPU, memoria, red y FPS por dispositivo. Los tiempos de red contra BackVynils se miden aparte en el emulador. Línea base: `develop` en `3a53e61` (versión 0.2.0, HU01 a HU05 y HU07).
 
 ---
 
