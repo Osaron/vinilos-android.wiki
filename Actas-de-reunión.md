@@ -6,6 +6,57 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | 2 | 14 de octubre de 2026 · 8:00–10:00 p. m. | [Acta 02](#acta-02--inception-semana-2) |
 | 3 | 19 de octubre de 2026 · 8:00–9:00 p. m. | [Acta 03](#acta-03--iteración-1-semana-3) |
 | 4 | Lunes 26 de octubre de 2026 · reunión obligatoria; domingo 1 de noviembre · sesión adicional de entrega | [Acta 04](#acta-04--cierre-de-sprint-1-semana-4) |
+| 5 | Lunes 2 de noviembre · 7:00–9:00 p. m.; domingo 8 de noviembre · 12:00–1:00 p. m. (Colombia) | [Acta 05](#acta-05--avance-del-sprint-2-semana-5) |
+
+
+## Acta 05 · Avance del Sprint 2, semana 5
+
+### Información general
+
+| Campo | Información |
+|---|---|
+| Proyecto y equipo | Vinilos · ChatGP Team |
+| Primera reunión | Lunes, 2 de noviembre de 2026 · 7:00–9:00 p. m. · duración: 2 horas |
+| Segunda reunión | Domingo, 8 de noviembre de 2026 · 12:00–1:00 p. m. · duración: 1 hora |
+| Zona horaria | Colombia (GMT-5) |
+| Medio | Huddle de Slack con pantalla compartida |
+| Participantes | Tibisay Paola Tarazona Uribe; Donaldo Andrés Gándara Correa; Hernán Enrique Gordillo Garzón; Oscar Andrés Rondón Estupiñán |
+| Objeto del registro | Distribución de asignaciones de la semana 5 y reunión de cierre para culminar la entrega |
+| Estado del acta | Sesiones y horarios confirmados; detalle individual de asignaciones y acuerdos por completar |
+
+### Desarrollo de las reuniones
+
+#### Primera reunión · Lunes 2 de noviembre
+
+El equipo se reunió de **7:00 a 9:00 p. m., hora Colombia**, durante dos horas, para realizar la distribución de las asignaciones de la semana. El detalle por integrante se incorporará conforme a la distribución confirmada, sin atribuir tareas adicionales a esta sesión.
+
+#### Segunda reunión · Domingo 8 de noviembre
+
+El equipo se reunió nuevamente de **12:00 a 1:00 p. m., hora Colombia**, durante una hora, para culminar la entrega de la semana 5. La captura adjunta corresponde a esta sesión de cierre. El objetivo de culminar la entrega no constituye por sí solo evidencia de su envío en Coursera.
+
+### Evidencia y desarrollo observado
+
+La captura de la sesión muestra a los cuatro integrantes con sus imágenes de perfil y a Oscar Rondón compartiendo Android Studio con el proyecto Vinilos sobre la rama `develop`. En el emulador **Pixel 6 API 34** se observa el catálogo con cuatro álbumes y sus portadas, el buscador y los accesos a artistas, coleccionistas y creación de álbum.
+
+La terminal muestra `gradlew assembleDebug assembleDebugAndroidTest` con resultado `BUILD SUCCESSFUL`. Esto acredita la compilación de la aplicación y del APK de pruebas en el equipo que comparte pantalla; no demuestra la ejecución ni aprobación de las pruebas instrumentadas.
+
+<img width="1100" alt="Reunión W5 del equipo Vinilos, 8 de noviembre de 2026" src="https://github.com/user-attachments/assets/e2e6305f-b77b-498e-9920-a23a905f1b27" />
+
+La imagen corresponde a la captura seleccionada por el equipo para esta acta y reemplaza la captura inicial de la misma sesión. No acredita por sí sola recorridos funcionales completos, mediciones de rendimiento ni resultados en Android 5/API 21.
+
+### Acuerdos y compromisos
+
+Pendientes de confirmación. Se completarán con las decisiones efectivamente tomadas, indicando actividad, responsable y fecha. No se trasladan automáticamente al acta los pendientes del repositorio como si fueran acuerdos de la reunión.
+
+### Trazabilidad
+
+- [Seguimiento del Sprint 2](Sprint-2).
+- [Artefactos de prueba del Sprint 2](Sprint-2-‐-Artefactos-de-prueba).
+- [Repositorio del proyecto](https://github.com/Osaron/vinilos-android).
+
+Este registro reúne la distribución de asignaciones del lunes 2 y la sesión de cierre del domingo 8. Los horarios y objetivos de ambas reuniones fueron confirmados por el equipo; la captura corresponde a la segunda sesión.
+
+---
 
 ## Acta 04 · Cierre de Sprint 1, semana 4
 
@@ -305,4 +356,5 @@ La franja de reunión semanal quedó establecida para los lunes de 8:00 p. m. a 
 Los compromisos establecidos en el contrato de equipo serán objeto de seguimiento durante las reuniones semanales.
 
 Las nuevas decisiones, los impedimentos y los acuerdos adicionales se documentarán en las actas correspondientes.
+
 
