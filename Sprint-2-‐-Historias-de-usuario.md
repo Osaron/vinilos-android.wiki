@@ -17,6 +17,6 @@ Al cierre del sprint se tendrán **5 historias de usuario acumuladas**.
 |---|---|---|
 | HU03 | Pendiente | – |
 | HU04 | Pendiente | – |
-| HU07 | Pendiente | – |
+| HU07 | Integrada en develop (versión 0.2.0): formulario, validaciones, envío a POST /albums y manejo de éxito y error. 12 pruebas unitarias y 7 escenarios E2E con CI verde en API 21, 29 y 34 | [#57](https://github.com/Osaron/vinilos-android/pull/57), [#61](https://github.com/Osaron/vinilos-android/pull/61), [#68](https://github.com/Osaron/vinilos-android/pull/68) |
 
 [[← Volver a Sprint 2|Sprint 2]]
