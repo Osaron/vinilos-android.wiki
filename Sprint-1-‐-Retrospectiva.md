@@ -1,8 +1,58 @@
-# Sprint 1 – Retrospectiva
+# Retrospectiva de la Iteración 1 · W5
+
+**Equipo 11 · ChatGP Team · Actualización: 8 de noviembre de 2026**
+
+Esta revisión analiza la primera iteración (HU01 y HU02) y toma sus aprendizajes como insumo para la Iteración 2. Se utiliza el formato mantener, mejorar y acciones de seguimiento.
+
+## Comparación de la estimación con la ejecución
+
+| Historia | Estimación inicial | Resultado al cierre de la Iteración 1 | Puntos del alcance entregado |
+|---|---:|---|---:|
+| HU01 · Consultar catálogo de álbumes | 3 SP | Implementada e integrada en la release v0.1.0 | 3 SP |
+| HU02 · Consultar detalle de álbum | 3 SP | Implementada e integrada en la release v0.1.0 | 3 SP |
+| **Total** | **6 SP · 2 HU** | **2 de 2 HU entregadas** | **6 SP** |
+
+La comparación muestra un cumplimiento del 100 % del alcance funcional planificado. Los puntos entregados conservan la estimación inicial de las historias; no representan horas reales ni una nueva estimación del esfuerzo. No se dispone de un registro consolidado de horas para calcular desviaciones de tiempo.
+
+Aunque se completó el alcance previsto, la ejecución incluyó correcciones de compatibilidad visual, ajustes de pruebas y resolución de conflictos de integración. El aprendizaje para la siguiente iteración es reservar capacidad explícita para integración, regresión, documentación y publicación del APK, además de la implementación funcional.
+
+Fuentes: [estimación del backlog](Backlog-de-producto), [integración del cierre — PR #48](https://github.com/Osaron/vinilos-android/pull/48) y [release v0.1.0](https://github.com/Osaron/vinilos-android/releases/tag/v0.1.0).
+
+## Autoevaluación y coevaluación: valoración compartida
+
+La valoración comunicada por Tibisay para esta retrospectiva es positiva respecto de los cuatro integrantes: todos cumplieron sus responsabilidades y contribuyeron al trabajo del equipo. Se organiza esa valoración conforme a las dimensiones del formulario de autoevaluación y coevaluación:
+
+| Dimensión | Síntesis de la valoración positiva |
+|---|---|
+| Compromiso | Proactividad, contribución al proyecto, cumplimiento de compromisos y respeto de las reglas del equipo. |
+| Comunicación | Claridad oral y escrita al explicar diseños y soluciones, comunicación adecuada de problemas y consideración del público objetivo. |
+| Uso de herramientas | Uso de GitFlow, repositorio, wiki e issues para desarrollar y dar seguimiento a las tareas. |
+| Solidaridad | Escucha respetuosa, argumentación de decisiones, apoyo al bien colectivo y respeto de la individualidad. |
+| Ética | Reconocimiento del trabajo de los compañeros y consideración del impacto social y ambiental de los productos propuestos. |
+
+Esta síntesis recoge la valoración aportada para el documento; no es una consolidación estadística de los formularios individuales ni acredita su envío. Cada integrante realiza personalmente su autoevaluación y las coevaluaciones correspondientes.
+
+## Reflexión y decisiones para la Iteración 2
+
+La valoración positiva del cumplimiento individual se complementa con oportunidades de mejora del proceso. La revisión por pares y la colaboración permitieron completar el alcance; aun así, la actualización del tablero y la preparación de la versión distribuible deben acompañar el desarrollo para reducir trabajo concentrado al cierre.
+
+| Decisión | Responsable de seguimiento | Aplicación | Comprobación |
+|---|---|---|---|
+| Mantener GitFlow y revisión por otro integrante disponible | Autor y revisor de cada PR | En cada integración | PR aprobado, CI y pruebas registrados. |
+| Actualizar issues y tablero junto con el código | Cada responsable; Tibisay revisa coherencia documental | Durante la Iteración 2 | Estado, PR, resultados y bloqueos actualizados. |
+| Anticipar compatibilidad y regresión | Óscar coordina pruebas; cada autor valida su módulo | Durante el sprint y antes del cierre del 15 de noviembre | Resultados registrados para API 21 y demás entornos de prueba. |
+| Preparar y verificar la versión distribuible | Donaldo prepara release/APK; Óscar verifica instalación | Antes de cada envío | APK publicado, descargado y probado. |
+| Mantener asignaciones explícitas y controlar el alcance | Los cuatro integrantes | Planificación y seguimiento semanal | HU03/HU04/HU07 prioritarias; HU05/HU06 como adelanto según el plan. |
+
+La distribución por integrante y los horarios de las sesiones se encuentran en el [Acta 05](Actas-de-reuni%C3%B3n#acta-05--avance-del-sprint-2-semana-5). El alcance base de la Iteración 2 comprende 3 HU nuevas, estimadas en 11 SP, para alcanzar 5 HU acumuladas al cierre del 15 de noviembre. Los adelantos de coleccionistas se siguen por separado, sin sustituir ese compromiso base.
+
+---
+
+## Análisis y evidencias del cierre de la Iteración 1
 
 **Equipo 11 · ChatGP Team · HU01 y HU02**
 
-**Estado documental: finalizado.** Análisis del cierre de la primera iteración, con base en la implementación, los PR, las pruebas y la instalación del APK publicado.
+**Registro del cierre W4.** Análisis del cierre de la primera iteración, con base en la implementación, los PR, las pruebas y la instalación del APK publicado.
 
 ## 1. Resultado de la iteración
 
