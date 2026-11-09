@@ -22,31 +22,39 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | Medio | Huddle de Slack con pantalla compartida |
 | Participantes | Tibisay Paola Tarazona Uribe; Donaldo Andrés Gándara Correa; Hernán Enrique Gordillo Garzón; Oscar Andrés Rondón Estupiñán |
 | Objeto del registro | Distribución de asignaciones de la semana 5 y reunión de cierre para culminar la entrega |
-| Estado del acta | Sesiones y horarios confirmados; detalle individual de asignaciones y acuerdos por completar |
 
 ### Desarrollo de las reuniones
 
 #### Primera reunión · Lunes 2 de noviembre
 
-El equipo se reunió de **7:00 a 9:00 p. m., hora Colombia**, durante dos horas, para realizar la distribución de las asignaciones de la semana. El detalle por integrante se incorporará conforme a la distribución confirmada, sin atribuir tareas adicionales a esta sesión.
+El equipo se reunió de **7:00 a 9:00 p. m., hora Colombia**, durante dos horas, para realizar la distribución de las asignaciones de la semana. Se acordó la siguiente distribución, conforme al plan semanal del 2 al 8 de noviembre:
+
+| Integrante | Responsabilidades asignadas | Issues |
+|---|---|---|
+| Tibisay Paola Tarazona Uribe | Implementar HU03 (listado de artistas) y adelantar HU05 (listado de coleccionistas), con estados y pruebas. Preparar la gráfica y reflexión de estimado frente a ejecutado del Sprint 1, la retrospectiva, el acta y las evidencias W5. | #9–#12, #22–#25, #51 y #55 |
+| Hernán Enrique Gordillo Garzón | Implementar HU04 (detalle de artista) y adelantar HU06 (detalle de coleccionista), con navegación, estados y pruebas. Revisar corrutinas y memoria, aportar perfilamiento y comprobar el estado de los envíos W5. | #13–#16, #26–#29, #52 y #56 |
+| Donaldo Andrés Gándara Correa | Desarrollar el contrato, servicio, repositorio y formulario base de HU07 (crear álbum), coordinando la integración con Óscar. Mantener CI, compatibilidad API 21 y Lint; preparar la release, el APK y su documentación. | #17, #19 y #53 |
+| Oscar Andrés Rondón Estupiñán | Desarrollar las validaciones, ViewModel y estados de HU07. Ejecutar Espresso y regresión de HU01/HU02; coordinar el perfilamiento y consolidar resultados, además de comprobar la instalación del APK. | #18, #20, #21 y #54 |
+
+Se priorizó HU03/HU04/HU07 y el adelanto de HU05/HU06. HU08 y la propuesta HU09 quedaron fuera del alcance semanal.
 
 #### Segunda reunión · Domingo 8 de noviembre
 
-El equipo se reunió nuevamente de **12:00 a 1:00 p. m., hora Colombia**, durante una hora, para culminar la entrega de la semana 5. La captura adjunta corresponde a esta sesión de cierre. El objetivo de culminar la entrega no constituye por sí solo evidencia de su envío en Coursera.
+El equipo se reunió nuevamente de **12:00 a 1:00 p. m., hora Colombia**, durante una hora, para culminar la entrega de la semana 5. La captura adjunta corresponde a esta sesión de cierre.
 
-### Evidencia y desarrollo observado
+### Evidencia de la reunión
 
-La captura de la sesión muestra a los cuatro integrantes con sus imágenes de perfil y a Oscar Rondón compartiendo Android Studio con el proyecto Vinilos sobre la rama `develop`. En el emulador **Pixel 6 API 34** se observa el catálogo con cuatro álbumes y sus portadas, el buscador y los accesos a artistas, coleccionistas y creación de álbum.
-
-La terminal muestra `gradlew assembleDebug assembleDebugAndroidTest` con resultado `BUILD SUCCESSFUL`. Esto acredita la compilación de la aplicación y del APK de pruebas en el equipo que comparte pantalla; no demuestra la ejecución ni aprobación de las pruebas instrumentadas.
+Captura de la reunión del equipo del 8 de noviembre, con pantalla compartida del proyecto Vinilos para la revisión conjunta del avance semanal.
 
 <img width="1100" alt="Reunión W5 del equipo Vinilos, 8 de noviembre de 2026" src="https://github.com/user-attachments/assets/e2e6305f-b77b-498e-9920-a23a905f1b27" />
 
-La imagen corresponde a la captura seleccionada por el equipo para esta acta y reemplaza la captura inicial de la misma sesión. No acredita por sí sola recorridos funcionales completos, mediciones de rendimiento ni resultados en Android 5/API 21.
-
 ### Acuerdos y compromisos
 
-Pendientes de confirmación. Se completarán con las decisiones efectivamente tomadas, indicando actividad, responsable y fecha. No se trasladan automáticamente al acta los pendientes del repositorio como si fueran acuerdos de la reunión.
+- Cada integrante actualizará sus issues y tarjetas conforme al avance, con responsable, milestone, PR, resultados y bloqueos.
+- Los PR podrán ser revisados y aprobados por cualquier integrante disponible distinto del autor.
+- Tibisay preparará los envíos W5 del 8 de noviembre y Hernán comprobará su estado.
+- Cada integrante realizará personalmente su autoevaluación y las tres coevaluaciones antes de la retrospectiva.
+- Para el cierre del Sprint 2, el 15 de noviembre, se continuará con la integración, las pruebas y el perfilamiento en tres dispositivos físicos distintos.
 
 ### Trazabilidad
 
