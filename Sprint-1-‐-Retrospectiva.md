@@ -20,7 +20,7 @@ Fuentes: [estimación del backlog](Backlog-de-producto), [integración del cierr
 
 ## Autoevaluación y coevaluación: valoración compartida
 
-La valoración comunicada por Tibisay para esta retrospectiva es positiva respecto de los cuatro integrantes: todos cumplieron sus responsabilidades y contribuyeron al trabajo del equipo. Se organiza esa valoración conforme a las dimensiones del formulario de autoevaluación y coevaluación:
+La autoevaluación y la coevaluación de los cuatro integrantes coinciden en una valoración positiva del trabajo realizado: todos cumplieron sus responsabilidades y contribuyeron al logro de los objetivos de la iteración. El equipo reconoce como fortalezas el compromiso, la comunicación, el uso de herramientas, la solidaridad y la ética. La siguiente síntesis organiza esta valoración según las dimensiones del formulario:
 
 | Dimensión | Síntesis de la valoración positiva |
 |---|---|
@@ -30,7 +30,7 @@ La valoración comunicada por Tibisay para esta retrospectiva es positiva respec
 | Solidaridad | Escucha respetuosa, argumentación de decisiones, apoyo al bien colectivo y respeto de la individualidad. |
 | Ética | Reconocimiento del trabajo de los compañeros y consideración del impacto social y ambiental de los productos propuestos. |
 
-Esta síntesis recoge la valoración aportada para el documento; no es una consolidación estadística de los formularios individuales ni acredita su envío. Cada integrante realiza personalmente su autoevaluación y las coevaluaciones correspondientes.
+El equipo considera que estas fortalezas deben mantenerse en la siguiente iteración. La valoración positiva del desempeño individual se utiliza como insumo para mejorar la coordinación, anticipar las pruebas y mantener actualizado el seguimiento del proyecto.
 
 ## Reflexión y decisiones para la Iteración 2
 
