@@ -7,7 +7,34 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | 3 | 19 de octubre de 2026 · 8:00–9:00 p. m. | [Acta 03](#acta-03--iteración-1-semana-3) |
 | 4 | Lunes 26 de octubre de 2026 · reunión obligatoria; domingo 1 de noviembre · sesión adicional de entrega | [Acta 04](#acta-04--cierre-de-sprint-1-semana-4) |
 | 5 | Lunes 2 de noviembre · 7:00–9:00 p. m.; domingo 8 de noviembre · 12:00–1:00 p. m. (Colombia) | [Acta 05](#acta-05--avance-del-sprint-2-semana-5) |
+| 6 | 9–15 de noviembre · horario de reunión por confirmar | [Acta 06, borrador](#acta-06--cierre-del-sprint-2-semana-6) |
 
+## Acta 06 · Cierre del Sprint 2, semana 6
+
+**Borrador.** Semana del 9 al 15 de noviembre de 2026. Pendiente confirmar fecha, horario, medio, asistencia, acuerdos de la reunión y enlace a la evidencia.
+
+### Seguimiento para el cierre
+
+| Frente | Responsable y estado |
+|---|---|
+| Diseño de HU08 | Tibisay · [PR #77](https://github.com/Osaron/vinilos-android/pull/77) aprobado por Óscar e integrado en develop. |
+| Formulario y mediciones | Hernán · #32 y pendiente #52 de memoria y corrutinas. |
+| Selección, servicio y release | Donaldo · #31, #33 y #53. |
+| Guardado, pruebas y regresión | Óscar · #34, #35 y #54. |
+| Accesibilidad de HU05 | Tibisay · [#55](https://github.com/Osaron/vinilos-android/issues/55). TalkBack pendiente de ejecución el jueves 12 de noviembre. |
+
+### Matriz de evidencias · corte del 11 de noviembre
+
+| Historia | Referencia de evidencia | Seguimiento |
+|---|---|---|
+| HU01 · Listado de álbumes | [Tarea de pruebas #4](https://github.com/Osaron/vinilos-android/issues/4) cerrada | Regresión W6 en #54 |
+| HU02 · Detalle de álbum | [Tarea de pruebas #8](https://github.com/Osaron/vinilos-android/issues/8) cerrada | Regresión W6 en #54 |
+| HU03 · Listado de artistas | [Tarea de pruebas #12](https://github.com/Osaron/vinilos-android/issues/12) cerrada | Regresión W6 en #54 |
+| HU04 · Detalle de artista | [Tarea de pruebas #16](https://github.com/Osaron/vinilos-android/issues/16) cerrada | Mediciones físicas en #52 y #54 |
+| HU05 · Listado de coleccionistas | [Prueba con backend real y letra al 150 %](https://github.com/Osaron/vinilos-android/actions/runs/42397075265) | TalkBack y perfilamiento físico pendientes |
+| HU06 · Detalle de coleccionista | [Historia #56](https://github.com/Osaron/vinilos-android/issues/56) cerrada | Mediciones físicas en #52 y #54 |
+| HU07 · Crear un álbum | [Tarea de pruebas #21](https://github.com/Osaron/vinilos-android/issues/21) · creación manual W5 con verificación en listado y detalle | Regresión W6 en #54 |
+| HU08 · Asociar una canción | [Diseño integrado](https://github.com/Osaron/vinilos-android/pull/77) y [CI del PR](https://github.com/Osaron/vinilos-android/actions/runs/42948576025) | Implementación y pruebas funcionales en #31–#35 |
 
 ## Acta 05 · Avance del Sprint 2, semana 5
 
