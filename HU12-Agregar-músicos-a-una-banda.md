@@ -24,15 +24,13 @@
 
 ## Tareas
 
-Los issues se enlazan al crearlos en el repositorio.
-
 | Tarea | HU | Sprint | Responsable | Issue |
 |---|---|---|---|---|
-| Diseñar interfaz para agregar músicos a una banda | HU12 | Sprint 3 | @Tibisaytarazona | Por crear |
-| Implementar consumo del servicio para agregar un músico a una banda | HU12 | Sprint 3 | @Tibisaytarazona | Por crear |
-| Implementar selección del músico | HU12 | Sprint 3 | @Tibisaytarazona | Por crear |
-| Implementar manejo de éxito y error | HU12 | Sprint 3 | @Tibisaytarazona | Por crear |
-| Implementar pruebas de HU12 | HU12 | Sprint 3 | @Tibisaytarazona | Por crear |
+| Diseñar interfaz para agregar músicos a una banda | HU12 | Sprint 3 | @Tibisaytarazona | [#91](https://github.com/Osaron/vinilos-android/issues/91) |
+| Implementar consumo del servicio para agregar un músico a una banda | HU12 | Sprint 3 | @Tibisaytarazona | [#92](https://github.com/Osaron/vinilos-android/issues/92) |
+| Implementar selección del músico | HU12 | Sprint 3 | @Tibisaytarazona | [#93](https://github.com/Osaron/vinilos-android/issues/93) |
+| Implementar manejo de éxito y error | HU12 | Sprint 3 | @Tibisaytarazona | [#94](https://github.com/Osaron/vinilos-android/issues/94) |
+| Implementar pruebas de HU12 | HU12 | Sprint 3 | @Tibisaytarazona | [#95](https://github.com/Osaron/vinilos-android/issues/95) |
 
 ## Diseño asociado
 
