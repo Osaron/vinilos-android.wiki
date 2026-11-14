@@ -25,16 +25,16 @@
 
 ## Tareas
 
-Los issues se enlazan al crearlos en el repositorio.
+Usa el coleccionista activo de [#80](https://github.com/Osaron/vinilos-android/issues/80) (HU09).
 
 | Tarea | HU | Sprint | Responsable | Issue |
 |---|---|---|---|---|
-| Diseñar interfaz para agregar artistas favoritos | HU10 | Sprint 3 | @Osaron | Por crear |
-| Implementar consumo del servicio de artistas favoritos | HU10 | Sprint 3 | @Osaron | Por crear |
-| Implementar acción de agregar favorito en el detalle del artista | HU10 | Sprint 3 | @Osaron | Por crear |
-| Mostrar favoritos en el detalle del coleccionista | HU10 | Sprint 3 | @Osaron | Por crear |
-| Implementar manejo de éxito y error | HU10 | Sprint 3 | @Osaron | Por crear |
-| Implementar pruebas de HU10 | HU10 | Sprint 3 | @Osaron | Por crear |
+| Diseñar interfaz para agregar artistas favoritos | HU10 | Sprint 3 | @Osaron | [#85](https://github.com/Osaron/vinilos-android/issues/85) |
+| Implementar consumo del servicio de artistas favoritos | HU10 | Sprint 3 | @Osaron | [#86](https://github.com/Osaron/vinilos-android/issues/86) |
+| Implementar acción de agregar favorito en el detalle del artista | HU10 | Sprint 3 | @Osaron | [#87](https://github.com/Osaron/vinilos-android/issues/87) |
+| Mostrar favoritos en el detalle del coleccionista | HU10 | Sprint 3 | @Osaron | [#88](https://github.com/Osaron/vinilos-android/issues/88) |
+| Implementar manejo de éxito y error | HU10 | Sprint 3 | @Osaron | [#89](https://github.com/Osaron/vinilos-android/issues/89) |
+| Implementar pruebas de HU10 | HU10 | Sprint 3 | @Osaron | [#90](https://github.com/Osaron/vinilos-android/issues/90) |
 
 ## Diseño asociado
 
