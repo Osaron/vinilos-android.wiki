@@ -1,0 +1,43 @@
+[← Backlog de producto](Backlog-de-producto) · [Inception](Inception) · [Sprint 3](Sprint-3)
+
+**Rol:** Coleccionista
+
+**Historia de usuario:** Como coleccionista quiero comentar un álbum para dar a conocer mi opinión.
+
+**Tipo:** historia adicional (ampliación del MVP), acordada por el equipo el 14 de noviembre de 2026.
+
+**Criterios de aceptación definidos por el equipo:**
+- Desde el detalle de un álbum (HU02), el coleccionista puede escribir un comentario y darle una calificación.
+- El comentario queda asociado al coleccionista que usa la app; nunca a un coleccionista fijo en el código.
+- La aplicación valida el texto y la calificación antes de enviar, y muestra mensajes claros por campo.
+- La aplicación envía el comentario al backend una sola vez, aunque se pulse varias veces Enviar.
+- Al guardar, el usuario recibe confirmación y el comentario aparece en el detalle del álbum correcto.
+- Ante un error se informa al usuario, se conserva lo escrito y se puede reintentar; cancelar no envía nada.
+- El Visitante no ve la acción de comentar.
+
+**Estimación inicial:** 3 SP  
+**Sprint:** Sprint 3  
+**Responsable:** @Osaron
+
+## Contrato con el backend
+
+`POST /albums/{albumId}/comments` con `{"description": "...", "rating": 5, "collector": {"id": ID}}`. BackVynils exige `description` y un `rating` numérico entre 0 y 5, y responde 200 con el comentario guardado. `GET /albums/{albumId}/comments` permite verificar lo guardado. Propuesta inicial del equipo en el issue [#37](https://github.com/Osaron/vinilos-android/issues/37).
+
+## Tareas
+
+Los issues se enlazan al crearlos en el repositorio.
+
+| Tarea | HU | Sprint | Responsable | Issue |
+|---|---|---|---|---|
+| Diseñar interfaz para comentar un álbum | HU09 | Sprint 3 | @Osaron | Por crear |
+| Implementar selección del coleccionista activo (compartida con HU10) | HU09 | Sprint 3 | @Osaron | Por crear |
+| Implementar consumo del servicio para comentar un álbum | HU09 | Sprint 3 | @Osaron | Por crear |
+| Implementar formulario y validaciones del comentario | HU09 | Sprint 3 | @Osaron | Por crear |
+| Implementar manejo de éxito y error | HU09 | Sprint 3 | @Osaron | Por crear |
+| Implementar pruebas de HU09 | HU09 | Sprint 3 | @Osaron | Por crear |
+
+## Diseño asociado
+
+Mockup pendiente: se agrega al [archivo de Figma](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI) y al prototipo navegable.
+
+Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
