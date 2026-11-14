@@ -13,7 +13,17 @@ Para el MVP se seleccionaron 8 historias de usuario del listado proporcionado pa
 | [HU07](https://github.com/Osaron/vinilos-android/wiki/HU07-Crear-un-%C3%A1lbum) | Crear un álbum | Coleccionista | 5 | Sprint 2 |
 | [HU08](https://github.com/Osaron/vinilos-android/wiki/HU08-Asociar-tracks-con-un-%C3%A1lbum) | Asociar tracks con un álbum | Coleccionista | 5 | Sprint 3 |
 
-> **Nota de estimación:** los Story Points corresponden a una estimación inicial del equipo y serán validados mediante Planning Poker. La distribución propuesta permite completar 5 HU acumuladas al finalizar el Sprint 2 y las 8 HU del MVP al finalizar el Sprint 3.
+### Historias adicionales (ampliación del MVP)
+
+Acordadas por el equipo el 14 de noviembre de 2026 para el Sprint 3. Amplían el MVP y no reemplazan ni desplazan sus 8 historias.
+
+| Id | Historia de usuario | Rol | Puntos | Sprint | Responsable |
+|---|---|---|---:|---|---|
+| [HU09](https://github.com/Osaron/vinilos-android/wiki/HU09-Comentar-un-%C3%A1lbum) | Comentar un álbum | Coleccionista | 3 | Sprint 3 | @Osaron |
+| [HU10](https://github.com/Osaron/vinilos-android/wiki/HU10-Agregar-artistas-favoritos) | Agregar artistas favoritos | Coleccionista | 5 | Sprint 3 | @Osaron |
+| [HU12](https://github.com/Osaron/vinilos-android/wiki/HU12-Agregar-m%C3%BAsicos-a-una-banda) | Agregar músicos a una banda | Coleccionista | 3 | Sprint 3 | @Tibisaytarazona |
+
+> **Nota de estimación:** los Story Points corresponden a una estimación inicial del equipo y serán validados mediante Planning Poker. La distribución propuesta permite completar 5 HU acumuladas al finalizar el Sprint 2 y las 8 HU del MVP al finalizar el Sprint 3. Las historias adicionales HU09, HU10 y HU12 suman 11 SP al Sprint 3.
 
 
 ## Calendario oficial de cierres
@@ -37,6 +47,7 @@ La distribución busca entregar funcionalidades de forma incremental, cumpliendo
 | Sprint 1 | HU01 – Consultar catálogo de álbumes; HU02 – Consultar información detallada de un álbum | 2 | 6 |
 | Sprint 2 | HU03 – Consultar listado de artistas; HU04 – Consultar información detallada de un artista; HU07 – Crear un álbum | 3 | 11 |
 | Sprint 3 | HU05 – Consultar listado de coleccionistas; HU06 – Consultar información detallada de un coleccionista; HU08 – Asociar tracks con un álbum | 3 | 11 |
+| Sprint 3 · adicionales | HU09 – Comentar un álbum; HU10 – Agregar artistas favoritos; HU12 – Agregar músicos a una banda | 3 | 11 |
 
 ### Justificación de la distribución
 
@@ -44,7 +55,7 @@ El **Sprint 1** establece el flujo base de consulta catálogo → detalle y perm
 
 El **Sprint 2** reutiliza el patrón de consulta listado → detalle para artistas e incorpora la primera funcionalidad de escritura mediante la creación de álbumes. Al finalizar este sprint se tendrán 5 historias de usuario acumuladas.
 
-El **Sprint 3** completa las funcionalidades de consulta de coleccionistas e incorpora la asociación de tracks a álbumes. Al finalizar este sprint se completan las 8 historias de usuario seleccionadas para el MVP.
+El **Sprint 3** completa las funcionalidades de consulta de coleccionistas e incorpora la asociación de tracks a álbumes. Al finalizar este sprint se completan las 8 historias de usuario seleccionadas para el MVP. Además incorpora tres historias adicionales que amplían el MVP: HU09 (comentar un álbum) y HU10 (artistas favoritos), a cargo de Óscar, y HU12 (agregar músicos a una banda), a cargo de Tibisay. HU09 y HU10 requieren identificar al coleccionista que usa la app; eso se resuelve en su diseño.
 
 
 ## Seguimiento de tareas
