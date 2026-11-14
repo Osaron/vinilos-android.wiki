@@ -41,6 +41,7 @@ La franja habitual de reunión es **lunes, 8:00–9:00 p. m., hora Colombia, por
 | [Sprint 1](Sprint-1) | Consulta de álbumes: HU01 y HU02 | 2 |
 | [Sprint 2](Sprint-2) | Artistas y creación de álbumes: HU03, HU04 y HU07 | 5 |
 | [Sprint 3](Sprint-3) | Coleccionistas y asociación de tracks: HU05, HU06 y HU08 | 8 |
+| [Sprint 3](Sprint-3) · adicionales | Ampliación del MVP: HU09 y HU10 (Óscar), HU12 (Tibisay) | 11 |
 
 Cada sprint agrupa sus historias, arquitectura, estrategia de pruebas, artefactos y retrospectiva. El alcance indicado corresponde a la planeación, no a una declaración de funcionalidades implementadas.
 
