@@ -25,16 +25,16 @@
 
 ## Tareas
 
-Los issues se enlazan al crearlos en el repositorio.
+Historia en el issue [#37](https://github.com/Osaron/vinilos-android/issues/37).
 
 | Tarea | HU | Sprint | Responsable | Issue |
 |---|---|---|---|---|
-| Diseñar interfaz para comentar un álbum | HU09 | Sprint 3 | @Osaron | Por crear |
-| Implementar selección del coleccionista activo (compartida con HU10) | HU09 | Sprint 3 | @Osaron | Por crear |
-| Implementar consumo del servicio para comentar un álbum | HU09 | Sprint 3 | @Osaron | Por crear |
-| Implementar formulario y validaciones del comentario | HU09 | Sprint 3 | @Osaron | Por crear |
-| Implementar manejo de éxito y error | HU09 | Sprint 3 | @Osaron | Por crear |
-| Implementar pruebas de HU09 | HU09 | Sprint 3 | @Osaron | Por crear |
+| Diseñar interfaz para comentar un álbum | HU09 | Sprint 3 | @Osaron | [#79](https://github.com/Osaron/vinilos-android/issues/79) |
+| Implementar selección del coleccionista activo (compartida con HU10) | HU09 | Sprint 3 | @Osaron | [#80](https://github.com/Osaron/vinilos-android/issues/80) |
+| Implementar consumo del servicio para comentar un álbum | HU09 | Sprint 3 | @Osaron | [#81](https://github.com/Osaron/vinilos-android/issues/81) |
+| Implementar formulario y validaciones del comentario | HU09 | Sprint 3 | @Osaron | [#82](https://github.com/Osaron/vinilos-android/issues/82) |
+| Implementar manejo de éxito y error | HU09 | Sprint 3 | @Osaron | [#83](https://github.com/Osaron/vinilos-android/issues/83) |
+| Implementar pruebas de HU09 | HU09 | Sprint 3 | @Osaron | [#84](https://github.com/Osaron/vinilos-android/issues/84) |
 
 ## Diseño asociado
 
