@@ -61,6 +61,15 @@ El equipo distribuyó el trabajo de Móviles para el cierre de la semana 6 y ade
 | HU04 · desempeño #52 | [Diagnóstico y análisis de memoria API 35](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w6-hernan/hu04-desempeno-api35.md): la única instancia restante se alcanzó desde una variable local del hilo de instrumentación. | Mantener la limitación del escenario de prueba; la medición en emulador no acredita dispositivos físicos. |
 | HU06 y regresión local | [33 pruebas instrumentadas aprobadas, HU06 y mediciones API 35](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w6-hernan/hu06-regresion-api35.md); [captura con datos simulados](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/images/hu06-detalle-diagnostico-api35.png). | No son el flujo HU08 integrado ni sustituyen pruebas físicas; HU06 se midió con repositorio simulado. |
 
+### Actualización de evidencia de Donaldo · 15 de noviembre
+
+| Alcance | Evidencia y resultado | Pendiente |
+|---|---|---|
+| HU08 · selección del álbum #31 | [PR #101](https://github.com/Osaron/vinilos-android/pull/101) integrado a `develop` en `a3c5252`. CI aprobado: build, unitarias, Lint y Espresso en API 21, 29 y 34. `AddTrackAlbumSelectionTest` comprueba cambiar y cancelar el álbum, la recreación con el álbum y el borrador conservados y el `albumId` correcto. El issue está cerrado. | Rotación física y recorrido completo con envío (#34, #35, #54). |
+| HU08 · servicio #33 | [PR #100](https://github.com/Osaron/vinilos-android/pull/100) integrado en `8d3b9ee`. Pruebas con MockWebServer: 12/12. Contra BackVynils real: 3/3 en local y en el job `tracks-real` del CI. [Contrato y resultados](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w6-donaldo/hu08-contrato-backend.md). El doble de prueba quedó compartido para #32, #34 y #35. El issue está cerrado. | Conectar el envío y sus estados (#34). |
+| Release W6 #53 | [v0.3.0-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6) sobre `main` `0c5952a` ([PR #102](https://github.com/Osaron/vinilos-android/pull/102)), con el mismo árbol que el commit probado `67902d9`. [CI 43723011354](https://github.com/Osaron/vinilos-android/actions/runs/43723011354) aprobada en API 21, 29 y 34. APK `vinilos-v0.3.0-w6-debug.apk`, versión 0.3.0 (3), minSdk 21. SHA-256 `ec67817a9e9eb012ddbcaa96f585234fb6966cb1943044a676cdb6efbcd5f96c`, comprobado al descargarlo del enlace público. El README tiene la sección *Descargar el APK*. | Instalación por otro integrante y mediciones en dispositivo físico (#53, #54). El issue sigue en Pruebas. |
+| Integración de PR | El conflicto de HU10 se resolvió con el [PR #99](https://github.com/Osaron/vinilos-android/pull/99), que es el commit de Óscar rebasado tras el squash de HU09. Luego se rebasó #100 sobre `develop`. [#98](https://github.com/Osaron/vinilos-android/pull/98) entró como commit vacío y no duplicó código. | — |
+
 ## Acta 05 · Avance del Sprint 2, semana 5
 
 ### Información general
