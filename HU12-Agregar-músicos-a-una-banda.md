@@ -34,7 +34,7 @@
 
 ## Diseño asociado
 
-Mockups en Figma (flujo **HU12 · Agregar músicos a una banda** del [prototipo navegable](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-582&starting-point-node-id=101%3A582&show-proto-sidebar=1)):
+Mockups en Figma (**Flow 9** del [prototipo navegable](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-582&starting-point-node-id=101%3A582&show-proto-sidebar=1)):
 
 | Pantalla | Qué muestra |
 |---|---|
