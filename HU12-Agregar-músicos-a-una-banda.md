@@ -34,6 +34,13 @@
 
 ## Diseño asociado
 
-Mockup pendiente: se agrega al [archivo de Figma](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI) y al prototipo navegable.
+Mockups en Figma (flujo **HU12 · Agregar músicos a una banda** del [prototipo navegable](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-582&starting-point-node-id=101%3A582&show-proto-sidebar=1)):
+
+| Pantalla | Qué muestra |
+|---|---|
+| [Detalle de banda - Integrantes](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-582) | Sección **Integrantes** del detalle de la banda con la acción **+ Agregar músico**. |
+| [Agregar músico a banda](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-682) | Banda como contexto, selección del músico (solo los que aún no pertenecen a la banda) y botón **Agregar músico**. |
+
+Las pantallas reutilizan los componentes del diseño existente (barra superior, tarjetas, campos y botones).
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
