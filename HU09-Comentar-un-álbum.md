@@ -38,6 +38,15 @@ Historia en el issue [#37](https://github.com/Osaron/vinilos-android/issues/37).
 
 ## Diseño asociado
 
-Mockup pendiente: se agrega al [archivo de Figma](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI) y al prototipo navegable.
+Mockups en Figma (flujo **HU09 · Comentar un álbum** del [prototipo navegable](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-93&starting-point-node-id=101%3A93&show-proto-sidebar=1)):
+
+| Pantalla | Qué muestra |
+|---|---|
+| [Seleccionar coleccionista](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-2) | Compartida con HU10: el coleccionista elige su perfil y sus comentarios quedan a su nombre (#80). |
+| [Detalle de álbum - Comentarios](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-93) | Sección **Comentarios** del detalle con la acción **+ Comentar** y los comentarios con su calificación. |
+| [Comentar álbum](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-188) | Formulario con el álbum como contexto, comentario, calificación de 1 a 5 y autor. |
+| [Comentar álbum - Error](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-256) | Error al publicar: se conservan los datos y se ofrece **Reintentar**. |
+
+Las pantallas reutilizan los componentes del diseño existente (barra superior, tarjetas, campos y botones).
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
