@@ -38,7 +38,7 @@ Usa el coleccionista activo de [#80](https://github.com/Osaron/vinilos-android/i
 
 ## Diseño asociado
 
-Mockups en Figma (flujo **HU10 · Agregar artistas favoritos** del [prototipo navegable](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-321&starting-point-node-id=101%3A321&show-proto-sidebar=1)):
+Mockups en Figma (**Flow 8** del [prototipo navegable](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-321&starting-point-node-id=101%3A321&show-proto-sidebar=1)):
 
 | Pantalla | Qué muestra |
 |---|---|
