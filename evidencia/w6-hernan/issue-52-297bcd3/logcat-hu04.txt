@@ -1,0 +1,3 @@
+--------- beginning of main
+11-15 18:02:57.341  4832  4899 I HU04_PERFORMANCE: checkpoint=10; pss_kb=90468; pss_delta_from_start_kb=-393; java_heap_kb=5300
+11-15 18:02:58.245  4832  4899 I HU04_PERFORMANCE: cycles=20; first10_detail_visible_ms_p50=31; second10_detail_visible_ms_p50=36; pss_kb_before=90861; pss_kb_after=100287; pss_delta_kb=9426; java_heap_kb_before=4360; java_heap_kb_after=6186; java_heap_delta_kb=1826

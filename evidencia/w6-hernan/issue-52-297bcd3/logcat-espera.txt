@@ -1,0 +1,6 @@
+--------- beginning of main
+11-15 18:08:37.787  5674  5713 I HU04_PERFORMANCE: checkpoint=10; pss_kb=90058; pss_delta_from_start_kb=5975; java_heap_kb=5236
+11-15 18:08:38.755  5674  5713 I HU04_PERFORMANCE: cycles=20; first10_detail_visible_ms_p50=39; second10_detail_visible_ms_p50=33; pss_kb_before=84083; pss_kb_after=99538; pss_delta_kb=15455; java_heap_kb_before=4368; java_heap_kb_after=6158; java_heap_delta_kb=1790
+11-15 18:10:27.158  6293  6308 I HU04_PERFORMANCE: checkpoint=10; pss_kb=90092; pss_delta_from_start_kb=9857; java_heap_kb=5236
+11-15 18:10:33.467  6293  6308 I HU04_DELAYED: pss_kb=82320; java_heap_kb=4286
+11-15 18:10:33.468  6293  6308 I HU04_PERFORMANCE: cycles=20; first10_detail_visible_ms_p50=29; second10_detail_visible_ms_p50=34; pss_kb_before=80235; pss_kb_after=99680; pss_delta_kb=19445; java_heap_kb_before=4480; java_heap_kb_after=6170; java_heap_delta_kb=1690

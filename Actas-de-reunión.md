@@ -434,3 +434,7 @@ Los compromisos establecidos en el contrato de equipo serán objeto de seguimien
 Las nuevas decisiones, los impedimentos y los acuerdos adicionales se documentarán en las actas correspondientes.
 
 
+
+### Evidencia adicional de Hernán · issue #52
+
+En `develop` `297bcd3`, se repitió tres veces la prueba de 20 recorridos HU04 en AVD API 35 (3/3 aprobadas), además de un diagnóstico con espera (1/1), 7 pruebas JVM de corrutinas/ViewModels y 9 pruebas de navegación. En el diagnóstico con espera, PSS y heap Java disminuyeron después de 5 segundos y otra solicitud de GC; esto es compatible con liberación diferida en esa ejecución, pero no descarta fugas en general. El reporte distingue la evidencia del emulador de la medición física previa del equipo y conserva las limitaciones: [informe y resultados](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w6-hernan/issue-52-297bcd3/RESULTADO.md). El issue sigue abierto mientras se concilian sus criterios y se investiga la causa de memoria.

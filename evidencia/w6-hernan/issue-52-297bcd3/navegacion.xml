@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="co.edu.uniandes.vinilos.ArtistDetailNavigationTest" tests="9" failures="0" errors="0" skipped="0" time="19.629" timestamp="2026-11-15T23:09:20" hostname="localhost">
+  <properties>
+    <property name="device" value="Vinilos_API_35(AVD) - 15" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="doble_seleccion_rapida_abre_un_solo_detalle_y_consulta_una_vez" classname="co.edu.uniandes.vinilos.ArtistDetailNavigationTest" time="3.182" />
+  <testcase name="rotacion_conserva_el_detalle_sin_repetir_la_consulta" classname="co.edu.uniandes.vinilos.ArtistDetailNavigationTest" time="0.723" />
+  <testcase name="muestra_carga_y_luego_el_detalle_de_la_respuesta" classname="co.edu.uniandes.vinilos.ArtistDetailNavigationTest" time="7.548" />
+  <testcase name="abre_detalle_de_banda_usando_tipo_e_id_de_la_fila" classname="co.edu.uniandes.vinilos.ArtistDetailNavigationTest" time="3.432" />
+  <testcase name="salir_del_detalle_durante_la_carga_cancela_la_consulta" classname="co.edu.uniandes.vinilos.ArtistDetailNavigationTest" time="0.609" />
+  <testcase name="abre_detalle_de_musico_y_vuelve_conservando_la_busqueda" classname="co.edu.uniandes.vinilos.ArtistDetailNavigationTest" time="1.105" />
+  <testcase name="error_de_detalle_permite_reintentar_y_recuperar" classname="co.edu.uniandes.vinilos.ArtistDetailNavigationTest" time="0.807" />
+  <testcase name="selecciona_id_abre_detalle_y_regresa_con_busqueda_conservada" classname="co.edu.uniandes.vinilos.CollectorDetailNavigationTest" time="1.049" />
+  <testcase name="maneja_fallo_y_permite_reintentar" classname="co.edu.uniandes.vinilos.CollectorDetailNavigationTest" time="0.497" />
+</testsuite>
