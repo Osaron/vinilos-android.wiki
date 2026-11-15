@@ -1,6 +1,72 @@
 # Sprint 2 – Diseño arquitectónico
 
-*(Se completa durante el Sprint 2.)*
+## Arquitectura acumulativa de la Iteración 2
+
+Referencia de implementación: [v0.2.1-w5](https://github.com/Osaron/vinilos-android/tree/v0.2.1-w5). Alcance: catálogo y detalle de álbumes (HU01–HU02), catálogo y detalle de artistas (HU03–HU04) y creación de álbumes (HU07).
+
+### Diagrama de componentes acumulativo
+
+```mermaid
+flowchart TD
+    UI["Presentación Android · HU01–HU04 y HU07"] -->|acciones y estado de pantalla| VM["Estado y lógica de presentación"]
+    VM -->|contratos Repository| DATA["Componente de acceso a datos"]
+    DATA -->|interfaces de servicio Retrofit| HTTP["Cliente HTTP"]
+    HTTP -->|API REST| API["BackVynils"]
+    BOOT["Composición de la aplicación"] -->|provee repositorios| DATA
+```
+
+El componente de datos adapta los DTO a modelos de la app. VinilosApplication compone las implementaciones remotas y MainActivity coordina la navegación entre pantallas.
+
+### Diagrama de paquetes acumulativo
+
+```mermaid
+flowchart TD
+    ROOT["co.edu.uniandes.vinilos"] -->|navegación y composición| ALB["ui.albums · HU01, HU02, HU07"]
+    ROOT -->|navegación y composición| ART["ui.artists · HU03, HU04"]
+    ROOT -->|compone| DATA["data"]
+    ALB --> DATA
+    ART --> DATA
+    ALB --> MODEL["model"]
+    ART --> MODEL
+    DATA --> MODEL
+```
+
+### Diagrama de clases acumulativo
+
+```mermaid
+classDiagram
+    direction TB
+    AlbumCatalogFragment --> AlbumCatalogViewModel
+    AlbumDetailFragment --> AlbumDetailViewModel
+    CreateAlbumFragment --> CreateAlbumViewModel
+    AlbumCatalogViewModel --> AlbumRepository
+    AlbumDetailViewModel --> AlbumRepository
+    CreateAlbumViewModel --> AlbumCreationRepository
+    RemoteAlbumRepository ..|> AlbumRepository
+    RemoteAlbumCreationRepository ..|> AlbumCreationRepository
+    RemoteAlbumRepository --> AlbumServiceAdapter
+    RemoteAlbumCreationRepository --> AlbumCreationServiceAdapter
+    AlbumServiceAdapter --> AlbumService
+    AlbumCreationServiceAdapter --> AlbumCreationService
+    ArtistCatalogFragment --> ArtistCatalogViewModel
+    ArtistDetailFragment --> ArtistDetailViewModel
+    ArtistCatalogViewModel --> ArtistRepository
+    ArtistDetailViewModel --> ArtistDetailRepository
+    RemoteArtistRepository ..|> ArtistRepository
+    RemoteArtistDetailRepository ..|> ArtistDetailRepository
+    RemoteArtistRepository --> ArtistServiceAdapter
+    RemoteArtistDetailRepository --> ArtistDetailServiceAdapter
+    ArtistServiceAdapter --> ArtistService
+    ArtistDetailServiceAdapter --> ArtistDetailService
+```
+
+| HU | Responsabilidad | Contrato REST |
+|---|---|---|
+| HU01 | Consultar catálogo de álbumes | GET /albums |
+| HU02 | Consultar detalle por ID | GET /albums/{albumId} |
+| HU03 | Consultar músicos y bandas | GET /musicians y GET /bands |
+| HU04 | Consultar un músico o banda por ID | GET /musicians/{id} o GET /bands/{id} |
+| HU07 | Validar el formulario y crear un álbum | POST /albums |
 
 ## Contenido esperado
 
