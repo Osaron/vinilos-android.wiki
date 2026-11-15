@@ -1,0 +1,3 @@
+--------- beginning of main
+11-15 18:38:13.545  7139  7187 I HU04_MAPPING: mode=main; iterations=30; albums=5000; dispatches=30; block_ms=27; main_block_ms=27; wall_ms=32
+11-15 18:38:13.584  7139  7187 I HU04_MAPPING: mode=default; iterations=30; albums=5000; dispatches=30; block_ms=25; main_block_ms=0; wall_ms=31
