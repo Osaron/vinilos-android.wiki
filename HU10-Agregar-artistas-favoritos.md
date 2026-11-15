@@ -38,6 +38,15 @@ Usa el coleccionista activo de [#80](https://github.com/Osaron/vinilos-android/i
 
 ## Diseño asociado
 
-Mockup pendiente: se agrega al [archivo de Figma](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI) y al prototipo navegable.
+Mockups en Figma (flujo **HU10 · Agregar artistas favoritos** del [prototipo navegable](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-321&starting-point-node-id=101%3A321&show-proto-sidebar=1)):
+
+| Pantalla | Qué muestra |
+|---|---|
+| [Seleccionar coleccionista](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-2) | Compartida con HU09: el coleccionista elige su perfil antes de agregar favoritos (#80). |
+| [Detalle de artista - Favoritos](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-321) | Botón **+ Agregar a favoritos** en el detalle del músico o banda. |
+| [Detalle de artista - Favorito agregado](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-401) | Estado "En tus favoritos" con confirmación y enlace a los favoritos. |
+| [Detalle de coleccionista - Artistas favoritos](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-477) | Sección **Artistas favoritos** en el detalle del coleccionista (HU06). |
+
+Las pantallas reutilizan los componentes del diseño existente (barra superior, tarjetas, filas y botones).
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
