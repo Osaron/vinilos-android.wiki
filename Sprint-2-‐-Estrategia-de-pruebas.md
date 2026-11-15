@@ -249,6 +249,6 @@ gantt
 ### Evidencia de desempeño
 
 - La [sección 4](#4-análisis-de-desempeño) describe los escenarios, las métricas y el protocolo para repetir las mediciones.
-- La [línea base del 8 de noviembre](Sprint-2-%E2%80%90-Artefactos-de-prueba#análisis-de-desempeño--línea-base-8-nov-2026) está registrada en los artefactos del sprint. La medición final queda pendiente de publicación en esa página.
+- La [línea base del 8 de noviembre](Sprint-2-%E2%80%90-Artefactos-de-prueba#análisis-de-desempeño--línea-base-8-nov-2026) está registrada en los artefactos del sprint. La medición final del 15 de noviembre también está publicada en esa página, con sus resultados y limitaciones.
 
 [[← Volver a Sprint 2|Sprint 2]]

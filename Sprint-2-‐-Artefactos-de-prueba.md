@@ -92,7 +92,7 @@ CPU y memoria total se leyeron de las gráficas de la pestaña *Performance* de 
 ### Observaciones
 
 - **Sin degradación en navegación repetida:** la mediana de los ciclos 11–20 es igual o menor que la de los ciclos 1–10 en los tres dispositivos.
-- **Sin señales de fuga en el heap Java:** después de 20 ciclos el heap queda igual o por debajo del inicio. El PSS sube entre 4,7 y 6,9 MB, que es esperable por cachés del sistema y de imágenes; se vigila en la medición final.
+- **Sin señales de fuga en el heap Java:** después de 20 ciclos el heap queda igual o por debajo del inicio. El PSS sube entre 4,7 y 6,9 MB; estas mediciones no identifican la causa del aumento. Se compara con la medición final.
 - **CPU baja:** la app no supera el 22 % ni en el dispositivo de gama baja.
 - **La memoria no se compara entre dispositivos:** Android asigna más memoria a los procesos en equipos con más RAM y mayor resolución. La comparación válida es el mismo dispositivo antes y después.
 - **El moto g54 abre el detalle más lento que el A10** (83 vs. 66 ms). Con una sola corrida no se puede atribuir la diferencia; se revisará en la medición final.
@@ -138,9 +138,9 @@ Igual que en la línea base, CPU y memoria total se leyeron de las gráficas de 
 - **Sin regresiones funcionales:** las 52 pruebas que corren sin backend pasan en los tres dispositivos, incluidas las nuevas de HU08.
 - **Navegación al detalle estable o mejor:** en el Galaxy A10 la mediana bajó de 66 a 56 ms; en el moto g54 se mantiene (83 → 81 ms) y en el Pixel 8 Pro la diferencia es de 2 ms, dentro de la variación entre corridas. En los tres, los ciclos 11–20 siguen igual o más rápidos que los ciclos 1–10, así que la navegación repetida no se degrada.
 - **Sin señales de fuga en el heap Java:** después de 20 ciclos el heap vuelve a quedar por debajo del inicio en los tres dispositivos.
-- **PSS:** sube entre 4,0 y 8,2 MB tras 20 ciclos (línea base: 4,7 a 6,9 MB). Como el heap Java baja, el aumento se explica por cachés del sistema y de imágenes; no hay un crecimiento sostenido. Se seguirá vigilando en el Sprint 3.
+- **PSS:** sube entre 4,0 y 8,2 MB tras 20 ciclos (línea base: 4,7 a 6,9 MB). El heap Java baja, pero esta observación no identifica la causa del aumento del PSS. Dos muestras no permiten concluir si existe crecimiento sostenido; se seguirá investigando en el Sprint 3.
 - **Arranque y CPU sin cambios relevantes:** el arranque del A10 se mantiene en ≈ 1,3 s y la app no supera el 25 % de CPU ni en el equipo de gama baja.
-- **El moto g54 sigue abriendo el detalle más lento que el A10** (81 vs. 56 ms). El patrón se repite en las dos corridas, así que la diferencia parece propia del dispositivo (por ejemplo, su pantalla de mayor resolución) y no un cambio de la app; el Pixel 8 Pro lo abre en 18 ms.
+- **El moto g54 sigue abriendo el detalle más lento que el A10** (81 vs. 56 ms). El patrón se repite en las dos corridas, pero no se investigó la causa de la diferencia; el Pixel 8 Pro lo abre en 18 ms.
 
 ### Limitaciones
 

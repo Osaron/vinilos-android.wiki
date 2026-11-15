@@ -9,3 +9,5 @@
 - [[Estrategia de pruebas|Sprint 2 ‐ Estrategia de pruebas]]
 - [[Artefactos de prueba|Sprint 2 ‐ Artefactos de prueba]]
 - [[Retrospectiva|Sprint 2 ‐ Retrospectiva]]
+
+- [[Seguimiento de la retroalimentación W5|Retroalimentación avance W5]]
