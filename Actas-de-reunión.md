@@ -36,6 +36,15 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | HU07 · Crear un álbum | [Tarea de pruebas #21](https://github.com/Osaron/vinilos-android/issues/21) · creación manual W5 con verificación en listado y detalle | Regresión W6 en #54 |
 | HU08 · Asociar una canción | [Diseño integrado](https://github.com/Osaron/vinilos-android/pull/77) y [CI del PR](https://github.com/Osaron/vinilos-android/actions/runs/42948576025) | Implementación y pruebas funcionales en #31–#35 |
 
+
+### Actualización de evidencia de Hernán · 14 de noviembre
+
+| Alcance | Evidencia y resultado | Pendiente |
+|---|---|---|
+| HU08 · formulario #32 | [PR #97](https://github.com/Osaron/vinilos-android/pull/97) aprobado por Óscar e integrado a `develop` en `ee5c545`; [CI 43648100307](https://github.com/Osaron/vinilos-android/actions/runs/43648100307): compilación, unitarias, Lint y pruebas en API 21, 29 y 34 aprobadas. | Selección de álbum #31, servicio #33, envío/estados #34 y pruebas integradas #35. El formulario aislado no guarda canciones. |
+| HU08 · validación local | Espresso API 35: campos obligatorios, duración inválida, recreación de actividad y resultado válido; [capturas y alcance](HU08-Asociar-tracks-con-un-%C3%A1lbum#evidencia-del-formulario--14-de-noviembre). | Probar rotación de orientación y recorrido completo con backend y APK integrado. |
+| HU04 · desempeño #52 | Diagnóstico API 35 con repositorio en memoria: 20 ciclos; tras esperar y solicitar GC, 0 de 20 vistas y 1 de 20 fragmentos seguían accesibles. | La referencia restante requiere análisis de raíz; perfilamiento físico pendiente. La medición del emulador no acredita dispositivos físicos. |
+
 ## Acta 05 · Avance del Sprint 2, semana 5
 
 ### Información general
