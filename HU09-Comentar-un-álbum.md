@@ -38,7 +38,7 @@ Historia en el issue [#37](https://github.com/Osaron/vinilos-android/issues/37).
 
 ## Diseño asociado
 
-Mockups en Figma (flujo **HU09 · Comentar un álbum** del [prototipo navegable](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-93&starting-point-node-id=101%3A93&show-proto-sidebar=1)):
+Mockups en Figma (**Flow 7** del [prototipo navegable](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=101-2&starting-point-node-id=101%3A2&show-proto-sidebar=1), que empieza en *Seleccionar coleccionista*):
 
 | Pantalla | Qué muestra |
 |---|---|
