@@ -5,9 +5,9 @@
 | Artefacto | Estado |
 |---|---|
 | Inventario de pruebas | En curso (ver abajo) |
-| Scripts / casos de prueba en Espresso | En curso: regresión de Sprint 1 vigente; HU07 con 7 escenarios E2E ([PR #61](https://github.com/Osaron/vinilos-android/pull/61) y [PR #68](https://github.com/Osaron/vinilos-android/pull/68)) |
+| Scripts / casos de prueba en Espresso | En curso: regresión de Sprint 1 vigente; HU07 con 7 escenarios E2E ([PR #61](https://github.com/Osaron/vinilos-android/pull/61) y [PR #68](https://github.com/Osaron/vinilos-android/pull/68)); HU08 con 5 escenarios E2E, ESC-27 a ESC-31 ([PR #103](https://github.com/Osaron/vinilos-android/pull/103)) |
 | Reportes de defectos | Pendiente |
-| Análisis de desempeño | Línea base registrada el 8 nov (ver abajo); medición final al cierre del sprint |
+| Análisis de desempeño | Línea base registrada el 8 nov y medición final el 15 nov (ver abajo) |
 
 ## Inventario de pruebas (actualizado 5 nov 2026)
 
@@ -104,5 +104,48 @@ CPU y memoria total se leyeron de las gráficas de la pestaña *Performance* de 
 - Test Lab solo reportó tiempo de arranque en el Galaxy A10.
 - PERF-02, PERF-03, PERF-04 y PERF-06 quedan cubiertos solo de forma agregada (CPU y memoria de la suite); sus mediciones individuales van en la medición final.
 - **Medición final:** al cierre del Sprint 2, con el APK definitivo, en los mismos tres dispositivos, para comparar contra esta línea base.
+
+## Análisis de desempeño – medición final (15 nov 2026)
+
+Corrida **"Medición final Sprint 2 – develop a15f832"** en Firebase Test Lab ([matriz](https://console.firebase.google.com/project/vinilos-android/testlab/histories/bh.6ed53db4f10b9b3a/matrices/6289147636283192484), visible para los miembros del proyecto de Firebase). Misma configuración que la línea base: suite instrumentada completa, mismos tres dispositivos físicos, tiempo máximo de 30 min, 1 shard y sin Orchestrator. Se usó `develop` en `a15f832`, que ya incluye HU04, HU05, HU06 (adelanto) y HU08 completa ([PR #103](https://github.com/Osaron/vinilos-android/pull/103)). Responsable: Óscar ([#54](https://github.com/Osaron/vinilos-android/issues/54)).
+
+### Resultado funcional
+
+| Dispositivo | Android (API) | Pruebas | Duración de la ejecución | Línea base (8 nov) |
+|---|---|---|---|---|
+| Samsung Galaxy A10 (SM-A105FN) | 10 (API 29) | 52 ✅ · 5 omitidas · 0 fallidas | 1 min 44 s | 41 ✅ · 1 min 22 s |
+| Motorola moto g54 5G | 14 (API 34) | 52 ✅ · 5 omitidas · 0 fallidas | 1 min 36 s | 41 ✅ · 1 min 12 s |
+| Google Pixel 8 Pro | 15 (API 35) | 52 ✅ · 5 omitidas · 0 fallidas | 1 min 16 s | 41 ✅ · 55 s |
+
+La suite pasó de 46 a 57 casos; los 11 nuevos incluyen los de HU08 (selección del álbum, formulario y ESC-27 a ESC-31). Las 5 omitidas siguen siendo las suites contra BackVynils real. Test Lab no reportó cierres inesperados (crash) ni ANR. La duración sube porque hay más pruebas, no porque cada una sea más lenta.
+
+### Comparación de métricas por dispositivo
+
+| Métrica | Galaxy A10 (base → final) | moto g54 5G (base → final) | Pixel 8 Pro (base → final) |
+|---|---|---|---|
+| Arranque, tiempo hasta la primera pantalla (PERF-01) | 1 s 316 ms → 1 s 307 ms | No reportado por Test Lab | No reportado por Test Lab |
+| CPU de la app durante la suite | 5–15 %, pico ≈ 22 % → 5–15 %, pico ≈ 25 % | 3–13 %, pico ≈ 20 % → 3–12 %, pico ≈ 18 % | 2–8 %, pico ≈ 18 % → 2–8 %, pico ≈ 20 % |
+| Memoria total de la app durante la suite | ≈ 50 → 100 MB, pico ≈ 105 MB → ≈ 50 → 100 MB, pico ≈ 110 MB | ≈ 150 → 270 MB → ≈ 170 → 280 MB, pico ≈ 310 MB | ≈ 180 → 320 MB → ≈ 200 → 270 MB, pico ≈ 330 MB |
+| Red | 0 → 0 | 0 → 0 | 0 → 0 |
+| Detalle de artista visible, mediana ciclos 1–10 / 11–20 (PERF-05) | 66 / 64 ms → **56 / 54 ms** | 83 / 82 ms → **81 / 80 ms** | 16 / 15 ms → **18 / 17 ms** |
+| PSS antes → después de 20 ciclos (PERF-05) | +5,0 MB → **77,8 → 81,8 MB (+4,0 MB)** | +4,7 MB → **179,3 → 185,5 MB (+6,3 MB)** | +6,9 MB → **199,2 → 207,3 MB (+8,2 MB)** |
+| Heap Java antes → después de 20 ciclos (PERF-05) | −0,1 MB → **6,2 → 5,9 MB (−0,4 MB)** | −1,8 MB → **8,9 → 7,4 MB (−1,6 MB)** | −1,7 MB → **9,8 → 8,6 MB (−1,2 MB)** |
+
+Igual que en la línea base, CPU y memoria total se leyeron de las gráficas de la pestaña *Performance* de Test Lab y son aproximadas. Los valores de PERF-05 salen del registro `HU04_PERFORMANCE` de `ArtistDetailPerformanceTest` en el logcat de cada dispositivo (KB del registro divididos entre 1024).
+
+### Conclusiones
+
+- **Sin regresiones funcionales:** las 52 pruebas que corren sin backend pasan en los tres dispositivos, incluidas las nuevas de HU08.
+- **Navegación al detalle estable o mejor:** en el Galaxy A10 la mediana bajó de 66 a 56 ms; en el moto g54 se mantiene (83 → 81 ms) y en el Pixel 8 Pro la diferencia es de 2 ms, dentro de la variación entre corridas. En los tres, los ciclos 11–20 siguen igual o más rápidos que los ciclos 1–10, así que la navegación repetida no se degrada.
+- **Sin señales de fuga en el heap Java:** después de 20 ciclos el heap vuelve a quedar por debajo del inicio en los tres dispositivos.
+- **PSS:** sube entre 4,0 y 8,2 MB tras 20 ciclos (línea base: 4,7 a 6,9 MB). Como el heap Java baja, el aumento se explica por cachés del sistema y de imágenes; no hay un crecimiento sostenido. Se seguirá vigilando en el Sprint 3.
+- **Arranque y CPU sin cambios relevantes:** el arranque del A10 se mantiene en ≈ 1,3 s y la app no supera el 25 % de CPU ni en el equipo de gama baja.
+- **El moto g54 sigue abriendo el detalle más lento que el A10** (81 vs. 56 ms). El patrón se repite en las dos corridas, así que la diferencia parece propia del dispositivo (por ejemplo, su pantalla de mayor resolución) y no un cambio de la app; el Pixel 8 Pro lo abre en 18 ms.
+
+### Limitaciones
+
+- Una corrida por dispositivo en cada medición (cuota gratuita de 5 ejecuciones físicas por día).
+- La suite final tiene 11 casos más que la línea base, así que la duración total y las gráficas de CPU y memoria no son comparables uno a uno; la comparación directa es la de PERF-05, que ejecuta exactamente la misma prueba.
+- Test Lab sigue reportando el tiempo de arranque solo en el Galaxy A10.
 
 [[← Volver a Sprint 2|Sprint 2]]
