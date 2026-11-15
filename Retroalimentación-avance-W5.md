@@ -1,5 +1,7 @@
 # Seguimiento a la retroalimentación del avance W5
 
+> **Aclaración posterior:** según Hernán, el profesor indicó usar emuladores y no hay mediciones físicas. Las referencias anteriores al entorno físico de Firebase están pendientes de conciliación con el equipo.
+
 La evaluación del avance de la iteración 2 calificó 47/100. Esta página relaciona observaciones con evidencia disponible y pendientes al 15 de noviembre; contar con un enlace no garantiza una calificación futura.
 
 | Observación W5 | Evidencia y estado | Acción pendiente |

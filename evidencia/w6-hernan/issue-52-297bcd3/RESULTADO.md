@@ -12,7 +12,7 @@ Medianas de interacción: 31 ms en ciclos 1–10 y 36 ms en ciclos 11–20. El P
 
 La medición anterior del 14 de noviembre en el mismo AVD, commit `c325766`, registró PSS 83 619→99 496 KB, heap 4 472→6 114 KB y medianas 37/31 ms. Las ejecuciones no controlan todas las condiciones del proceso. Además, usan repositorio simulado y no ejecutan el mapeo de respuesta trasladado a `Dispatchers.Default` en PR #104. Por ello, **no permiten atribuir una mejora o regresión al PR #104**, ni afirmar que el problema de memoria esté solucionado.
 
-El PR #104 ya está integrado y su prueba unitaria comprueba el uso del dispatcher inyectado para mapeo de detalle de artista y coleccionista. El diagnóstico de heap previo halló una referencia desde el hilo de instrumentación, no una fuga demostrada de producción. El issue #52 debe permanecer abierto: falta evidencia atribuible antes/después para optimizaciones o retenciones y conciliar sus criterios con la evidencia física de Firebase Test Lab aportada por el equipo. Las mediciones personales de Hernán se hacen con emulador.
+El PR #104 ya está integrado y su prueba unitaria comprueba el uso del dispatcher inyectado para mapeo de detalle de artista y coleccionista. El diagnóstico de heap previo halló una referencia desde el hilo de instrumentación, no una fuga demostrada de producción. El issue #52 debe permanecer abierto: falta evidencia atribuible antes/después para optimizaciones o retenciones y completar cualquier evidencia atribuible antes/después que el equipo considere necesaria. Según la aclaración de Hernán, el profesor indicó realizar las pruebas en emulador; no se exige teléfono físico.
 
 ## Tres repeticiones adicionales en el mismo AVD
 
@@ -32,13 +32,13 @@ En el mismo commit se ejecutaron siete pruebas JVM (dispatcher y ViewModels de a
 
 ## Relación con la evidencia del equipo
 
-Óscar documentó en Firebase Test Lab tres teléfonos físicos sobre `a15f832`, anterior al PR #104: 52 pruebas aprobadas, 5 omitidas y 0 fallidas por dispositivo. La prueba HU04 mostró un aumento de PSS de 4,0 a 8,2 MB y reducción de heap Java después de 20 ciclos en esos equipos. Una corrida por dispositivo; no cubre el cambio #104 y las cinco omitidas requieren backend real. Ver [artefactos del sprint](https://github.com/Osaron/vinilos-android/wiki/Sprint-2-%E2%80%90-Artefactos-de-prueba) y [matriz de Firebase](https://console.firebase.google.com/project/vinilos-android/testlab/histories/bh.6ed53db4f10b9b3a/matrices/6289147636283192484) (requiere acceso al proyecto).
+La wiki del equipo atribuye a Firebase Test Lab una corrida sobre `a15f832`, anterior al PR #104: 52 pruebas aprobadas, 5 omitidas y 0 fallidas por dispositivo. La prueba HU04 mostró un aumento de PSS de 4,0 a 8,2 MB y reducción de heap Java después de 20 ciclos en esos equipos. El tipo de entorno de esas ejecuciones está por conciliar con la aclaración de Hernán de que no hay mediciones físicas. Una corrida por configuración; no cubre el cambio #104 y las cinco omitidas requieren backend real. Ver [artefactos del sprint](https://github.com/Osaron/vinilos-android/wiki/Sprint-2-%E2%80%90-Artefactos-de-prueba) y [matriz de Firebase](https://console.firebase.google.com/project/vinilos-android/testlab/histories/bh.6ed53db4f10b9b3a/matrices/6289147636283192484) (requiere acceso al proyecto).
 
 ## Pendiente para cierre completo de #52
 
 - Investigar con profiler o muestras de heap adicionales la causa del incremento repetido; no se identificó un defecto de producción concreto para corregir.
 - Si se afirma mejora de rendimiento de #104, diseñar una medición comparable que ejecute el mapeo real antes/después; la prueba actual lo sustituye por un repositorio simulado.
-- Acordar con el equipo si su ejecución física previa satisface el criterio de #52 o si requiere medir el corte actualizado. Hernán ejecuta sus pruebas en emulador por decisión acordada.
+- Conciliar con el equipo las referencias antiguas a teléfonos físicos. Hernán informó que el profesor indicó usar emuladores; las mediciones de esta tarea se realizan en emulador.
 
 ## Muestra adicional después de esperar
 

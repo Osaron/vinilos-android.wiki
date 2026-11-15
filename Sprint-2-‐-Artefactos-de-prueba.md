@@ -1,5 +1,7 @@
 # Sprint 2 – Artefactos de prueba
 
+> **Aclaración posterior:** Hernán informó que el profesor indicó hacer las pruebas en emuladores y que no hay mediciones físicas. Las menciones históricas a teléfonos físicos y al tipo de entorno de Firebase de esta página están pendientes de conciliación con el equipo; no deben interpretarse como requisito vigente ni evidencia física confirmada.
+
 *(Se completa durante el Sprint 2.)*
 
 | Artefacto | Estado |
