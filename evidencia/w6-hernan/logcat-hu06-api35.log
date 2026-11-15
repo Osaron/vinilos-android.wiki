@@ -1,0 +1,5 @@
+--------- beginning of main
+11-14 21:47:40.159  3222  3238 I HU06_PERFORMANCE: point=inicio; pss_kb=89378; java_heap_kb=5260
+11-14 21:47:49.238  3222  3238 I HU06_PERFORMANCE: point=ciclo10; pss_kb=90820; java_heap_kb=5528
+11-14 21:47:50.306  3222  3238 I HU06_PERFORMANCE: point=ciclo20; pss_kb=93016; java_heap_kb=5919
+11-14 21:47:50.307  3222  3238 I HU06_PERFORMANCE: cycles=20; first10_ms_p50=25; second10_ms_p50=26

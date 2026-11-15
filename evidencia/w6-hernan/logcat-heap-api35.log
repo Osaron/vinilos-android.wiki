@@ -1,0 +1,6 @@
+--------- beginning of main
+11-14 21:06:35.543  3228  3241 I HU04_PERFORMANCE: checkpoint=10; pss_kb=89592; pss_delta_from_start_kb=5789; java_heap_kb=5216
+11-14 21:06:36.447  3228  3241 I HU04_RETENTION: fragment_weak_reachable=20; view_weak_reachable=20; distinct_fragments=20; added=0; attached_views=0; samples=20
+11-14 21:06:41.770  3228  3241 I HU04_RETENTION: after_5s_fragments=1; after_5s_views=0
+11-14 21:06:42.489  3228  3241 I HU04_RETENTION: HEAP_READY
+11-14 21:07:02.492  3228  3241 I HU04_PERFORMANCE: cycles=20; first10_detail_visible_ms_p50=31; second10_detail_visible_ms_p50=28; pss_kb_before=83803; pss_kb_after=99192; pss_delta_kb=15389; java_heap_kb_before=4480; java_heap_kb_after=6150; java_heap_delta_kb=1670

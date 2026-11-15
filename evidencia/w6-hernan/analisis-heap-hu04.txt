@@ -1,0 +1,41 @@
+ArtistDetailFragment instances: 1
+====================================
+HEAP ANALYSIS RESULT
+====================================
+1 APPLICATION LEAKS
+
+References underlined with "~~~" are likely causes.
+Learn more at https://squ.re/leaks.
+
+Signature: 03ad10bac818ead325c4eb2381062e8cbc3818c0
+┬───
+│ GC Root: Thread object
+│
+├─ android.app.Instrumentation$InstrumentationThread instance
+│    Leaking: UNKNOWN
+│    Thread name: 'Instr: androidx.test.runner.AndroidJUnitRunner'
+│    ↓ Instrumentation$InstrumentationThread<Java Local>
+│                                           ~~~~~~~~~~~~
+╰→ co.edu.uniandes.vinilos.ui.artists.ArtistDetailFragment instance
+​     Leaking: YES (This is the leaking object. Conflicts with Fragment.mLifecycleRegistry.state is INITIALIZED)
+====================================
+0 LIBRARY LEAKS
+
+A Library Leak is a leak caused by a known bug in 3rd party code that you do not have control over.
+See https://square.github.io/leakcanary/fundamentals-how-leakcanary-works/#4-categorizing-leaks
+====================================
+0 UNREACHABLE OBJECTS
+
+An unreachable object is still in memory but LeakCanary could not find a strong reference path
+from GC roots.
+====================================
+METADATA
+
+Please include this in bug reports and Stack Overflow questions.
+
+Stats: LruCache[maxSize=3000,hits=115941,misses=203682,hitRate=36%] RandomAccess[bytes=9981792,reads=203682,travel=70360395509,range=35560594,size=44347994]
+Analysis duration: 790 ms
+Heap dump file path: /private/tmp/diagnostico-hu04.hprof
+Heap dump timestamp: 1794708464586
+Heap dump duration: Unknown
+====================================
