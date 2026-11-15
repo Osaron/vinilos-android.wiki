@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="co.edu.uniandes.vinilos.Hu08BackendRealLocalTest" tests="1" failures="0" errors="0" skipped="0" time="23.164" timestamp="2026-11-15T20:35:51" hostname="localhost">
+  <properties>
+    <property name="device" value="Vinilos_API_35(AVD) - 15" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="creaCancionEnAlbumElegido" classname="co.edu.uniandes.vinilos.Hu08BackendRealLocalTest" time="22.287" />
+</testsuite>

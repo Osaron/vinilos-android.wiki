@@ -61,6 +61,13 @@ El equipo distribuyó el trabajo de Móviles para el cierre de la semana 6 y ade
 | HU04 · desempeño #52 | [Diagnóstico y análisis de memoria API 35](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w6-hernan/hu04-desempeno-api35.md): la única instancia restante se alcanzó desde una variable local del hilo de instrumentación. | Mantener la limitación del escenario de prueba; la medición en emulador no acredita dispositivos físicos. |
 | HU06 y regresión local | [33 pruebas instrumentadas aprobadas, HU06 y mediciones API 35](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w6-hernan/hu06-regresion-api35.md); [captura con datos simulados](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/images/hu06-detalle-diagnostico-api35.png). | No son el flujo HU08 integrado ni sustituyen pruebas físicas; HU06 se midió con repositorio simulado. |
 
+
+### Validación integrada de Hernán · 15 de noviembre
+
+| Alcance | Evidencia y resultado | Límite y seguimiento |
+|---|---|---|
+| HU08 · formulario integrado #32 | En `develop` `a15f832`, 9/9 pruebas en emulador API 35 con dobles; con BackVynils y base temporal aislada, giro real conservó álbum y campos, y el servidor confirmó guardado en álbum 101, no en 100. [Informe detallado](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w6-hernan/hu08-integrada/VALIDACION_INTEGRADA.md). | Error y respuesta perdida probados con dobles; la release `v0.3.0-w6` es anterior al PR #103 y requiere un corte actualizado para incluir el envío. |
+
 ### Actualización de evidencia de Donaldo · 15 de noviembre
 
 | Alcance | Evidencia y resultado | Pendiente |

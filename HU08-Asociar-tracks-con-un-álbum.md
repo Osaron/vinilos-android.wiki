@@ -50,3 +50,10 @@ Donaldo implementó la selección del álbum ([#31](https://github.com/Osaron/vi
 - **Release:** incluido en [v0.3.0-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6).
 
 Pendiente: el envío desde la pantalla, sus estados y el refresco del álbum (#34), y las pruebas del recorrido completo con rotación física, cancelación y fallo de red (#35, #54). En v0.3.0-w6, **Guardar canción** valida y deja listo el álbum elegido, pero todavía no envía.
+
+
+## Validación integrada del formulario · 15 de noviembre
+
+Hernán ejecutó la app `develop` `a15f832` en emulador API 35. Las nueve pruebas de selección, formulario y envío pasaron con dobles; cubren error, reintento, doble pulsación y respuesta perdida. Con BackVynils real y base temporal aislada, un giro real conservó el álbum seleccionado y el borrador; las canciones se guardaron en el álbum 101 y no en el 100. [Informe y condiciones](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w6-hernan/hu08-integrada/VALIDACION_INTEGRADA.md) · [Rotación](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/images/hu08-integrada-rotacion-api35.png) · [Error simulado](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/images/hu08-integrada-error-simulado-api35.png) · [Guardado real](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/images/hu08-integrada-guardado-backend-api35.png).
+
+El APK probado es un build local; el tag `v0.3.0-w6` publicado antes de #103 no contiene ese envío. Los errores de red se validaron con dobles.
