@@ -28,11 +28,6 @@ El equipo distribuyó el trabajo de Móviles para el cierre de la semana 6 y ade
 
 - Abrir los PR hacia `develop` con su issue y evidencia de pruebas. Actualizar las tarjetas de desarrollo y documentación en el [tablero](https://github.com/users/Osaron/projects/2) y registrar avances, resultados y pendientes en la [wiki](https://github.com/Osaron/vinilos-android/wiki).
 
-### Evidencia de la reunión W6
-
-Esta bitácora documenta la reunión. Se puede adjuntar una captura como evidencia complementaria.
-
-
 ### Seguimiento para el cierre
 
 | Frente | Responsable y estado |
