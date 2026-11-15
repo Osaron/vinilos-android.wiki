@@ -7,11 +7,28 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | 3 | 19 de octubre de 2026 · 8:00–9:00 p. m. | [Acta 03](#acta-03--iteración-1-semana-3) |
 | 4 | Lunes 26 de octubre de 2026 · reunión obligatoria; domingo 1 de noviembre · sesión adicional de entrega | [Acta 04](#acta-04--cierre-de-sprint-1-semana-4) |
 | 5 | Lunes 2 de noviembre · 7:00–9:00 p. m.; domingo 8 de noviembre · 12:00–1:00 p. m. (Colombia) | [Acta 05](#acta-05--avance-del-sprint-2-semana-5) |
-| 6 | 9–15 de noviembre · horario de reunión por confirmar | [Acta 06, borrador](#acta-06--cierre-del-sprint-2-semana-6) |
+| 6 | Lunes 9 de noviembre de 2026 · 7:00–9:00 p. m. | [Acta 06](#acta-06--cierre-del-sprint-2-semana-6) |
 
 ## Acta 06 · Cierre del Sprint 2, semana 6
 
-**Borrador.** Semana del 9 al 15 de noviembre de 2026. Pendiente confirmar fecha, horario, medio, asistencia, acuerdos de la reunión y enlace a la evidencia.
+**Reunión de planeación.** Lunes 9 de noviembre de 2026, de **7:00 a 9:00 p. m. (hora Colombia)**. Duración: **2 horas**.
+
+El equipo distribuyó el trabajo de Móviles para el cierre de la semana 6 y adelantó la planeación de la HU08, que permite asociar una canción a un álbum.
+
+### Distribución acordada
+
+| Integrante | Responsabilidades |
+|---|---|
+| Tibisay Tarazona | Diseñar el flujo de HU08 desde el detalle del álbum, incluidos el formulario, las validaciones y los estados de guardado ([#30](https://github.com/Osaron/vinilos-android/issues/30)). Dar seguimiento a la validación de accesibilidad del listado de coleccionistas, HU05 ([#55](https://github.com/Osaron/vinilos-android/issues/55)). |
+| Hernán Gordillo | Implementar el formulario y sus validaciones, conservar el borrador al rotar y coordinar la integración con la selección del álbum y el guardado ([#32](https://github.com/Osaron/vinilos-android/issues/32)). Revisar corrutinas y memoria, y aportar mediciones de las pantallas de detalle ([#52](https://github.com/Osaron/vinilos-android/issues/52)). |
+| Donaldo Gándara | Implementar la selección del álbum y conservar su ID al rotar ([#31](https://github.com/Osaron/vinilos-android/issues/31)). Implementar el contrato, DTO, adaptador de servicio y repositorio para asociar canciones ([#33](https://github.com/Osaron/vinilos-android/issues/33)). Preparar la release con APK, SHA-256 y enlace a CI ([#53](https://github.com/Osaron/vinilos-android/issues/53)). |
+| Óscar Rondón | Implementar el guardado y sus estados, prevenir envíos duplicados, conservar el borrador ante fallos y refrescar el álbum ([#34](https://github.com/Osaron/vinilos-android/issues/34)). Probar persistencia, rotación, cancelación y fallas de red ([#35](https://github.com/Osaron/vinilos-android/issues/35)). Coordinar la regresión y consolidar el perfilamiento en dispositivos físicos ([#54](https://github.com/Osaron/vinilos-android/issues/54)). |
+
+### Acuerdos del equipo
+
+- Abrir los PR hacia `develop` con su issue y evidencia de pruebas. Actualizar las tarjetas de desarrollo y documentación en el [tablero](https://github.com/users/Osaron/projects/2) y registrar avances, resultados y pendientes en la [wiki](https://github.com/Osaron/vinilos-android/wiki).
+- Reunirse los cuatro para grabar el video en conjunto.
+
 
 ### Seguimiento para el cierre
 
