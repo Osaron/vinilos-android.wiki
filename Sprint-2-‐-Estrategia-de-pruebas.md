@@ -227,4 +227,28 @@ Se mantiene la **pirámide de pruebas**: base amplia de pruebas unitarias y de i
 | Perfilamiento en dispositivos físicos | Todos | | ■ | ■ |
 | Resultados, defectos y cierre | Óscar | | | ■ |
 
+### Cronograma de pruebas
+
+El Gantt representa los periodos planificados del 2 al 15 de noviembre de 2026 según la tabla anterior.
+
+```mermaid
+gantt
+    title Cronograma de pruebas del Sprint 2
+    dateFormat YYYY-MM-DD
+    axisFormat %d/%m
+    section Semana 5
+    Estrategia y protocolo                   :2026-11-02, 7d
+    Pruebas unitarias de las nuevas HU       :2026-11-02, 11d
+    Línea base de desempeño                 :2026-11-02, 7d
+    section Semana 6
+    Pruebas Espresso y regresión             :2026-11-09, 4d
+    Perfilamiento en dispositivos físicos    :2026-11-09, 7d
+    Consolidación de resultados y cierre     :2026-11-13, 3d
+```
+
+### Evidencia de desempeño
+
+- La [sección 4](#4-análisis-de-desempeño) describe los escenarios, las métricas y el protocolo para repetir las mediciones.
+- La [línea base del 8 de noviembre](Sprint-2-%E2%80%90-Artefactos-de-prueba#análisis-de-desempeño--línea-base-8-nov-2026) está registrada en los artefactos del sprint. La medición final queda pendiente de publicación en esa página.
+
 [[← Volver a Sprint 2|Sprint 2]]
