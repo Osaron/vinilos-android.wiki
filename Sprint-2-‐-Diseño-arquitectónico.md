@@ -2,7 +2,7 @@
 
 ## Arquitectura acumulativa de la Iteración 2
 
-Referencia de implementación: [v0.2.1-w5](https://github.com/Osaron/vinilos-android/tree/v0.2.1-w5). Alcance: catálogo y detalle de álbumes (HU01–HU02), catálogo y detalle de artistas (HU03–HU04) y creación de álbumes (HU07).
+Referencia de este diseño acumulativo: [release oficial v0.3.0-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6) sobre `main` `0c5952a`. Las clases y contratos de HU01–HU04 y HU07 se contrastaron con ese árbol; los adelantos HU05, HU06 y HU08 no están representados en estos diagramas. Alcance: catálogo y detalle de álbumes (HU01–HU02), catálogo y detalle de artistas (HU03–HU04) y creación de álbumes (HU07).
 
 ### Diagrama de componentes acumulativo
 

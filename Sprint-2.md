@@ -12,3 +12,6 @@
 
 - [[Seguimiento de la retroalimentación W5|Retroalimentación avance W5]]
 - [[Perfilamiento HU04 y HU06 · issue 52|Perfilamiento HU04 y HU06 issue 52]]
+
+**APK oficial:** [v0.3.0-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6) · [descarga directa](https://github.com/Osaron/vinilos-android/releases/download/v0.3.0-w6/vinilos-v0.3.0-w6-debug.apk). Código `main` `0c5952a`.
+- [[Microoptimizaciones y desempeño|Microoptimizaciones Sprint 2]]

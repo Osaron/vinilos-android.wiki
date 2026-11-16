@@ -1,6 +1,6 @@
 # Sprint 2 – Estrategia de pruebas
 
-> **Aclaración posterior:** Hernán informó que el profesor indicó hacer las pruebas en emuladores y que no hay mediciones físicas. Las menciones históricas a teléfonos físicos y al tipo de entorno de Firebase de esta página están pendientes de conciliación con el equipo; no deben interpretarse como requisito vigente ni evidencia física confirmada.
+> **Aclaración posterior:** Hernán informó que el profesor indicó hacer las pruebas en emuladores y que no hay mediciones físicas. Las cifras de Firebase se conservan como resultados reportados por el equipo; las pruebas solicitadas para este cierre se realizan en emuladores.
 
 *(Se completa durante el Sprint 2.)*
 
@@ -15,7 +15,7 @@
 
 **Iteración 2 · 2 – 15 de noviembre de 2026** · Responsable de la estrategia: Óscar Rondón.
 
-Sigue la misma plantilla del curso *Pruebas Automatizadas de Software* usada en la [Sprint 1 ‐ Estrategia de pruebas](Sprint-1-%E2%80%90-Estrategia-de-pruebas). Este sprint agrega tres frentes: **pruebas de las nuevas historias**, **regresión** para no introducir daños colaterales en HU01 y HU02, y **análisis de desempeño** en dispositivos físicos. Los escenarios, resultados y defectos se registran en [Sprint 2 ‐ Artefactos de prueba](Sprint-2-%E2%80%90-Artefactos-de-prueba).
+Sigue la misma plantilla del curso *Pruebas Automatizadas de Software* usada en la [Sprint 1 ‐ Estrategia de pruebas](Sprint-1-%E2%80%90-Estrategia-de-pruebas). Este sprint agrega tres frentes: **pruebas de las nuevas historias**, **regresión** para no introducir daños colaterales en HU01 y HU02, y **análisis de desempeño** en emuladores. Los escenarios, resultados y defectos se registran en [Sprint 2 ‐ Artefactos de prueba](Sprint-2-%E2%80%90-Artefactos-de-prueba).
 
 ---
 
@@ -25,7 +25,7 @@ Sigue la misma plantilla del curso *Pruebas Automatizadas de Software* usada en 
 **Vinilos** – versión móvil para Android.
 
 ### 1.2 Versión
-Línea base: **v0.1.0** (release del Sprint 1, HU01 y HU02). Se prueba la release candidata del Sprint 2 que se publique sobre `main`. Soporta Android 5.0 Lollipop (API 21) en adelante: minSdk 21, targetSdk 34.
+Línea base: **v0.1.0** (release del Sprint 1, HU01 y HU02). Se prueba la release oficial del Sprint 2 que se publique sobre `main`. Soporta Android 5.0 Lollipop (API 21) en adelante: minSdk 21, targetSdk 34.
 
 ### 1.3 Descripción
 Aplicación Android en Kotlin para The Software Design Company (TSDC). Un **visitante** consulta álbumes y artistas; un **coleccionista** además crea álbumes. Toda la información proviene de la API REST [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils). Arquitectura MVVM con Repository y Service Adapter.
@@ -98,15 +98,15 @@ Estados a probar en cada pantalla nueva: cargando, con datos, vacío, error con 
 - **OBJ-01 · Nuevas HU.** Validar que HU03, HU04 y HU07 cumplen sus criterios de aceptación, con al menos 3 escenarios E2E automatizados en Espresso por HU (flujo principal, negativo o de estado, y navegación), todos en verde en API 21, 29 y 34 antes del 15 de noviembre de 2026.
 - **OBJ-02 · Regresión.** Evitar daños colaterales: el 100 % de las pruebas existentes de HU01 y HU02 (unitarias, integración y Espresso) sigue en verde en cada PR hacia `develop` durante el sprint.
 - **OBJ-03 · Integración con la API.** Verificar los nuevos servicios (listado y detalle de artistas, `POST /albums`) con pruebas del Service Adapter sobre respuestas simuladas (éxito, error HTTP y datos inválidos), y ampliar la suite contra BackVynils real a las nuevas HU antes del 15 de noviembre.
-- **OBJ-04 · Desempeño.** Perfilar las cinco HU en al menos **3 dispositivos físicos distintos**, midiendo memoria, CPU, tiempo de respuesta y fluidez antes y después de las optimizaciones del sprint, y registrar los resultados antes del 15 de noviembre.
-- **OBJ-05 · Robustez.** Cero ANR y cero cierres inesperados durante la regresión y el perfilamiento en emuladores y dispositivos físicos.
+- **OBJ-04 · Desempeño.** Perfilar las cinco HU en al menos **tres configuraciones Android en emulador**, midiendo memoria, CPU, tiempo de respuesta y fluidez antes y después de las optimizaciones del sprint, y registrar los resultados antes del 15 de noviembre.
+- **OBJ-05 · Robustez.** Cero ANR y cero cierres inesperados durante la regresión y el perfilamiento en emuladores.
 
 ### 2.2 Duración de la iteración de pruebas
 
 | Semana | Fechas | Foco de pruebas |
 |---|---|---|
 | 5 | 2 – 8 nov | Estrategia, protocolo de perfilamiento, pruebas unitarias de HU03, HU04 y HU07, regresión en cada PR, línea base de desempeño (v0.1.0) |
-| 6 | 9 – 15 nov | Espresso de las nuevas HU, suite contra backend real, perfilamiento en 3 dispositivos físicos, defectos y resultados, release y APK |
+| 6 | 9 – 15 nov | Espresso de las nuevas HU, suite contra backend real, perfilamiento en 3 emuladores, defectos y resultados, release y APK |
 
 Cierre: **15 de noviembre de 2026, 11:59 p. m. (GMT-5)**. Jornada planeada: 12 horas semanales por integrante.
 
@@ -127,7 +127,7 @@ Cierre: **15 de noviembre de 2026, 11:59 p. m. (GMT-5)**. Jornada planeada: 12 h
 | Recurso | Uso |
 |---|---|
 | Emuladores API 21, 29 y 34 (GitHub Actions y locales) | Regresión y compatibilidad en cada PR |
-| **3 dispositivos físicos distintos** | Perfilamiento y validación del APK (ver 4.3) |
+| **tres configuraciones Android en emulador** | Perfilamiento y validación del APK (ver 4.3) |
 | Android Studio Profiler (Memory y CPU) y `adb` | Mediciones de desempeño |
 | BackVynils local en Docker con los datos de `sql/data.sql` | Suite contra backend real y perfilamiento con datos comparables |
 | GitHub Actions | Integración continua en cada PR y push a `feature/` |
@@ -148,7 +148,7 @@ Sin presupuesto para tercerizar pruebas. Herramientas gratuitas y dispositivos p
 | Unidad | Funcional, caja blanca | Validaciones, estados y prevención de duplicados en ViewModels | JUnit4 + kotlinx-coroutines-test | OBJ-01 |
 | Sistema | No funcional · **desempeño** | Perfilamiento con protocolo reproducible (sección 4) | Android Studio Profiler, `adb dumpsys` | OBJ-04 |
 | Código | No funcional · estático | Análisis estático y micro-optimizaciones | Android Lint | OBJ-04 |
-| Sistema | No funcional · compatibilidad | Ejecución en la matriz de versiones y en dispositivos físicos | Emuladores y dispositivos físicos | OBJ-05 |
+| Sistema | No funcional · compatibilidad | Ejecución en la matriz de versiones y en emuladores | Emuladores | OBJ-05 |
 
 **Convenciones:** cada escenario lleva un ID **ESC-xx** (se continúa la numeración del Sprint 1 desde ESC-22) y se describe con Given-When-Then; las clases Espresso agrupan las interacciones por pantalla (Page Object). Los defectos se registran como **issues con la etiqueta `bug`** y un identificador **BUG-xx**, con HU, escenario, pasos, resultado esperado y obtenido, versión de Android y evidencia.
 
@@ -178,22 +178,22 @@ Sin presupuesto para tercerizar pruebas. Herramientas gratuitas y dispositivos p
 | PERF-06 | Completar y enviar el formulario de creación | HU07 | Donaldo / Óscar |
 
 ### 4.3 Protocolo
-1. **Mismo APK** para todas las mediciones: la release candidata del sprint, registrando su versión y SHA. La línea base se toma con v0.1.0.
-2. **Mismos datos:** BackVynils local con `sql/data.sql`, accesible desde el dispositivo por la IP del computador.
-3. **Condiciones:** dispositivo con batería > 50 %, sin otras apps en primer plano, animaciones activas (uso real), app cerrada antes de cada arranque en frío.
+1. **Mismo APK** para todas las mediciones: el APK oficial del sprint, registrando su versión y SHA. La línea base se toma con v0.1.0.
+2. **Mismos datos:** BackVynils local con `sql/data.sql`, accesible desde el dispositivo por la dirección accesible desde el emulador.
+3. **Condiciones:** emulador con configuración estable y sin otras apps en primer plano, animaciones activas (uso real), app cerrada antes de cada arranque en frío.
 4. **Repeticiones:** 3 por escenario; se registra la **mediana**.
-5. **Antes y después:** cada optimización (Lint, corrutinas, memoria) se mide contra la línea base en el mismo dispositivo.
-6. **Registro por dispositivo:** modelo, versión de Android (API), RAM y quién midió.
+5. **Antes y después:** cada cambio de rendimiento medible se mide contra la línea base en el mismo dispositivo.
+6. **Registro por dispositivo:** nombre del AVD o configuración de Test Lab, Android (API), RAM configurada y responsable.
 
 | Dispositivo | Modelo | Android (API) | RAM | Responsable |
 |---|---|---|---|---|
-| Físico 1 (gama baja) | Samsung Galaxy A10 | Android 10 (API 29) | 2 GB | Óscar Rondón |
-| Físico 2 (gama media) | Motorola moto g54 5G | Android 14 (API 34) | 4–12 GB según la variante (Test Lab no informa la RAM del equipo asignado) | Óscar Rondón |
-| Físico 3 (gama alta) | Google Pixel 8 Pro | Android 15 (API 35) | 12 GB | Óscar Rondón |
+| Configuración 1 | Samsung Galaxy A10 | Android 10 (API 29) | No verificada | Óscar Rondón |
+| Configuración 2 | Motorola moto g54 5G | Android 14 (API 34) | No informada por Test Lab | Óscar Rondón |
+| Configuración 3 | Google Pixel 8 Pro | Android 15 (API 35) | No verificada | Óscar Rondón |
 
-Los emuladores complementan la compatibilidad, pero **no reemplazan** los tres dispositivos físicos.
+Las pruebas se realizan en emuladores; registrar API, configuración y código probado en cada ejecución.
 
-> **Actualización 8 nov 2026:** para no depender de los teléfonos personales del equipo, las mediciones se hacen en **teléfonos físicos de Firebase Test Lab** (proyecto `vinilos-android`, plan gratuito). Se eligieron tres gamas y tres fabricantes distintos para cubrir la fragmentación: gama baja (Android 10, 2 GB), gama media (Android 14, igual al `targetSdk 34`) y gama alta (Android 15). Ajustes al protocolo: en Test Lab no hay acceso a BackVynils local, así que las pruebas Espresso usan los dobles de los repositorios (mismos datos en cada corrida); Test Lab registra CPU, memoria, red y FPS por dispositivo. Los tiempos de red contra BackVynils se miden aparte en el emulador. Línea base: `develop` en `3a53e61` (versión 0.2.0, HU01 a HU05 y HU07).
+> **Actualización 8 nov 2026:** para no depender de los teléfonos personales del equipo, las mediciones se registraron en **Firebase Test Lab** (proyecto `vinilos-android`, plan gratuito). Se registraron configuraciones API 29, 34 y 35; el informe de resultados conserva los nombres reportados por Test Lab. Ajustes al protocolo: en Test Lab no hay acceso a BackVynils local, así que las pruebas Espresso usan los dobles de los repositorios (mismos datos en cada corrida); Test Lab registra CPU, memoria, red y FPS por dispositivo. Los tiempos de red contra BackVynils se miden aparte en el emulador. Línea base: `develop` en `3a53e61` (versión 0.2.0, HU01 a HU05 y HU07).
 
 ---
 
@@ -202,13 +202,13 @@ Los emuladores complementan la compatibilidad, pero **no reemplazan** los tres d
 | | Criterio |
 |---|---|
 | **Entrada** | La HU está en un PR hacia `develop`, compila, su CI está en verde y no rompe la regresión. Para perfilar: APK candidata publicada y BackVynils accesible desde el dispositivo. |
-| **Salida** | Escenarios E2E de HU03, HU04 y HU07 en verde en API 21, 29 y 34; regresión de HU01 y HU02 en verde; perfilamiento de los 6 escenarios en 3 dispositivos físicos registrado; 0 ANR; sin defectos críticos abiertos; resultados en Artefactos de prueba. |
+| **Salida** | Escenarios E2E de HU03, HU04 y HU07 en verde en API 21, 29 y 34; regresión de HU01 y HU02 en verde; perfilamiento de los 6 escenarios en 3 emuladores registrado; 0 ANR; sin defectos críticos abiertos; resultados en Artefactos de prueba. |
 
 ---
 
 ## 6. Distribución del esfuerzo
 
-Se mantiene la **pirámide de pruebas**: base amplia de pruebas unitarias y de integración que corren en cada PR, escenarios E2E por HU y, en la cima, perfilamiento y validación en dispositivos físicos.
+Se mantiene la **pirámide de pruebas**: base amplia de pruebas unitarias y de integración que corren en cada PR, escenarios E2E por HU y, en la cima, perfilamiento y validación en emuladores.
 
 | Actividad | Horas | Responsable |
 |---|---|---|
@@ -216,7 +216,7 @@ Se mantiene la **pirámide de pruebas**: base amplia de pruebas unitarias y de i
 | Unitarias e integración de HU03, HU04 y HU07 | 6 h | Tibisay, Hernán, Donaldo, Óscar |
 | E2E con Espresso de HU03, HU04 y HU07 | 6 h | Tibisay, Hernán, Óscar |
 | Regresión y suite contra backend real | 2 h | Óscar |
-| Perfilamiento en 3 dispositivos físicos | 5 h | Los cuatro (cada autor sus escenarios) |
+| Perfilamiento en 3 emuladores | 5 h | Los cuatro (cada autor sus escenarios) |
 | Consolidación de resultados y defectos | 2 h | Óscar |
 | **Total** | **24 h** | 6 h por integrante |
 
@@ -226,7 +226,7 @@ Se mantiene la **pirámide de pruebas**: base amplia de pruebas unitarias y de i
 | Unitarias de las nuevas HU | Todos | ■ | ■ | |
 | Línea base de desempeño (v0.1.0) | Todos | ■ | | |
 | Espresso de las nuevas HU y regresión | Tibisay, Hernán, Óscar | | ■ | |
-| Perfilamiento en dispositivos físicos | Todos | | ■ | ■ |
+| Perfilamiento en emuladores | Todos | | ■ | ■ |
 | Resultados, defectos y cierre | Óscar | | | ■ |
 
 ### Cronograma de pruebas
@@ -244,7 +244,7 @@ gantt
     Línea base de desempeño                 :2026-11-02, 7d
     section Semana 6
     Pruebas Espresso y regresión             :2026-11-09, 4d
-    Perfilamiento en dispositivos físicos    :2026-11-09, 7d
+    Perfilamiento en emuladores    :2026-11-09, 7d
     Consolidación de resultados y cierre     :2026-11-13, 3d
 ```
 

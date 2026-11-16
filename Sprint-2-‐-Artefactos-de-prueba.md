@@ -4,16 +4,16 @@
 
 > **Entorno de ejecución:** las pruebas en dispositivos de esta página se ejecutaron **solo en Firebase Test Lab**; el equipo no usó teléfonos propios. Se usaron tres dispositivos del catálogo de Firebase: **Samsung Galaxy A10 (Android 10, API 29)**, **Motorola moto g54 5G (Android 14, API 34)** y **Google Pixel 8 Pro (Android 15, API 35)**. La línea base (8 nov) y la medición final (15 nov) se hicieron con esos mismos tres.
 
-*(Se completa durante el Sprint 2.)*
+**Versión publicada:** [release oficial v0.3.0-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6) · [APK](https://github.com/Osaron/vinilos-android/releases/download/v0.3.0-w6/vinilos-v0.3.0-w6-debug.apk). Los resultados de HU08 integrada sobre `develop` `a15f832` y los diagnósticos de #52 sobre `297bcd3` son posteriores a ese APK.
 
 | Artefacto | Estado |
 |---|---|
-| Inventario de pruebas | En curso (ver abajo) |
+| Inventario de pruebas | Publicado para HU01–HU04, HU07 y adelantos HU05, HU06, HU08 (ver matriz de cierre) |
 | Scripts / casos de prueba en Espresso | En curso: regresión de Sprint 1 vigente; HU07 con 7 escenarios E2E ([PR #61](https://github.com/Osaron/vinilos-android/pull/61) y [PR #68](https://github.com/Osaron/vinilos-android/pull/68)); HU08 con 5 escenarios E2E, ESC-27 a ESC-31 ([PR #103](https://github.com/Osaron/vinilos-android/pull/103)) |
-| Reportes de defectos | Pendiente |
+| Reportes de defectos | Seguimiento en [issues del repositorio](https://github.com/Osaron/vinilos-android/issues) y PR vinculados |
 | Análisis de desempeño | Línea base registrada el 8 nov y medición final el 15 nov (ver abajo) |
 
-## Inventario de pruebas (actualizado 5 nov 2026)
+## Inventario de pruebas
 
 ### HU07 – Pruebas unitarias (JVM)
 
@@ -153,3 +153,17 @@ Igual que en la línea base, CPU y memoria total se leyeron de las gráficas de 
 - Test Lab sigue reportando el tiempo de arranque solo en el Galaxy A10.
 
 [[← Volver a Sprint 2|Sprint 2]]
+
+
+## Matriz de cierre de pruebas por historia
+
+| Historia | Prueba y evidencia | Versión o alcance |
+|---|---|---|
+| HU01 y HU02 | [Regresión de Sprint 1](https://github.com/Osaron/vinilos-android/wiki/Sprint-1-%E2%80%90-Artefactos-de-prueba) y [CI de la release oficial](https://github.com/Osaron/vinilos-android/actions/runs/43723011354) | APK oficial `0c5952a`, API 21/29/34 en CI |
+| HU03 | [PR #60](https://github.com/Osaron/vinilos-android/pull/60), [validación con backend #62](https://github.com/Osaron/vinilos-android/pull/62) | Integrada antes del corte oficial |
+| HU04 | [PR #73](https://github.com/Osaron/vinilos-android/pull/73), [navegación y desempeño #74](https://github.com/Osaron/vinilos-android/pull/74), [[perfilamiento ampliado|Perfilamiento HU04 y HU06 issue 52]] | Función en release oficial; perfilamiento ampliado sobre `develop` posterior |
+| HU07 | Casos unitarios y Espresso detallados arriba; [PR #68](https://github.com/Osaron/vinilos-android/pull/68) | Integrada antes del corte oficial |
+| HU05 y HU06, adelantos | [PR #67](https://github.com/Osaron/vinilos-android/pull/67), [PR #75](https://github.com/Osaron/vinilos-android/pull/75); HU05 mantiene [#55](https://github.com/Osaron/vinilos-android/issues/55) abierta | Validación adicional de HU05 pendiente |
+| HU08, adelanto | [PR #103 y CI](https://github.com/Osaron/vinilos-android/pull/103), [recorrido integrado en emulador](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#validaci%C3%B3n-integrada-de-hern%C3%A1n--15-de-noviembre) | `develop` posterior al APK oficial |
+
+Las cinco pruebas omitidas por no disponer de BackVynils en Firebase Test Lab se registran como omitidas; los recorridos con backend local se documentan aparte.
