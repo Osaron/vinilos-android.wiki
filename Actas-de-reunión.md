@@ -7,7 +7,7 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | 3 | 19 de octubre de 2026 · 8:00–9:00 p. m. | [Acta 03](#acta-03--iteración-1-semana-3) |
 | 4 | Lunes 26 de octubre de 2026 · reunión obligatoria; domingo 1 de noviembre · sesión adicional de entrega | [Acta 04](#acta-04--cierre-de-sprint-1-semana-4) |
 | 5 | Lunes 2 de noviembre · 7:00–9:00 p. m.; domingo 8 de noviembre · 12:00–1:00 p. m. (Colombia) | [Acta 05](#acta-05--avance-del-sprint-2-semana-5) |
-| 6 | Lunes 9 de noviembre de 2026 · 7:00–9:00 p. m. | [Acta 06](#acta-06--cierre-del-sprint-2-semana-6) |
+| 6 | Lunes 9 de noviembre de 2026 · 7:00–9:00 p. m.; domingo 15 de noviembre de 2026 · 7:00–9:00 p. m. | [Acta 06](#acta-06--cierre-del-sprint-2-semana-6) |
 
 ## Acta 06 · Cierre del Sprint 2, semana 6
 
@@ -76,6 +76,25 @@ El equipo distribuyó el trabajo de Móviles para el cierre de la semana 6 y ade
 | HU08 · servicio #33 | [PR #100](https://github.com/Osaron/vinilos-android/pull/100) integrado en `8d3b9ee`. Pruebas con MockWebServer: 12/12. Contra BackVynils real: 3/3 en local y en el job `tracks-real` del CI. [Contrato y resultados](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w6-donaldo/hu08-contrato-backend.md). El doble de prueba quedó compartido para #32, #34 y #35. El issue está cerrado. | Conectar el envío y sus estados (#34). |
 | Release W6 #53 | [v0.3.0-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6) sobre `main` `0c5952a` ([PR #102](https://github.com/Osaron/vinilos-android/pull/102)), con el mismo árbol que el commit probado `67902d9`. [CI 43723011354](https://github.com/Osaron/vinilos-android/actions/runs/43723011354) aprobada en API 21, 29 y 34. APK `vinilos-v0.3.0-w6-debug.apk`, versión 0.3.0 (3), minSdk 21. SHA-256 `ec67817a9e9eb012ddbcaa96f585234fb6966cb1943044a676cdb6efbcd5f96c`, comprobado al descargarlo del enlace público. El README tiene la sección *Descargar el APK*. | Instalación por otro integrante y mediciones en dispositivo físico (#53, #54). El issue sigue en Pruebas. |
 | Integración de PR | El conflicto de HU10 se resolvió con el [PR #99](https://github.com/Osaron/vinilos-android/pull/99), que es el commit de Óscar rebasado tras el squash de HU09. Luego se rebasó #100 sobre `develop`. [#98](https://github.com/Osaron/vinilos-android/pull/98) entró como commit vacío y no duplicó código. | — |
+
+### Reunión de cierre de la entrega · domingo 15 de noviembre
+
+| Campo | Información |
+|---|---|
+| Horario | Domingo 15 de noviembre de 2026, de 7:00 a 9:00 p. m., hora Colombia. Duración de 2 horas. |
+| Medio | Reunión de Slack con pantalla compartida. |
+| Participantes | Tibisay Paola Tarazona Uribe, Donaldo Andrés Gándara Correa, Hernán Enrique Gordillo Garzón y Oscar Andrés Rondón Estupiñán. |
+| Propósito | Preparar la entrega de la Iteración 2 de Vinilos y revisar la aplicación y su documentación. |
+
+Durante la sesión de cierre, Hernán compartió la Wiki de Vinilos y el catálogo de álbumes en un emulador Android API 35. La captura se tomó a las 7:29 p. m. y documenta esa revisión conjunta.
+
+![Reunión de cierre de la semana 6 en Slack con la Wiki de Vinilos y el catálogo en el emulador](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/images/reunion-cierre-w6-2026-11-15.png)
+
+**Referencias de la entrega**
+
+- [Release v0.3.0-w6 y APK](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6) y [pruebas de CI en API 21, 29 y 34](https://github.com/Osaron/vinilos-android/actions/runs/43723011354).
+- [Validación de navegación y TalkBack de HU05 en API 21](https://github.com/Osaron/vinilos-android/issues/55#issuecomment-6903741492) y [repetición aprobada con letra al 100 %](https://github.com/Osaron/vinilos-android/issues/55#issuecomment-6903974303).
+- [Regresión y perfilamiento en dispositivos físicos](https://github.com/Osaron/vinilos-android/issues/54).
 
 ## Acta 05 · Avance del Sprint 2, semana 5
 
