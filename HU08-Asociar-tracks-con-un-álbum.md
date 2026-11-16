@@ -1,5 +1,7 @@
 [← Backlog de producto](Backlog-de-producto) · [Inception](Inception)
 
+> **Actualización de release:** [v0.3.1-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.1-w6) es la release oficial actual en `main` `984b3fd` e incluye el envío de HU08 mediante [PR #105](https://github.com/Osaron/vinilos-android/pull/105). [Descargar APK](https://github.com/Osaron/vinilos-android/releases/download/v0.3.1-w6/vinilos-v0.3.1-w6-debug.apk) · [CI aprobada API 21/29/34](https://github.com/Osaron/vinilos-android/actions/runs/43782097855). Las referencias a v0.3.0-w6 abajo describen el corte anterior.
+
 **Rol:** Coleccionista
 
 **Historia de usuario:** Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo.

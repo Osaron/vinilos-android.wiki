@@ -1,5 +1,7 @@
 # Microoptimizaciones y desempeño · Sprint 2
 
+> **Actualización de release:** [v0.3.1-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.1-w6) es la release oficial actual en `main` `984b3fd` e incluye el envío de HU08 mediante [PR #105](https://github.com/Osaron/vinilos-android/pull/105). [Descargar APK](https://github.com/Osaron/vinilos-android/releases/download/v0.3.1-w6/vinilos-v0.3.1-w6-debug.apk) · [CI aprobada API 21/29/34](https://github.com/Osaron/vinilos-android/actions/runs/43782097855). Las referencias a v0.3.0-w6 abajo describen el corte anterior.
+
 El comentario de W5 pidió distinguir cambios de código, consumo de memoria y mediciones. Este registro indica qué se cambió y qué se pudo medir; no atribuye una mejora global sin una comparación equivalente.
 
 | Cambio | Código y motivo | Evidencia | Límite |

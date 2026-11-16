@@ -1,5 +1,7 @@
 # Seguimiento a la retroalimentación del avance W5
 
+> **Actualización de release:** [v0.3.1-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.1-w6) es la release oficial actual en `main` `984b3fd` e incluye el envío de HU08 mediante [PR #105](https://github.com/Osaron/vinilos-android/pull/105). [Descargar APK](https://github.com/Osaron/vinilos-android/releases/download/v0.3.1-w6/vinilos-v0.3.1-w6-debug.apk) · [CI aprobada API 21/29/34](https://github.com/Osaron/vinilos-android/actions/runs/43782097855). Las referencias a v0.3.0-w6 abajo describen el corte anterior.
+
 > **Aclaración posterior:** según Hernán, el profesor indicó usar emuladores y no hay mediciones físicas. Las referencias anteriores al entorno físico de Firebase están pendientes de conciliación con el equipo.
 
 La evaluación del avance de la iteración 2 calificó 47/100. Esta página relaciona observaciones con evidencia disponible y pendientes al 15 de noviembre; contar con un enlace no garantiza una calificación futura.
