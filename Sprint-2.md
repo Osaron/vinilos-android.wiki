@@ -11,3 +11,4 @@
 - [[Retrospectiva|Sprint 2 ‐ Retrospectiva]]
 
 - [[Seguimiento de la retroalimentación W5|Retroalimentación avance W5]]
+- [[Perfilamiento HU04 y HU06 · issue 52|Perfilamiento HU04 y HU06 issue 52]]
