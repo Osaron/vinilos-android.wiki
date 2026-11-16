@@ -2,7 +2,7 @@
 
 **Perfilamiento de detalles y corrutinas:** [[Informe de Hernán: HU04 y HU06, issue 52|Perfilamiento HU04 y HU06 issue 52]], con resultados en emulador, metodología y límites.
 
-> **Aclaración posterior:** Hernán informó que el profesor indicó hacer las pruebas en emuladores y que no hay mediciones físicas. Las menciones históricas a teléfonos físicos y al tipo de entorno de Firebase de esta página están pendientes de conciliación con el equipo; no deben interpretarse como requisito vigente ni evidencia física confirmada.
+> **Entorno de ejecución:** las pruebas en dispositivos de esta página se ejecutaron **solo en Firebase Test Lab**; el equipo no usó teléfonos propios. Se usaron tres dispositivos del catálogo de Firebase: **Samsung Galaxy A10 (Android 10, API 29)**, **Motorola moto g54 5G (Android 14, API 34)** y **Google Pixel 8 Pro (Android 15, API 35)**. La línea base (8 nov) y la medición final (15 nov) se hicieron con esos mismos tres.
 
 *(Se completa durante el Sprint 2.)*
 
@@ -67,7 +67,7 @@ Las pruebas instrumentadas de Sprint 1 ([[Sprint 1 ‐ Artefactos de prueba]]) s
 
 ## Análisis de desempeño – línea base (8 nov 2026)
 
-Corrida **"Línea base Sprint 2 – develop 3a53e61"** en Firebase Test Lab ([matriz](https://console.firebase.google.com/project/vinilos-android/testlab/histories/bh.6ed53db4f10b9b3a/matrices/5570460871665067220), visible para los miembros del proyecto de Firebase). Se ejecutó la suite instrumentada completa sobre `develop` en `3a53e61` (versión 0.2.0: HU01 a HU05 y HU07) en los tres dispositivos físicos registrados en la [[estrategia|Sprint 2 ‐ Estrategia de pruebas]]. Responsable: Óscar.
+Corrida **"Línea base Sprint 2 – develop 3a53e61"** en Firebase Test Lab ([matriz](https://console.firebase.google.com/project/vinilos-android/testlab/histories/bh.6ed53db4f10b9b3a/matrices/5570460871665067220), visible para los miembros del proyecto de Firebase). Se ejecutó la suite instrumentada completa sobre `develop` en `3a53e61` (versión 0.2.0: HU01 a HU05 y HU07) en los tres dispositivos de Firebase Test Lab registrados en la [[estrategia|Sprint 2 ‐ Estrategia de pruebas]]. Responsable: Óscar.
 
 ### Resultado funcional
 
@@ -103,7 +103,7 @@ CPU y memoria total se leyeron de las gráficas de la pestaña *Performance* de 
 
 ### Limitaciones y siguientes pasos
 
-- Una sola corrida por dispositivo (cuota gratuita de 5 ejecuciones físicas por día), en lugar de 3 repeticiones; PERF-05 sí usa mediana de 10 ciclos.
+- Una sola corrida por dispositivo (cuota gratuita de Firebase Test Lab: 5 ejecuciones por día), en lugar de 3 repeticiones; PERF-05 sí usa mediana de 10 ciclos.
 - No hay tiempos de red contra BackVynils; se miden aparte en el emulador.
 - Test Lab solo reportó tiempo de arranque en el Galaxy A10.
 - PERF-02, PERF-03, PERF-04 y PERF-06 quedan cubiertos solo de forma agregada (CPU y memoria de la suite); sus mediciones individuales van en la medición final.
@@ -111,7 +111,7 @@ CPU y memoria total se leyeron de las gráficas de la pestaña *Performance* de 
 
 ## Análisis de desempeño – medición final (15 nov 2026)
 
-Corrida **"Medición final Sprint 2 – develop a15f832"** en Firebase Test Lab ([matriz](https://console.firebase.google.com/project/vinilos-android/testlab/histories/bh.6ed53db4f10b9b3a/matrices/6289147636283192484), visible para los miembros del proyecto de Firebase). Misma configuración que la línea base: suite instrumentada completa, mismos tres dispositivos físicos, tiempo máximo de 30 min, 1 shard y sin Orchestrator. Se usó `develop` en `a15f832`, que ya incluye HU04, HU05, HU06 (adelanto) y HU08 completa ([PR #103](https://github.com/Osaron/vinilos-android/pull/103)). Responsable: Óscar ([#54](https://github.com/Osaron/vinilos-android/issues/54)).
+Corrida **"Medición final Sprint 2 – develop a15f832"** en Firebase Test Lab ([matriz](https://console.firebase.google.com/project/vinilos-android/testlab/histories/bh.6ed53db4f10b9b3a/matrices/6289147636283192484), visible para los miembros del proyecto de Firebase). Misma configuración que la línea base: suite instrumentada completa, mismos tres dispositivos de Firebase Test Lab, tiempo máximo de 30 min, 1 shard y sin Orchestrator. Se usó `develop` en `a15f832`, que ya incluye HU04, HU05, HU06 (adelanto) y HU08 completa ([PR #103](https://github.com/Osaron/vinilos-android/pull/103)). Responsable: Óscar ([#54](https://github.com/Osaron/vinilos-android/issues/54)).
 
 ### Resultado funcional
 
@@ -148,7 +148,7 @@ Igual que en la línea base, CPU y memoria total se leyeron de las gráficas de 
 
 ### Limitaciones
 
-- Una corrida por dispositivo en cada medición (cuota gratuita de 5 ejecuciones físicas por día).
+- Una corrida por dispositivo en cada medición (cuota gratuita de Firebase Test Lab: 5 ejecuciones por día).
 - La suite final tiene 11 casos más que la línea base, así que la duración total y las gráficas de CPU y memoria no son comparables uno a uno; la comparación directa es la de PERF-05, que ejecuta exactamente la misma prueba.
 - Test Lab sigue reportando el tiempo de arranque solo en el Galaxy A10.
 
