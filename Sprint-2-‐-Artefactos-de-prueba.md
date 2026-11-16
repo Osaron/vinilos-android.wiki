@@ -2,6 +2,16 @@
 
 > **Actualización de release:** [v0.3.1-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.1-w6) es la release oficial actual en `main` `984b3fd` e incluye el envío de HU08 mediante [PR #105](https://github.com/Osaron/vinilos-android/pull/105). [Descargar APK](https://github.com/Osaron/vinilos-android/releases/download/v0.3.1-w6/vinilos-v0.3.1-w6-debug.apk) · [CI aprobada API 21/29/34](https://github.com/Osaron/vinilos-android/actions/runs/43782097855). Las referencias a v0.3.0-w6 abajo describen el corte anterior.
 
+## Evidencia de compilación e instalación de v0.3.1-w6
+
+**Compilación del APK de entrega.** El [job build de GitHub Actions](https://github.com/Osaron/vinilos-android/actions/runs/43782097855/job/133021379912) completó `testDebugUnitTest`, `lintDebug`, `assembleDebug` y `assembleDebugAndroidTest`. El log registra `> Task :app:assembleDebug` y `BUILD SUCCESSFUL in 3m 8s`. El APK se guardó como el [artefacto vinilos-debug](https://github.com/Osaron/vinilos-android/actions/runs/43782097855/artifacts/14189135054). La misma ejecución aprobó las pruebas instrumentadas en API 21, 29 y 34.
+
+**Trazabilidad.** El APK de la [release v0.3.1-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.1-w6) coincide byte por byte con el artefacto de CI. El árbol Git del commit probado `112d7a3` coincide con el de `main` en `984b3fd`. SHA-256 del APK publicado: `a564dd3fb14ff76d869ff992dafc0913d20d93e3bac5bd20df9c962ab51b5414`.
+
+**Instalación y arranque.** Se descargó el APK de la release y se instaló en un Nexus 5 emulado con Android 5 y API 21. Android reportó `versionName=0.3.1` y `versionCode=4`. El arranque de `MainActivity` devolvió `Status: ok` y la pantalla cargó el catálogo de cinco álbumes con BackVynils local.
+
+![Catálogo de Vinilos abierto con el APK v0.3.1-w6 en el Nexus 5 emulado con API 21](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/images/vinilos-v0.3.1-w6-api21.png)
+
 **Perfilamiento de detalles y corrutinas:** [[Informe de Hernán: HU04 y HU06, issue 52|Perfilamiento HU04 y HU06 issue 52]], con resultados en emulador, metodología y límites.
 
 > **Entorno de ejecución:** las pruebas en dispositivos de esta página se ejecutaron **solo en Firebase Test Lab**; el equipo no usó teléfonos propios. Se usaron tres dispositivos del catálogo de Firebase: **Samsung Galaxy A10 (Android 10, API 29)**, **Motorola moto g54 5G (Android 14, API 34)** y **Google Pixel 8 Pro (Android 15, API 35)**. La línea base (8 nov) y la medición final (15 nov) se hicieron con esos mismos tres.
