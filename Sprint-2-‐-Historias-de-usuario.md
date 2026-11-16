@@ -1,6 +1,8 @@
 # Sprint 2 – Historias de usuario
 
-> **Actualización de release:** [v0.3.1-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.1-w6) es la release oficial actual en `main` `984b3fd` e incluye el envío de HU08 mediante [PR #105](https://github.com/Osaron/vinilos-android/pull/105). [Descargar APK](https://github.com/Osaron/vinilos-android/releases/download/v0.3.1-w6/vinilos-v0.3.1-w6-debug.apk) · [CI aprobada API 21/29/34](https://github.com/Osaron/vinilos-android/actions/runs/43782097855). Las referencias a v0.3.0-w6 abajo describen el corte anterior.
+> **Release oficial actual:** [v0.3.1-w6-dispatchers](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.1-w6-dispatchers) · [descargar APK](https://github.com/Osaron/vinilos-android/releases/download/v0.3.1-w6-dispatchers/vinilos-v0.3.1-w6-dispatchers-debug.apk). Código `main` `8d9294d`: HU08 y PR #107. SHA-256 `437386f1851691ee8a6cfc41957dde0254b745a5a1b74ed4f93fc53bf7f46755`. La versión interna continúa en 0.3.1 (4).
+
+> **Actualización de release:** [v0.3.1-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.1-w6) fue la release anterior en `main` `984b3fd` e incluye el envío de HU08 mediante [PR #105](https://github.com/Osaron/vinilos-android/pull/105). [Descargar APK](https://github.com/Osaron/vinilos-android/releases/download/v0.3.1-w6/vinilos-v0.3.1-w6-debug.apk) · [CI aprobada API 21/29/34](https://github.com/Osaron/vinilos-android/actions/runs/43782097855). Las referencias a v0.3.0-w6 abajo describen el corte anterior.
 
 Historias de usuario planeadas para el Sprint 2 (detalle completo de cada HU en el [[Backlog de producto]]).
 
@@ -31,7 +33,7 @@ Estas historias están planificadas en el Sprint 3; se registran aquí como adel
 | HU06 | Detalle de coleccionista integrado; navegación y pruebas registradas. | [#75](https://github.com/Osaron/vinilos-android/pull/75), [historia #56](https://github.com/Osaron/vinilos-android/issues/56) |
 | HU08 | Formulario, selección de álbum y envío integrados en `develop`; recorrido validado en emulador con backend local aislado. | [#97](https://github.com/Osaron/vinilos-android/pull/97), [#101](https://github.com/Osaron/vinilos-android/pull/101), [#100](https://github.com/Osaron/vinilos-android/pull/100), [#103](https://github.com/Osaron/vinilos-android/pull/103), [evidencia integrada](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#validaci%C3%B3n-integrada-de-hern%C3%A1n--15-de-noviembre) |
 
-**APK oficial de la iteración:** [release v0.3.0-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6) · [descarga directa](https://github.com/Osaron/vinilos-android/releases/download/v0.3.0-w6/vinilos-v0.3.0-w6-debug.apk) (`main` `0c5952a`). La validación posterior de HU08 integrada y PR #104 corresponde a `develop` `297bcd3`, posterior a ese corte; no se atribuye al APK oficial.
+**Release anterior:** [release v0.3.0-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6) · [descarga directa](https://github.com/Osaron/vinilos-android/releases/download/v0.3.0-w6/vinilos-v0.3.0-w6-debug.apk) (`main` `0c5952a`). La validación posterior de HU08 integrada y PR #104 corresponde a `develop` `297bcd3`, posterior a ese corte; no se atribuye al APK oficial.
 
 [[Diseño arquitectónico|Sprint 2 ‐ Diseño arquitectónico]] · [[Estrategia de pruebas|Sprint 2 ‐ Estrategia de pruebas]] · [[Artefactos de prueba|Sprint 2 ‐ Artefactos de prueba]]
 
