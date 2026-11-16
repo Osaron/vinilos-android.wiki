@@ -92,7 +92,7 @@ Durante la sesión de cierre, Hernán compartió la Wiki de Vinilos y el catálo
 
 **Referencias de la entrega**
 
-- [Release v0.3.0-w6 y APK](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6) y [pruebas de CI en API 21, 29 y 34](https://github.com/Osaron/vinilos-android/actions/runs/43723011354).
+- [Release v0.3.1-w6 y APK de entrega con HU08 completa](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.1-w6). Build y pruebas en API 21, 29 y 34 aprobados en [GitHub Actions](https://github.com/Osaron/vinilos-android/actions/runs/43782097855).
 - [Validación de navegación y TalkBack de HU05 en API 21](https://github.com/Osaron/vinilos-android/issues/55#issuecomment-6903741492) y [repetición aprobada con letra al 100 %](https://github.com/Osaron/vinilos-android/issues/55#issuecomment-6903974303).
 - El equipo acordó usar emuladores para el perfilamiento porque no dispone de teléfonos físicos para estas pruebas. Hernán documentó el perfilamiento de HU04 y HU06, incluida la revisión de memoria, navegación y corrutinas, en el emulador Android API 35. El [informe de Hernán](Perfilamiento-HU04-y-HU06-issue-52) está enlazado en los [artefactos de prueba del Sprint 2](Sprint-2-%E2%80%90-Artefactos-de-prueba). Consultar también el [seguimiento de regresión y perfilamiento](https://github.com/Osaron/vinilos-android/issues/54).
 
