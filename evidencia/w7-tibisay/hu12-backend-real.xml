@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.BandMusicianBackendRealTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-19T23:57:05" hostname="Mac.lan" time="0.23">
+  <properties/>
+  <testcase name="confirmaElCambioDeBandaAnterior" classname="co.edu.uniandes.vinilos.BandMusicianBackendRealTest" time="0.192"/>
+  <testcase name="devuelve404ParaUnaBandaInexistente" classname="co.edu.uniandes.vinilos.BandMusicianBackendRealTest" time="0.014"/>
+  <testcase name="devuelve404ParaUnMusicoInexistente" classname="co.edu.uniandes.vinilos.BandMusicianBackendRealTest" time="0.007"/>
+  <testcase name="asociaElMusicoSoloALaBandaElegida" classname="co.edu.uniandes.vinilos.BandMusicianBackendRealTest" time="0.017"/>
+  <system-out><![CDATA[HU12 corrida=00863b94 anterior=1 nueva=2 músico=3 cambio=200
+HU12 corrida=dc714913 banda=6 otra=7 músico=8 asociación=200 consulta=200
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

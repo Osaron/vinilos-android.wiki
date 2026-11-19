@@ -44,3 +44,11 @@ Mockups en Figma (**Flow 9** del [prototipo navegable](https://www.figma.com/pro
 Las pantallas reutilizan los componentes del diseño existente (barra superior, tarjetas, campos y botones).
 
 Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el flujo completo.
+
+## Avance y validación del 19 de noviembre de 2026
+
+- [Servicio y contrato, PR #114](https://github.com/Osaron/vinilos-android/pull/114). El adaptador confirma el ID de banda y músico y permite consultar los integrantes.
+- [Recorrido integrado, PR #115](https://github.com/Osaron/vinilos-android/pull/115). Incluye la dependencia de selección de Coleccionista del PR #111. Permite elegir un músico disponible, conservar la selección al recrear, confirmar el guardado y actualizar los integrantes. El diálogo informa el cambio de asociación si el músico pertenece a otra banda.
+- [CI del corte b573a94](https://github.com/Osaron/vinilos-android/actions/runs/44532503578) aprobado. Build y emuladores API 21, 29 y 34 pasaron. BandMusicianFlowTest comprueba acción oculta al Visitante, rotación con guardado y refresco, exclusión posterior del integrante y cancelación sin envío.
+- [Prueba contra BackVynils real](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-tibisay/hu12-backend-real.xml), 19 de noviembre a las 18:57 (Colombia): 4/4 aprobadas. Se crearon datos nuevos HU12 en el backend local. Se verificaron asociación y consulta HTTP 200, cambio de la banda anterior y HTTP 404 por banda o músico inexistente. Las corridas dc714913 y 00863b94 están registradas en el XML.
+- Revisión e integración de los PR en curso. La prueba real verifica el contrato desde la capa de servicio. Los recorridos instrumentados usan repositorios controlados.
