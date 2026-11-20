@@ -43,3 +43,7 @@ En API 21 se observó un cierre al mostrar el Toast de éxito después de guarda
 El diseño y la trazabilidad de tareas están en [HU12](HU12-Agregar-músicos-a-una-banda). Estas pruebas no sustituyen la revisión de accesibilidad, exploración y análisis de desempeño del Sprint 3.
 
 [[← Volver a Sprint 3|Sprint 3]]
+
+## Evidencia adicional de calidad HU12
+
+[Accesibilidad, exploración y mediciones en emulador](HU12-Calidad-en-emulador): ocho casos en API 21 y 34, con fuente al 100 % y 130 %, capturas y diez ciclos medidos por combinación. La página delimita la validación automática y el recorrido de TalkBack aún pendiente.

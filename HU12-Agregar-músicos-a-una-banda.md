@@ -56,3 +56,7 @@ Consulta el [diseño UX/UI](Diseño-UX-UI) para el prototipo navegable y el fluj
 ## Regresión del último cambio
 
 El commit `eedeb1d` pasó build y cinco escenarios Espresso en cada emulador API 21, 29 y 34, sin fallos ni omisiones. Incluye identificación de la banda, reintento tras error y cancelación de la confirmación. Los reportes y el defecto corregido están en [Artefactos de prueba del Sprint 3](Sprint-3-‐-Artefactos-de-prueba).
+
+## Calidad en emulador
+
+[Reporte de accesibilidad, exploración y desempeño](HU12-Calidad-en-emulador), con evidencia del PR #117, API 21/34 y fuente 100 %/130 %. Incluye comprobaciones automáticas, capturas y mediciones; el recorrido con TalkBack sigue por ejecutar.

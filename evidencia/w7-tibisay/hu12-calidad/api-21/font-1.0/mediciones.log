@@ -1,0 +1,2 @@
+I/HU12_PERFORMANCE( 2238): api=21; cycles=10; open_ms=[318, 300, 297, 314, 297, 298, 316, 301, 296, 314]; p50_ms=300; max_ms=318; pss_before_kb=42614; pss_after_kb=43916; post_calls=0
+I/HU12_QUALITY( 2238): api=21; font_scale=1.0; labels=true; touch_targets_48dp=true; live_region=polite

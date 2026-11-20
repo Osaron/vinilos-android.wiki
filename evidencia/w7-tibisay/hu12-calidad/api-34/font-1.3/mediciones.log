@@ -1,0 +1,2 @@
+11-20 01:31:19.616  2493  2521 I HU12_PERFORMANCE: api=34; cycles=10; open_ms=[353, 336, 347, 337, 340, 354, 348, 350, 336, 349]; p50_ms=347; max_ms=354; pss_before_kb=83389; pss_after_kb=85277; post_calls=0
+11-20 01:31:24.857  2493  2493 I HU12_QUALITY: api=34; font_scale=1.3; labels=true; touch_targets_48dp=true; live_region=polite
