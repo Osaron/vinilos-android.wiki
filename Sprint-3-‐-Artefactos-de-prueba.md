@@ -4,11 +4,42 @@
 
 | Artefacto | Estado |
 |---|---|
-| Inventario de pruebas | Pendiente |
-| Scripts / casos de prueba en Espresso | Pendiente |
+| Inventario de pruebas | HU12 documentada abajo. Las demás historias continúan en seguimiento. |
+| Scripts / casos de prueba en Espresso | HU12 con cinco escenarios aprobados en API 21, 29 y 34. |
 | Pruebas de reconocimiento aleatorias y de exploración sistemática | Pendiente |
 | Revisión de accesibilidad | Pendiente |
-| Reportes de defectos | Pendiente |
+| Reportes de defectos | HU12 registra corrección de cierre al confirmar en API 21. |
 | Análisis de desempeño | Pendiente |
+
+
+## HU12 — validación del 19 de noviembre de 2026
+
+Responsable: @Tibisaytarazona. Commit `eedeb1db14b011ee649b2e708ab31f4f6b504cd8`, [PR #116](https://github.com/Osaron/vinilos-android/pull/116), pendiente de revisión e integración en develop.
+
+[CI Android aprobado](https://github.com/Osaron/vinilos-android/actions/runs/44647690409). Los reportes descargados confirman cinco escenarios ejecutados por emulador, sin fallos ni omisiones.
+
+| API | Pruebas | Fallos | Omitidas | Duración HU12 | Evidencia |
+|---|---|---|---|---|---|
+| 21 | 5 | 0 | 0 | 8.028s | [Reporte HTML](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-tibisay/hu12-eedeb1d-api-21.html) |
+| 29 | 5 | 0 | 0 | 8.142s | [Reporte HTML](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-tibisay/hu12-eedeb1d-api-29.html) |
+| 34 | 5 | 0 | 0 | 8.045s | [Reporte HTML](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-tibisay/hu12-eedeb1d-api-34.html) |
+
+### Casos ejecutados con Espresso
+
+| Caso | Resultado esperado y observado |
+|---|---|
+| Visitante | La acción de agregar músico permanece oculta. |
+| Selección, recreación y guardado | Conserva la selección tras recrear la pantalla, guarda y refresca los integrantes. El músico agregado deja de ofrecerse en el selector. |
+| Cancelar el selector | Regresa sin enviar la asociación. |
+| Error y reintento | Conserva la selección después del error y permite guardar al reintentar. |
+| Cancelar la confirmación | Conserva la selección sin enviar la asociación. |
+
+Los recorridos instrumentados usan repositorios controlados. La prueba contra BackVynils real valida la capa de servicio y tiene [reporte independiente de cuatro casos aprobados](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-tibisay/hu12-backend-real.xml). Incluye asociación con la banda correcta, reasignación desde la banda anterior y respuestas 404 para IDs inexistentes.
+
+### Defecto corregido
+
+En API 21 se observó un cierre al mostrar el Toast de éxito después de guardar. Se sustituyó por una confirmación dentro del detalle de la banda. La corrección pasó la matriz API 21, 29 y 34 en el [corte b573a94](https://github.com/Osaron/vinilos-android/actions/runs/44532503578) y la regresión del commit actual también pasó.
+
+El diseño y la trazabilidad de tareas están en [HU12](HU12-Agregar-músicos-a-una-banda). Estas pruebas no sustituyen la revisión de accesibilidad, exploración y análisis de desempeño del Sprint 3.
 
 [[← Volver a Sprint 3|Sprint 3]]
