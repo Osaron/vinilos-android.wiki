@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" tests="6" failures="0" errors="0" skipped="0" time="6.399" timestamp="2026-11-20T02:00:12" hostname="localhost">
+  <properties>
+    <property name="device" value="Vinilos_API_35(AVD) - 15" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="esc34_errorAlCargarPermiteReintentar" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="1.606" />
+  <testcase name="esc33_cambiaElColeccionistaYConservaLaBusquedaAlRotar" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="1.742" />
+  <testcase name="esc35_coleccionistaGuardadoQueYaNoExisteSeOlvida" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="0.454" />
+  <testcase name="listaVaciaOlvidaColeccionistaEliminado" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="0.624" />
+  <testcase name="esc32_eligeUnColeccionistaYVuelve" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="0.801" />
+  <testcase name="errorDeCargaConservaColeccionistaActivo" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="0.577" />
+</testsuite>

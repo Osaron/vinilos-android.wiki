@@ -1,0 +1,4 @@
+id |            description            | rating | albumId | collectorId
+----+-----------------------------------+--------+---------+-------------
+  1 | HU09 Hernan validacion real 19nov |      4 |     101 |         100
+(1 row)
