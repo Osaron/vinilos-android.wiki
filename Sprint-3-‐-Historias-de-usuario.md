@@ -28,11 +28,13 @@ Con las adicionales, el sprint cierra con **11 historias de usuario acumuladas**
 
 | Id | Estado | Pull request |
 |---|---|---|
-| HU05 | Pendiente | – |
-| HU06 | Pendiente | – |
-| HU08 | Pendiente | – |
-| HU09 | Pendiente | – |
-| HU10 | Pendiente | – |
-| HU12 | Pendiente | – |
+| HU05 | Listado integrado como adelanto; pruebas reales y validaciones documentadas. Historia #55 sigue abierta para conciliar el cierre. | [#65–#67](https://github.com/Osaron/vinilos-android/pull/67) |
+| HU06 | Detalle integrado como adelanto; revisar aceptación en el APK final del Sprint 3. | [#75](https://github.com/Osaron/vinilos-android/pull/75) |
+| HU08 | Asociación integrada y publicada en W6 como adelanto. Conciliar su aceptación al cierre. | [#103](https://github.com/Osaron/vinilos-android/pull/103), [#105](https://github.com/Osaron/vinilos-android/pull/105) |
+| HU09 | PR integrado en la rama de coleccionista activo. La pantalla de comentarios aún no está en develop al corte. | [#112](https://github.com/Osaron/vinilos-android/pull/112) |
+| HU10 | PR integrado en la rama de comentarios. La pantalla de favoritos aún no está en develop al corte. | [#113](https://github.com/Osaron/vinilos-android/pull/113) |
+| HU12 | Flujo integrado en develop mediante #116, commit f7b7843. Cinco pruebas Espresso por API 21/29/34 aprobadas sobre eedeb1d; el árbol de archivos integrado es idéntico. Falta inclusión en la release final. | [#114](https://github.com/Osaron/vinilos-android/pull/114), [#116](https://github.com/Osaron/vinilos-android/pull/116) |
+
+Corte de verificación: 19 de noviembre de 2026. La integración de un PR en una rama intermedia se registra separadamente de su llegada a develop y a la release.
 
 [[← Volver a Sprint 3|Sprint 3]]

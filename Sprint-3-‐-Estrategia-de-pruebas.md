@@ -1,12 +1,42 @@
 # Sprint 3 – Estrategia de pruebas
 
-*(Se completa durante el Sprint 3.)*
+## Objetivo y alcance
 
-## Contenido esperado
+Validar el MVP HU05, HU06 y HU08 y las historias adicionales HU09, HU10 y HU12, junto con la regresión de los recorridos ya entregados. Los adelantos de W6 se vuelven a comprobar sobre el APK final del Sprint 3. El [estado por historia](Sprint-3-‐-Historias-de-usuario) distingue ramas intermedias, develop y release.
 
-- Objetivos y alcance de las pruebas del sprint.
-- Tipos de prueba y herramientas.
-- Dispositivos y versiones de API de Android utilizados.
-- Criterios de entrada y salida.
+## Niveles de prueba
 
-[[← Volver a Sprint 3|Sprint 3]]
+| Nivel | Alcance | Herramientas y evidencia |
+|---|---|---|
+| Unitarias | Estados del ViewModel, validaciones, selección, éxito y error | JUnit y pruebas de corrutinas. |
+| Contrato controlado | Rutas, IDs, respuestas HTTP, errores y red | Retrofit y MockWebServer. |
+| Interfaz | Navegación, guardado, cancelación, reintento y visibilidad según coleccionista activo | Espresso con repositorios controlados. |
+| Backend real | Correspondencia de IDs y datos persistidos | Backend aislado con datos nuevos; registrar URL, versión y resultados. |
+| Exploración y accesibilidad | Recorridos completos, foco, TalkBack, fuente ampliada y regreso | Registrar dispositivo/API, APK y resultado por caso. |
+| Desempeño | Tiempo de respuesta de interfaz, memoria y operaciones fuera del hilo principal | Perfilamiento en emulador con versión, escenario y repeticiones comparables. |
+
+## Entornos
+
+Se utilizan emuladores porque el equipo no dispone de dispositivos físicos. La matriz de regresión Android comprende API 21, 29 y 34 cuando la ejecución de CI lo acredita. Cualquier otra API se identifica en su reporte. Los resultados de emuladores se documentan con ese alcance.
+
+Para cada ejecución registrar commit, APK o SHA-256 cuando corresponda, API, backend utilizado, resultado y enlace al reporte. Mantener las credenciales fuera de la wiki.
+
+## Entrada
+
+- Cambio integrado en la rama que se va a probar, con dependencias identificadas.
+- Datos de prueba disponibles y backend operativo para los casos reales.
+- Casos asociados a los criterios de aceptación de cada historia.
+
+## Salida del cierre
+
+- Pruebas de los recorridos del MVP y de las adicionales incluidas en la entrega aprobadas sobre el corte final.
+- Compatibilidad comprobada en la matriz de emuladores registrada.
+- Defectos identificados con resultado de corrección o impacto pendiente explícito.
+- APK de la release descargado e instalado y recorrido básico registrado.
+- Artefactos, fuentes de las gráficas de velocidad y estado de cada historia coherentes con la release.
+
+## Seguimiento al 19 de noviembre de 2026
+
+HU12 cuenta con cinco escenarios Espresso aprobados en cada API 21, 29 y 34, pruebas unitarias y de contrato y cuatro pruebas del servicio contra BackVynils real. Los [artefactos](Sprint-3-‐-Artefactos-de-prueba) conservan los reportes. La revisión de accesibilidad, exploración y desempeño del flujo HU12 aún requiere evidencia específica. La publicación en la release final se verifica al cierre.
+
+[← Volver a Sprint 3](Sprint-3)

@@ -14,7 +14,7 @@
 
 ## HU12 — validación del 19 de noviembre de 2026
 
-Responsable: @Tibisaytarazona. Commit `eedeb1db14b011ee649b2e708ab31f4f6b504cd8`, [PR #116](https://github.com/Osaron/vinilos-android/pull/116), pendiente de revisión e integración en develop.
+Responsable: @Tibisaytarazona. Commit `eedeb1db14b011ee649b2e708ab31f4f6b504cd8`, [PR #116](https://github.com/Osaron/vinilos-android/pull/116), integrado en develop con commit `f7b78437d69b516d929ed335864fa6637374461c`. Se compararon los árboles de archivos de ese commit y `eedeb1d`: son idénticos. Los reportes enlazados corresponden a la ejecución de `eedeb1d`.
 
 [CI Android aprobado](https://github.com/Osaron/vinilos-android/actions/runs/44647690409). Los reportes descargados confirman cinco escenarios ejecutados por emulador, sin fallos ni omisiones.
 
