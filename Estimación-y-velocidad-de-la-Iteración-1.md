@@ -1,3 +1,5 @@
+# Estimación y gráfica de velocidad — Iteración 1
+
 ## Alcance planificado y entregado
 
 | Historia | Puntos planificados | Puntos entregados |
@@ -8,13 +10,9 @@
 
 ## Gráfica de velocidad
 
-```mermaid
-xychart-beta
-    title "Iteración 1 · Puntos planificados y entregados"
-    x-axis ["Planificados", "Entregados"]
-    y-axis "Puntos de historia" 0 --> 6
-    bar [6, 6]
-```
+![Gráfica de velocidad del Sprint 1: 6 puntos planificados y 6 entregados](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/velocidad/velocidad-sprint-1.png)
+
+La barra de entregados representa la velocidad observada del Sprint 1: **6 puntos de historia**. Esta gráfica corresponde al cierre de la Iteración 1.
 
 ## Reflexión
 

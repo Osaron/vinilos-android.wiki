@@ -45,6 +45,10 @@ La franja habitual de reunión es **lunes, 8:00–9:00 p. m., hora Colombia, por
 
 Cada sprint agrupa sus historias, arquitectura, estrategia de pruebas, artefactos y retrospectiva. El alcance indicado corresponde a la planeación, no a una declaración de funcionalidades implementadas.
 
+### Seguimiento de velocidad
+
+[Gráfica de velocidad y reflexión de estimación](Estimación-y-velocidad-de-la-Iteración-1) — Sprint 1: 6 puntos planificados y 6 entregados.
+
 ## Recursos técnicos
 
 - [API backend · BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)

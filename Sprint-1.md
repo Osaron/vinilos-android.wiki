@@ -9,6 +9,7 @@
 - [[Estrategia de pruebas|Sprint 1 ‐ Estrategia de pruebas]]
 - [[Artefactos de prueba|Sprint 1 ‐ Artefactos de prueba]]
 - [[Retrospectiva|Sprint 1 ‐ Retrospectiva]]
+- [Gráfica de velocidad y reflexión de estimación](Estimación-y-velocidad-de-la-Iteración-1)
 
 
 ## Cierre y revisión de la entrega

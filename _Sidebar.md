@@ -29,6 +29,7 @@
   - [[Estrategia de pruebas|Sprint 1 ‐ Estrategia de pruebas]]
   - [[Artefactos de prueba|Sprint 1 ‐ Artefactos de prueba]]
   - [[Retrospectiva|Sprint 1 ‐ Retrospectiva]]
+  - [[Gráfica de velocidad|Estimación y velocidad de la Iteración 1]]
 - [[Sprint 2]]
   - [[Historias de usuario|Sprint 2 ‐ Historias de usuario]]
   - [[Diseño arquitectónico|Sprint 2 ‐ Diseño arquitectónico]]

@@ -6,6 +6,10 @@ Esta revisión analiza la primera iteración (HU01 y HU02) y toma sus aprendizaj
 
 ## Comparación de la estimación con la ejecución
 
+[Gráfica de velocidad y reflexión de estimación](Estimación-y-velocidad-de-la-Iteración-1)
+
+![Velocidad del Sprint 1: 6 puntos planificados y 6 entregados](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/velocidad/velocidad-sprint-1.png)
+
 | Historia | Estimación inicial | Resultado al cierre de la Iteración 1 | Puntos del alcance entregado |
 |---|---:|---|---:|
 | HU01 · Consultar catálogo de álbumes | 3 SP | Implementada e integrada en la release v0.1.0 | 3 SP |
