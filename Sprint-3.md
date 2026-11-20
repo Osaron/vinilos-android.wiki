@@ -11,3 +11,4 @@
 - [[Estrategia de pruebas|Sprint 3 ‐ Estrategia de pruebas]]
 - [[Artefactos de prueba|Sprint 3 ‐ Artefactos de prueba]]
 - [[Retrospectiva|Sprint 3 ‐ Retrospectiva]]
+- [Gráfica de velocidad y estimación](Estimación-y-velocidad-de-la-Iteración-3)

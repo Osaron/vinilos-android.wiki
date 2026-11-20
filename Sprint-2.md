@@ -13,9 +13,12 @@
 - [[Estrategia de pruebas|Sprint 2 ‐ Estrategia de pruebas]]
 - [[Artefactos de prueba|Sprint 2 ‐ Artefactos de prueba]]
 - [[Retrospectiva|Sprint 2 ‐ Retrospectiva]]
+- [Gráfica de velocidad y estimación](Estimación-y-velocidad-de-la-Iteración-2)
 
 - [[Seguimiento de la retroalimentación W5|Retroalimentación avance W5]]
 - [[Perfilamiento HU04 y HU06 · issue 52|Perfilamiento HU04 y HU06 issue 52]]
 
 **Release anterior:** [v0.3.0-w6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.0-w6) · [descarga directa](https://github.com/Osaron/vinilos-android/releases/download/v0.3.0-w6/vinilos-v0.3.0-w6-debug.apk). Código `main` `0c5952a`.
 - [[Microoptimizaciones y desempeño|Microoptimizaciones Sprint 2]]
+
+[Seguimiento de la retroalimentación del cierre W6](Retroalimentación-cierre-W6)

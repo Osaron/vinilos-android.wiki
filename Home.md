@@ -47,7 +47,7 @@ Cada sprint agrupa sus historias, arquitectura, estrategia de pruebas, artefacto
 
 ### Seguimiento de velocidad
 
-[Gráfica de velocidad y reflexión de estimación](Estimación-y-velocidad-de-la-Iteración-1) — Sprint 1: 6 puntos planificados y 6 entregados.
+[Gráficas de velocidad de todas las iteraciones](Velocidad-del-equipo) — Sprint 1 (6 SP), Sprint 2 (11 SP) y planificación del Sprint 3 (22 SP, en curso).
 
 ## Recursos técnicos
 
