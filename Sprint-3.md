@@ -14,3 +14,4 @@
 - [Gráfica de velocidad y estimación](Estimación-y-velocidad-de-la-Iteración-3)
 
 - [Validación independiente de Hernán: HU09 y regresión HU06/HU08](https://github.com/Osaron/vinilos-android/wiki/HU09-Validaci%C3%B3n-de-Hern%C3%A1n): corrección de selector PR #118, recorrido HU09 con backend aislado y 11 pruebas de regresión con dobles.
+- [HU08 real y regresión conjunta de Hernán](https://github.com/Osaron/vinilos-android/wiki/HU08-Regresi%C3%B3n-Sprint-3-Hern%C3%A1n): guardado real en develop y 22 pruebas con dobles del PR #119, con versiones diferenciadas.
