@@ -13,7 +13,7 @@
 - El mensaje de estado declara una región de accesibilidad `polite`.
 - Se aplicaron escalas de fuente 1.0 y 1.3 y se conservan capturas. El caso de nombre largo comprueba que no hay elipsis; la inspección visual comprueba los ejemplos capturados.
 
-Estas comprobaciones son automáticas y visuales sobre los datos indicados. No acreditan anuncios escuchados, orden de foco ni activación de controles con TalkBack. Ese recorrido específico continúa pendiente de ejecución.
+Estas comprobaciones son automáticas y visuales sobre los datos indicados. No acreditan anuncios escuchados, orden de foco ni activación de controles con TalkBack. El [recorrido posterior con TalkBack](HU12-TalkBack-en-emulador) sí registra foco, gestos y textos enviados al sintetizador en API 29; la escucha humana de audio no se realizó.
 
 ## Exploración sistemática mediante casos automatizados
 

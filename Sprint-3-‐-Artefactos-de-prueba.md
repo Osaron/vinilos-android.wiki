@@ -46,8 +46,12 @@ El diseño y la trazabilidad de tareas están en [HU12](HU12-Agregar-músicos-a-
 
 ## Evidencia adicional de calidad HU12
 
-[Accesibilidad, exploración y mediciones en emulador](HU12-Calidad-en-emulador): ocho casos en API 21 y 34, con fuente al 100 % y 130 %, capturas y diez ciclos medidos por combinación. La página delimita la validación automática y el recorrido de TalkBack aún pendiente.
+[Accesibilidad, exploración y mediciones en emulador](HU12-Calidad-en-emulador): ocho casos en API 21 y 34, con fuente al 100 % y 130 %, capturas y diez ciclos medidos por combinación. La página delimita la validación automática y el [recorrido posterior con TalkBack](HU12-TalkBack-en-emulador).
 
 ## Regresión integrada de las adicionales
 
 [HU09, HU10, HU12 y selector de coleccionista](Integración-Sprint-3-HU09-HU10-HU12): reportes por suite y API del corte 0d2043d y enlaces a validaciones reales con sus versiones.
+
+## HU12 con lector de pantalla activo
+
+[TalkBack API 29, fuente 100 %/130 %](HU12-TalkBack-en-emulador): dos recorridos aprobados, con capturas, foco y textos del sintetizador. Incluye observación de conservación del foco después de seleccionar.

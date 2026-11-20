@@ -36,7 +36,7 @@ Se completaron 72 ejecuciones de las cuatro suites seleccionadas, sin fallos ni 
 - [Calidad HU12 API 21/34 con fuente 100 %/130 %](https://github.com/Osaron/vinilos-android/actions/runs/44660122090), repetida sobre esta integración.
 - [Artistas contra BackVynils real](https://github.com/Osaron/vinilos-android/actions/runs/44660127921).
 - [Coleccionistas contra BackVynils real](https://github.com/Osaron/vinilos-android/actions/runs/44660128049).
-- El [reporte específico de HU12](HU12-Calidad-en-emulador) conserva capturas y mediciones del corte fef25ad anterior a esta integración y delimita la revisión automática de accesibilidad y el recorrido pendiente con TalkBack.
+- El [reporte específico de HU12](HU12-Calidad-en-emulador) conserva capturas y mediciones del corte fef25ad anterior a esta integración y delimita la revisión automática de accesibilidad y el [recorrido posterior con TalkBack](HU12-TalkBack-en-emulador).
 - Hernán aportó [validación de HU09 contra backend real](HU09-Validación-de-Hernán), sobre su corte 9d78ebf. Esa evidencia tiene sus propios datos y versión y no se atribuye a la ejecución actual.
 
 Hernán también publicó [HU08 real y regresión conjunta](HU08-Regresión-Sprint-3-Hernán), con versiones y datos propios del corte e6f3c0e y 4f5f3f0.

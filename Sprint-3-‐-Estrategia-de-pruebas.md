@@ -37,6 +37,6 @@ Para cada ejecución registrar commit, APK o SHA-256 cuando corresponda, API, ba
 
 ## Seguimiento al 19 de noviembre de 2026
 
-HU12 cuenta con cinco escenarios Espresso aprobados en cada API 21, 29 y 34, pruebas unitarias y de contrato y cuatro pruebas del servicio contra BackVynils real. Los [artefactos](Sprint-3-‐-Artefactos-de-prueba) conservan los reportes. La [evidencia específica de HU12](HU12-Calidad-en-emulador) registra comprobaciones automáticas de accesibilidad, casos de exploración y mediciones de tiempo y PSS en API 21/34 con fuente 100 %/130 %. El recorrido de foco y anuncios con TalkBack aún requiere ejecución. La publicación en la release final se verifica al cierre.
+HU12 cuenta con cinco escenarios Espresso aprobados en cada API 21, 29 y 34, pruebas unitarias y de contrato y cuatro pruebas del servicio contra BackVynils real. Los [artefactos](Sprint-3-‐-Artefactos-de-prueba) conservan los reportes. La [evidencia específica de HU12](HU12-Calidad-en-emulador) registra comprobaciones automáticas de accesibilidad, casos de exploración y mediciones de tiempo y PSS en API 21/34 con fuente 100 %/130 %. El [recorrido automatizado con TalkBack](HU12-TalkBack-en-emulador) pasó en API 29 con fuente 100 %/130 %, conservando foco, gestos y textos enviados al sintetizador. Se documenta una mejora pendiente de conservación del foco; no se realizó escucha humana de audio. La publicación en la release final se verifica al cierre.
 
 [← Volver a Sprint 3](Sprint-3)

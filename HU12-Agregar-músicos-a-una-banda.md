@@ -59,8 +59,12 @@ El commit `eedeb1d` pasó build y cinco escenarios Espresso en cada emulador API
 
 ## Calidad en emulador
 
-[Reporte de accesibilidad, exploración y desempeño](HU12-Calidad-en-emulador), con evidencia del PR #117, API 21/34 y fuente 100 %/130 %. Incluye comprobaciones automáticas, capturas y mediciones; el recorrido con TalkBack sigue por ejecutar.
+[Reporte de accesibilidad, exploración y desempeño](HU12-Calidad-en-emulador), con evidencia del PR #117, API 21/34 y fuente 100 %/130 %. Incluye comprobaciones automáticas, capturas y mediciones; el [recorrido posterior con TalkBack](HU12-TalkBack-en-emulador) pasó con fuente 100 %/130 %, con observación de recuperación de foco documentada.
 
 ## Integración conjunta
 
 El [PR #119](https://github.com/Osaron/vinilos-android/pull/119) quedó integrado en develop `4575bd2`, con comentarios y favoritos. Sus archivos son idénticos al corte probado `0d2043d`. La [regresión conjunta](Integración-Sprint-3-HU09-HU10-HU12) conserva los reportes por suite y API.
+
+## TalkBack
+
+[Recorrido en API 29](HU12-TalkBack-en-emulador) aprobado con fuente 100 % y 130 %, con capturas y registros. Se documenta la mejora de conservar el foco tras seleccionar.

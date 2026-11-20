@@ -19,3 +19,5 @@
 [Integración y regresión HU09/HU10/HU12](Integración-Sprint-3-HU09-HU10-HU12) · [Calidad HU12 en emulador](HU12-Calidad-en-emulador)
 
 - [Revisión de accesibilidad HU09 · Hernán](https://github.com/Osaron/vinilos-android/wiki/HU09-Accesibilidad-Hern%C3%A1n): fuente normal/ampliada, errores, horizontal y foco; TalkBack hablado pendiente.
+
+[HU12 · Recorrido con TalkBack en emulador](HU12-TalkBack-en-emulador)
