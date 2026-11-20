@@ -31,10 +31,12 @@ Con las adicionales, el sprint cierra con **11 historias de usuario acumuladas**
 | HU05 | Listado integrado como adelanto; pruebas reales y validaciones documentadas. Historia #55 sigue abierta para conciliar el cierre. | [#65–#67](https://github.com/Osaron/vinilos-android/pull/67) |
 | HU06 | Detalle integrado como adelanto; revisar aceptación en el APK final del Sprint 3. | [#75](https://github.com/Osaron/vinilos-android/pull/75) |
 | HU08 | Asociación integrada y publicada en W6 como adelanto. Conciliar su aceptación al cierre. | [#103](https://github.com/Osaron/vinilos-android/pull/103), [#105](https://github.com/Osaron/vinilos-android/pull/105) |
-| HU09 | PR integrado en la rama de coleccionista activo. La pantalla de comentarios aún no está en develop al corte. | [#112](https://github.com/Osaron/vinilos-android/pull/112) |
-| HU10 | PR integrado en la rama de comentarios. La pantalla de favoritos aún no está en develop al corte. | [#113](https://github.com/Osaron/vinilos-android/pull/113) |
-| HU12 | Flujo integrado en develop mediante #116, commit f7b7843. Cinco pruebas Espresso por API 21/29/34 aprobadas sobre eedeb1d; el árbol de archivos integrado es idéntico. Falta inclusión en la release final. | [#114](https://github.com/Osaron/vinilos-android/pull/114), [#116](https://github.com/Osaron/vinilos-android/pull/116) |
+| HU09 | Integración de comentarios preparada en el PR #119 con pruebas en API 21/29/34. Evidencia real de Hernán enlazada en el reporte de integración. | [#112](https://github.com/Osaron/vinilos-android/pull/112), [#119](https://github.com/Osaron/vinilos-android/pull/119) |
+| HU10 | Integración de favoritos junto con HU12 preparada y probada en el PR #119. Pendiente revisión y llegada a develop. | [#113](https://github.com/Osaron/vinilos-android/pull/113), [#119](https://github.com/Osaron/vinilos-android/pull/119) |
+| HU12 | Flujo integrado en develop mediante #116, commit f7b7843. Evidencia adicional integrada por #117. Ocho casos de HU12 aprobados por API 21/29/34 en la integración 0d2043d del PR #119. Falta inclusión en la release final. | [#114](https://github.com/Osaron/vinilos-android/pull/114), [#116](https://github.com/Osaron/vinilos-android/pull/116) |
 
 Corte de verificación: 19 de noviembre de 2026. La integración de un PR en una rama intermedia se registra separadamente de su llegada a develop y a la release.
 
 [[← Volver a Sprint 3|Sprint 3]]
+
+[Resultados de la integración HU09/HU10/HU12](Integración-Sprint-3-HU09-HU10-HU12).
