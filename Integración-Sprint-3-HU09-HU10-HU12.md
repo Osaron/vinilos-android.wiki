@@ -43,6 +43,6 @@ Hernán también publicó [HU08 real y regresión conjunta](HU08-Regresión-Spri
 
 ## Estado de entrega
 
-El PR #119 prepara la integración para revisión. La aceptación del sprint y su gráfica de velocidad final se concilian con la release distribuida. Las pruebas de la rama no acreditan todavía un APK final publicado del Sprint 3.
+El PR #119 quedó integrado en develop el 19 de noviembre de 2026 a las 21:40 (Colombia), commit `4575bd29e791f1feb86f640eb78115d7b16f302c`. Se compararon sus archivos con el corte probado `0d2043d`: los árboles son idénticos. Build, matriz API 21/29/34 y workflows de artistas y coleccionistas contra backend real terminaron aprobados. La aceptación del sprint y su gráfica de velocidad final se concilian con la release distribuida. Las pruebas de la rama no acreditan todavía un APK final publicado del Sprint 3.
 
 [Historias del Sprint 3](Sprint-3-‐-Historias-de-usuario) · [Artefactos](Sprint-3-‐-Artefactos-de-prueba)
