@@ -17,3 +17,5 @@
 - [HU08 real y regresión conjunta de Hernán](https://github.com/Osaron/vinilos-android/wiki/HU08-Regresi%C3%B3n-Sprint-3-Hern%C3%A1n): guardado real en develop y 22 pruebas con dobles del PR #119, con versiones diferenciadas.
 
 [Integración y regresión HU09/HU10/HU12](Integración-Sprint-3-HU09-HU10-HU12) · [Calidad HU12 en emulador](HU12-Calidad-en-emulador)
+
+- [Revisión de accesibilidad HU09 · Hernán](https://github.com/Osaron/vinilos-android/wiki/HU09-Accesibilidad-Hern%C3%A1n): fuente normal/ampliada, errores, horizontal y foco; TalkBack hablado pendiente.

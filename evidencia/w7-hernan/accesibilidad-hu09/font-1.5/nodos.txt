@@ -1,0 +1,17 @@
+--------- beginning of main
+11-19 21:30:29.363  7956  7956 I HU09_A11Y: id=2131230956; width_dp=75.809525; height_dp=48.0; text=1; description=Calificación 1 de 5; focusable=true
+11-19 21:30:29.363  7956  7956 I HU09_A11Y: id=2131230957; width_dp=75.809525; height_dp=48.0; text=2; description=Calificación 2 de 5; focusable=true
+11-19 21:30:29.363  7956  7956 I HU09_A11Y: id=2131230958; width_dp=75.809525; height_dp=48.0; text=3; description=Calificación 3 de 5; focusable=true
+11-19 21:30:29.364  7956  7956 I HU09_A11Y: id=2131230959; width_dp=75.809525; height_dp=48.0; text=4; description=Calificación 4 de 5; focusable=true
+11-19 21:30:29.364  7956  7956 I HU09_A11Y: id=2131230960; width_dp=76.190475; height_dp=48.0; text=5; description=Calificación 5 de 5; focusable=true
+11-19 21:30:29.364  7956  7956 I HU09_A11Y: id=2131230954; width_dp=379.42856; height_dp=48.0; text=PUBLICAR COMENTARIO; description=null; focusable=true
+11-19 21:30:29.364  7956  7956 I HU09_A11Y: id=2131230828; width_dp=379.42856; height_dp=48.0; text=CANCELAR; description=null; focusable=true
+11-19 21:30:29.364  7956  7956 I HU09_A11Y: fontScale=1.0
+11-19 21:31:13.931  8339  8339 I HU09_A11Y: id=2131230956; width_dp=75.809525; height_dp=48.0; text=1; description=Calificación 1 de 5; focusable=true
+11-19 21:31:13.931  8339  8339 I HU09_A11Y: id=2131230957; width_dp=75.809525; height_dp=48.0; text=2; description=Calificación 2 de 5; focusable=true
+11-19 21:31:13.931  8339  8339 I HU09_A11Y: id=2131230958; width_dp=75.809525; height_dp=48.0; text=3; description=Calificación 3 de 5; focusable=true
+11-19 21:31:13.931  8339  8339 I HU09_A11Y: id=2131230959; width_dp=75.809525; height_dp=48.0; text=4; description=Calificación 4 de 5; focusable=true
+11-19 21:31:13.931  8339  8339 I HU09_A11Y: id=2131230960; width_dp=76.190475; height_dp=48.0; text=5; description=Calificación 5 de 5; focusable=true
+11-19 21:31:13.931  8339  8339 I HU09_A11Y: id=2131230954; width_dp=379.42856; height_dp=48.761906; text=PUBLICAR COMENTARIO; description=null; focusable=true
+11-19 21:31:13.931  8339  8339 I HU09_A11Y: id=2131230828; width_dp=379.42856; height_dp=48.761906; text=CANCELAR; description=null; focusable=true
+11-19 21:31:13.931  8339  8339 I HU09_A11Y: fontScale=1.5
