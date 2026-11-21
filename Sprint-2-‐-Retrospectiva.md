@@ -6,13 +6,15 @@
 
 ## Situación
 
-En la Iteración 2, el equipo debía ampliar el catálogo con el listado y el detalle de artistas y permitir que un coleccionista creara álbumes. El compromiso sumaba 11 puntos. Durante el sprint también se adelantaron el listado y el detalle de coleccionistas y el flujo para agregar una canción. El [Acta 06](Actas-de-reunión#acta-06--cierre-del-sprint-2-semana-6) registra cómo se repartió el trabajo de cierre.
+Empezamos la Iteración 2 con tres historias comprometidas y 11 puntos por entregar. Queríamos que quien usara Vinilos pudiera encontrar un artista, consultar su detalle y, como coleccionista, crear un álbum. Durante la semana también adelantamos las pantallas de coleccionistas y el flujo para agregar una canción. Ese último flujo nos puso a trabajar sobre la misma historia desde cuatro frentes. El reparto quedó registrado en el [Acta 06](Actas-de-reunión#acta-06--cierre-del-sprint-2-semana-6).
 
 ## Tarea
 
-Completar HU03, HU04 y HU07, probar los recorridos y entregar un APK instalable con evidencia de CI. Para adelantar HU08, el equipo dividió el flujo en diseño, formulario, selección de álbum y servicio, envío y pruebas. También debía revisar la navegación con TalkBack y el comportamiento de las pantallas de detalle en emulador.
+Nos propusimos cerrar HU03, HU04 y HU07 con un APK instalable y sus pruebas. Para adelantar HU08, teníamos que conseguir que el diseño, el formulario, la selección del álbum y el guardado funcionaran juntos. Una pregunta concreta guio la prueba integrada: si alguien cambia de álbum y gira el teléfono mientras escribe, ¿se conserva lo que escribió y se guarda la canción en el álbum que eligió?
 
 ## Acción
+
+Dividimos el flujo para que cada persona pudiera avanzar y pedir revisión sobre una parte concreta. Luego reunimos esas piezas y probamos el recorrido completo. También aprovechamos los emuladores para revisar TalkBack y observar el comportamiento de las pantallas de detalle.
 
 | Integrante | Aporte al cierre |
 |---|---|
@@ -28,6 +30,8 @@ Completar HU03, HU04 y HU07, probar los recorridos y entregar un APK instalable 
 - La retroalimentación de W6 señaló la falta de la gráfica de velocidad en la wiki. Después de la calificación se publicó la gráfica con la reflexión, los puntos por historia y sus fuentes. [Seguimiento de la retroalimentación](Retroalimentación-cierre-W6)
 
 ## Qué mantener y qué mejorar
+
+La prueba de HU08 nos mostró el valor de revisar juntos lo que cada uno había construido. La devolución sobre la gráfica nos dejó otro aprendizaje. Habíamos hecho el trabajo, pero a quien evaluó le faltó una evidencia que debía encontrar en la wiki. En la siguiente entrega queremos revisar esos enlaces con la misma atención con la que revisamos el APK.
 
 - **Mantener la división de los flujos que requieren varias capas.** En HU08 permitió revisar el formulario, la selección, el servicio y el envío por etapas. Reservar también una prueba integrada con el mismo corte y registrar el álbum elegido y el resultado del guardado.
 - **Registrar la aceptación de cada historia en el tablero cuando ocurra.** Guardar la fecha, los puntos y la evidencia facilita cerrar la velocidad y reconstruir el trabajo pendiente durante el sprint.
