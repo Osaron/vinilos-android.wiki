@@ -61,3 +61,7 @@ El diseño y la trazabilidad de tareas están en [HU12](HU12-Agregar-músicos-a-
 - [Corte integrado4575bd2:22+2 pruebas aprobadas](Corte-integrado-Hernán-20nov).
 - [TalkBackHU09: salida real y límites pendientes](HU09-TalkBack-Hernán).
 - [Consigna/rúbricaW7-W8 y bloqueo de fechas](Requisitos-Coursera-Sprint-3-verificados).
+
+## Corrección de foco HU12
+
+[Antes/después y evidencia](HU12-Conservar-foco-TalkBack), PR #122, con TalkBack en API 29 y ambas escalas de fuente.

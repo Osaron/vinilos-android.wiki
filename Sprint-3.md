@@ -27,3 +27,5 @@
 - [Corte integrado4575bd2:22+2 pruebas aprobadas](Corte-integrado-Hernán-20nov).
 - [TalkBackHU09: salida real y límites pendientes](HU09-TalkBack-Hernán).
 - [Consigna/rúbricaW7-W8 y bloqueo de fechas](Requisitos-Coursera-Sprint-3-verificados).
+
+[HU12 · Corrección de conservación del foco con TalkBack](HU12-Conservar-foco-TalkBack)

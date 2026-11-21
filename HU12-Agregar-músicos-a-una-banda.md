@@ -68,3 +68,7 @@ El [PR #119](https://github.com/Osaron/vinilos-android/pull/119) quedó integrad
 ## TalkBack
 
 [Recorrido en API 29](HU12-TalkBack-en-emulador) aprobado con fuente 100 % y 130 %, con capturas y registros. Se documenta la mejora de conservar el foco tras seleccionar.
+
+## Conservación del foco
+
+[Corrección y regresión de TalkBack](HU12-Conservar-foco-TalkBack), PR #122: foco retenido al seleccionar y acceso a confirmar con un deslizamiento, validados con fuente 100 % y 130 %. Pendiente de revisión e integración.

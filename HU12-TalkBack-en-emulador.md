@@ -55,3 +55,7 @@ El workflow `.github/workflows/hu12-talkback.yml` instala los APK auxiliares des
 La prueba se omite en la regresión ordinaria cuando no está configurado el entorno dedicado. La regresión Android del mismo commit pasó en API 21, 29 y 34.
 
 [HU12](HU12-Agregar-músicos-a-una-banda) · [Artefactos del Sprint 3](Sprint-3-‐-Artefactos-de-prueba)
+
+## Corrección posterior del foco · 20 de noviembre
+
+La observación anterior tiene [corrección validada con TalkBack en ambas escalas](HU12-Conservar-foco-TalkBack), PR #122. Mantiene el músico seleccionado y enfocado y alcanza confirmar con un solo deslizamiento. Pendiente de revisión e integración del PR. Los registros originales de esta página se conservan como reproducción previa.

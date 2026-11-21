@@ -1,0 +1,40 @@
+font_scale=1.0
+kernel_touch_device=TouchDevice(path=/dev/input/event1, maxX=32767, maxY=32767)
+native_bits=64
+event=TYPE_VIEW_ACCESSIBILITY_FOCUSED; text=[AGREGAR MÚSICO]; description=null
+native_bits=64
+focus=0; id=null; label=null; checked=null
+native_bits=64
+event=TYPE_VIEW_ACCESSIBILITY_FOCUSED; text=[ATRÁS]; description=null
+focus=1; id=co.edu.uniandes.vinilos:id/musician_selection_cancel; label=ATRÁS ; checked=false
+native_bits=64
+event=TYPE_VIEW_ACCESSIBILITY_FOCUSED; text=[Elegir músico para la banda]; description=null
+focus=2; id=null; label=Elegir músico para la banda ; checked=false
+native_bits=64
+event=TYPE_VIEW_ACCESSIBILITY_FOCUSED; text=[Banda TalkBack · ID 200]; description=null
+focus=3; id=co.edu.uniandes.vinilos:id/musician_selection_band; label=Banda TalkBack · ID 200 ; checked=false
+native_bits=64
+event=TYPE_VIEW_ACCESSIBILITY_FOCUSED; text=[Músico de prueba TalkBack]; description=Seleccionar músico Músico de prueba TalkBack
+focus=4; id=null; label=Músico de prueba TalkBack Seleccionar músico Músico de prueba TalkBack; checked=false
+native_bits=64
+focus_retained=true; musician=101; checked=true
+native_bits=64
+event=TYPE_VIEW_ACCESSIBILITY_FOCUSED; text=[AGREGAR MÚSICO]; description=null
+one_swipe_reaches_confirm=true
+focus=0; id=co.edu.uniandes.vinilos:id/musician_selection_confirm; label=AGREGAR MÚSICO ; checked=false
+native_bits=64
+focus=0; id=null; label=null; checked=null
+native_bits=64
+event=TYPE_VIEW_ACCESSIBILITY_FOCUSED; text=[Agregar músico a la banda]; description=null
+focus=1; id=co.edu.uniandes.vinilos:id/alertTitle; label=Agregar músico a la banda ; checked=false
+native_bits=64
+event=TYPE_VIEW_ACCESSIBILITY_FOCUSED; text=[Se agregará Músico de prueba TalkBack a esta banda. Si pertenece a otra, cambiará su asociación.]; description=null
+focus=2; id=android:id/message; label=Se agregará Músico de prueba TalkBack a esta banda. Si pertenece a otra, cambiará su asociación. ; checked=false
+native_bits=64
+event=TYPE_VIEW_ACCESSIBILITY_FOCUSED; text=[CANCELAR]; description=null
+focus=3; id=android:id/button2; label=CANCELAR ; checked=false
+native_bits=64
+event=TYPE_VIEW_ACCESSIBILITY_FOCUSED; text=[AGREGAR MÚSICO]; description=null
+focus=4; id=android:id/button1; label=AGREGAR MÚSICO ; checked=false
+native_bits=64
+result=PASS; association_calls=1; member=101; band=200
