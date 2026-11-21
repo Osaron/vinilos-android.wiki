@@ -71,4 +71,4 @@ El [PR #119](https://github.com/Osaron/vinilos-android/pull/119) quedó integrad
 
 ## Conservación del foco
 
-[Corrección y regresión de TalkBack](HU12-Conservar-foco-TalkBack), PR #122: foco retenido al seleccionar y acceso a confirmar con un deslizamiento, validados con fuente 100 % y 130 %. Pendiente de revisión e integración.
+[Corrección y regresión de TalkBack](HU12-Conservar-foco-TalkBack), PR #122: foco retenido al seleccionar y acceso a confirmar con un deslizamiento, validados con fuente 100 % y 130 %. Integrado en develop `5550e8b` mediante PR #122.

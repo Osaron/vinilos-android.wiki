@@ -58,4 +58,4 @@ La prueba se omite en la regresión ordinaria cuando no está configurado el ent
 
 ## Corrección posterior del foco · 20 de noviembre
 
-La observación anterior tiene [corrección validada con TalkBack en ambas escalas](HU12-Conservar-foco-TalkBack), PR #122. Mantiene el músico seleccionado y enfocado y alcanza confirmar con un solo deslizamiento. Pendiente de revisión e integración del PR. Los registros originales de esta página se conservan como reproducción previa.
+La observación anterior tiene [corrección validada con TalkBack en ambas escalas](HU12-Conservar-foco-TalkBack), PR #122. Mantiene el músico seleccionado y enfocado y alcanza confirmar con un solo deslizamiento. Integrado en develop `5550e8b` mediante PR #122. Los registros originales de esta página se conservan como reproducción previa.

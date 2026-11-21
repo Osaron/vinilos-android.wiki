@@ -2,7 +2,7 @@
 
 20 de noviembre de 2026, Colombia. Responsable: @Tibisaytarazona.
 
-**Código probado:** `8467a1696d885b911dde2bb0a65818b4c13f93a7`, [PR #122](https://github.com/Osaron/vinilos-android/pull/122), sobre develop con PR #120 integrado. Corrección validada en la rama del PR; pendiente de revisión e integración.
+**Código probado:** `8467a1696d885b911dde2bb0a65818b4c13f93a7`, [PR #122](https://github.com/Osaron/vinilos-android/pull/122), sobre develop con PR #120 integrado. Corrección integrada en develop mediante PR #122, commit `5550e8bfcfb2fbce679bcf921f3ccbae3f9d04cf`, el 21 de noviembre de 2026. Los archivos de HU12 coinciden con el corte probado; el merge incluye además el ajuste independiente de HU09 del PR #125, con su propia CI aprobada.
 
 ## Problema y cambio
 
