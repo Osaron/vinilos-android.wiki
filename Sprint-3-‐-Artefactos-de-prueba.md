@@ -65,3 +65,5 @@ El diseño y la trazabilidad de tareas están en [HU12](HU12-Agregar-músicos-a-
 ## Corrección de foco HU12
 
 [Antes/después y evidencia](HU12-Conservar-foco-TalkBack), PR #122, con TalkBack en API 29 y ambas escalas de fuente.
+
+- [ScannerHU09 · Hernán ·21nov](HU09-Accessibility-Scanner-Hernán): descripción duplicada corregida enPR#125; cinco escaneos posteriores sin sugerencias,5/5 regresiónHU09 aprobadas. Integración pendiente; cobertura acotada.

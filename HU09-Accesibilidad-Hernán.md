@@ -41,3 +41,5 @@ No se encontró en estos pasos un defecto visual que justificara cambiar el cód
 ## Actualización20nov
 
 [Diagnóstico posterior con TalkBack activo](HU09-TalkBack-Hernán): ver nombres/roles/identidad y errores al enfocar. Sustituye el pendiente de activación de esta revisión histórica; anuncios automáticos, gestos y Scanner siguen delimitados en el nuevo informe.
+
+- [ScannerHU09 · Hernán ·21nov](HU09-Accessibility-Scanner-Hernán): descripción duplicada corregida enPR#125; cinco escaneos posteriores sin sugerencias,5/5 regresiónHU09 aprobadas. Integración pendiente; cobertura acotada.

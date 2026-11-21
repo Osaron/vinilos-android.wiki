@@ -1,0 +1,68 @@
+--------- beginning of crash
+11-21 00:12:55.175  5530  6563 F libc    : Fatal signal 4 (SIGILL), code 1 (ILL_ILLOPC), fault addr 0x724c369c74 in tid 6563 (Thread-18), pid 5530 (ibility.auditor)
+11-21 00:12:55.702  6573  6573 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+11-21 00:12:55.702  6573  6573 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_arm64/emu64a:15/AE3A.240806.036/12592187:user/release-keys'
+11-21 00:12:55.702  6573  6573 F DEBUG   : Revision: '0'
+11-21 00:12:55.702  6573  6573 F DEBUG   : ABI: 'arm64'
+11-21 00:12:55.702  6573  6573 F DEBUG   : Timestamp: 2026-11-21 00:12:55.250857686-0500
+11-21 00:12:55.702  6573  6573 F DEBUG   : Process uptime: 945s
+11-21 00:12:55.702  6573  6573 F DEBUG   : Cmdline: com.google.android.apps.accessibility.auditor
+11-21 00:12:55.702  6573  6573 F DEBUG   : pid: 5530, tid: 6563, name: Thread-18  >>> com.google.android.apps.accessibility.auditor <<<
+11-21 00:12:55.702  6573  6573 F DEBUG   : uid: 10208
+11-21 00:12:55.702  6573  6573 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+11-21 00:12:55.702  6573  6573 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+11-21 00:12:55.702  6573  6573 F DEBUG   : signal 4 (SIGILL), code 1 (ILL_ILLOPC), fault addr 0x000000724c369c74
+11-21 00:12:55.702  6573  6573 F DEBUG   :     x0  000000724c3f76d8  x1  000000724c3f76ac  x2  000000724c3f76ac  x3  b400007483ef60f0
+11-21 00:12:55.702  6573  6573 F DEBUG   :     x4  b400007483ef60f0  x5  0000000000000001  x6  0000000000000001  x7  0000000000000001
+11-21 00:12:55.702  6573  6573 F DEBUG   :     x8  000000000000a7fc  x9  0000000000000001  x10 b400007483ef60f0  x11 b400007483efd710
+11-21 00:12:55.702  6573  6573 F DEBUG   :     x12 0000000000000003  x13 0000000000000001  x14 000000000000002c  x15 b4000074e3edfac8
+11-21 00:12:55.702  6573  6573 F DEBUG   :     x16 0000000000000001  x17 00000075980739e0  x18 0000007249b70000  x19 000000724c3c5d7c
+11-21 00:12:55.702  6573  6573 F DEBUG   :     x20 000000724c3cf640  x21 000000724c2d0814  x22 000000724c3b1bc0  x23 0000000000000000
+11-21 00:12:55.702  6573  6573 F DEBUG   :     x24 0000000000000002  x25 00000000000000e8  x26 00000000000000e0  x27 0000000000000003
+11-21 00:12:55.702  6573  6573 F DEBUG   :     x28 b4000074e3edd500  x29 b400007483f00030
+11-21 00:12:55.702  6573  6573 F DEBUG   :     lr  000000724bfd51f4  sp  0000007261910a50  pc  000000724c369c74  pst 0000000080000000
+11-21 00:12:55.702  6573  6573 F DEBUG   : 36 total frames
+11-21 00:12:55.702  6573  6573 F DEBUG   : backtrace:
+11-21 00:12:55.702  6573  6573 F DEBUG   :   NOTE: Function names and BuildId information is missing for some frames due
+11-21 00:12:55.702  6573  6573 F DEBUG   :   NOTE: to unreadable libraries. For unwinds of apps, only shared libraries
+11-21 00:12:55.702  6573  6573 F DEBUG   :   NOTE: found under the lib/ directory are readable.
+11-21 00:12:55.702  6573  6573 F DEBUG   :   NOTE: On this device, run setenforce 0 to make the libraries readable.
+11-21 00:12:55.702  6573  6573 F DEBUG   :   NOTE: Unreadable libraries:
+11-21 00:12:55.702  6573  6573 F DEBUG   :   NOTE:   /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk
+11-21 00:12:55.702  6573  6573 F DEBUG   :   NOTE:   /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #00 pc 000000000054ec74  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #01 pc 00000000001ba1f0  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #02 pc 00000000001baea0  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #03 pc 00000000004b587c  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #04 pc 000000000054dd58  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #05 pc 00000000004b57f0  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #06 pc 000000000045e6e8  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #07 pc 000000000045f9d8  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #08 pc 0000000000456c28  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #09 pc 00000000001ac69c  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #10 pc 000000000040b1c4  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #11 pc 000000000040abec  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #12 pc 00000000001991c8  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #13 pc 00000000004103b4  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #14 pc 0000000000410930  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #15 pc 000000000040279c  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #16 pc 0000000000402664  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #17 pc 000000000018174c  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #18 pc 000000000018145c  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #19 pc 000000000043a0e4  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #20 pc 000000000043b534  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #21 pc 000000000043c948  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #22 pc 0000000000409ce8  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #23 pc 000000000043707c  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #24 pc 0000000000436b30  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #25 pc 00000000004098cc  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #26 pc 0000000000403de0  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #27 pc 00000000003b5b7c  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #28 pc 0000000000453c6c  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #29 pc 00000000002a7d40  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #30 pc 00000000004405b8  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #31 pc 000000000027a218  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #32 pc 0000000000599c94  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #33 pc 000000000054d188  /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitOcrCommon.optional_264531100400.apk (offset 0x108000)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #34 pc 000000000006c354  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+196) (BuildId: 1b9fecf834d610f77e641f026ca7269b)
+11-21 00:12:55.702  6573  6573 F DEBUG   :       #35 pc 000000000005efc4  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+64) (BuildId: 1b9fecf834d610f77e641f026ca7269b)

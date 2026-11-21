@@ -1,0 +1,74 @@
+[
+  {
+    "_id": 1,
+    "timestamp": 1795238187527,
+    "package_version": 2,
+    "sdk_version": 35,
+    "screenshot_path": "/data/user/0/com.google.android.apps.accessibility.auditor/files/screenshots/screenshot_1795238187527.png",
+    "result_types": {
+      "INFO": 1,
+      "NOT_RUN": 195
+    }
+  },
+  {
+    "_id": 2,
+    "timestamp": 1795238318985,
+    "package_version": 2,
+    "sdk_version": 35,
+    "screenshot_path": "/data/user/0/com.google.android.apps.accessibility.auditor/files/screenshots/screenshot_1795238318985.png",
+    "result_types": {
+      "INFO": 1,
+      "NOT_RUN": 207
+    }
+  },
+  {
+    "_id": 3,
+    "timestamp": 1795238475888,
+    "package_version": 2,
+    "sdk_version": 35,
+    "screenshot_path": "/data/user/0/com.google.android.apps.accessibility.auditor/files/screenshots/screenshot_1795238475888.png",
+    "result_types": {
+      "NOT_RUN": 197
+    }
+  },
+  {
+    "_id": 4,
+    "timestamp": 1795238502409,
+    "package_version": 2,
+    "sdk_version": 35,
+    "screenshot_path": "/data/user/0/com.google.android.apps.accessibility.auditor/files/screenshots/screenshot_1795238502409.png",
+    "result_types": {
+      "NOT_RUN": 209
+    }
+  },
+  {
+    "_id": 5,
+    "timestamp": 1795238547917,
+    "package_version": 2,
+    "sdk_version": 35,
+    "screenshot_path": "/data/user/0/com.google.android.apps.accessibility.auditor/files/screenshots/screenshot_1795238547917.png",
+    "result_types": {
+      "NOT_RUN": 196
+    }
+  },
+  {
+    "_id": 6,
+    "timestamp": 1795238589345,
+    "package_version": 2,
+    "sdk_version": 35,
+    "screenshot_path": "/data/user/0/com.google.android.apps.accessibility.auditor/files/screenshots/screenshot_1795238589345.png",
+    "result_types": {
+      "NOT_RUN": 216
+    }
+  },
+  {
+    "_id": 7,
+    "timestamp": 1795238626876,
+    "package_version": 2,
+    "sdk_version": 35,
+    "screenshot_path": "/data/user/0/com.google.android.apps.accessibility.auditor/files/screenshots/screenshot_1795238626876.png",
+    "result_types": {
+      "NOT_RUN": 213
+    }
+  }
+]

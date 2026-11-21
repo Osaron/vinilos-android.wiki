@@ -29,3 +29,5 @@
 - [Consigna/rúbricaW7-W8 y bloqueo de fechas](Requisitos-Coursera-Sprint-3-verificados).
 
 [HU12 · Corrección de conservación del foco con TalkBack](HU12-Conservar-foco-TalkBack)
+
+- [ScannerHU09 · Hernán ·21nov](HU09-Accessibility-Scanner-Hernán): descripción duplicada corregida enPR#125; cinco escaneos posteriores sin sugerencias,5/5 regresiónHU09 aprobadas. Integración pendiente; cobertura acotada.
