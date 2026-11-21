@@ -8,6 +8,26 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | 4 | Lunes 26 de octubre de 2026 · reunión obligatoria; domingo 1 de noviembre · sesión adicional de entrega | [Acta 04](#acta-04--cierre-de-sprint-1-semana-4) |
 | 5 | Lunes 2 de noviembre · 7:00–9:00 p. m.; domingo 8 de noviembre · 12:00–1:00 p. m. (Colombia) | [Acta 05](#acta-05--avance-del-sprint-2-semana-5) |
 | 6 | Lunes 9 de noviembre de 2026 · 7:00–9:00 p. m.; domingo 15 de noviembre de 2026 · 7:00–9:00 p. m. | [Acta 06](#acta-06--cierre-del-sprint-2-semana-6) |
+| 7 | Lunes 16 de noviembre de 2026 · 6:00–8:00 p. m. | [Acta 07](#acta-07--planeación-del-sprint-3-semana-7) |
+
+## Acta 07 · Planeación del Sprint 3, semana 7
+
+La reunión de Móviles se realizó el **lunes 16 de noviembre de 2026, de 6:00 a 8:00 p. m. (hora de Colombia)**. Duró dos horas. El equipo organizó el avance de Vinilos para la semana del 16 al 22 de noviembre y dejó previstos los siguientes pasos para el cierre del Sprint 3.
+
+### Distribución del trabajo
+
+| Integrante | Semana 7 · 16 al 22 de noviembre | Seguimiento para el cierre |
+|---|---|---|
+| **Tibisay Paola Tarazona Uribe** | Liderar HU12, agregar un músico a una banda. Dejar revisables el diseño del flujo de Coleccionista, el servicio validado con BackVynils y la selección de músicos. Abrir un PR con evidencia y revisar en Coursera las actividades W7 y W8. Revisar la evidencia de accesibilidad de HU05 y la trazabilidad de la gráfica y el Acta 06. [HU12](HU12-Agregar-músicos-a-una-banda) · [#55](https://github.com/Osaron/vinilos-android/issues/55) · [#51](https://github.com/Osaron/vinilos-android/issues/51) | Completar guardado, estados de éxito y error, reintento y pruebas del recorrido integrado de HU12. Actualizar la wiki y la matriz del sprint. |
+| **Hernán Enrique Gordillo Garzón** | Coordinar con Óscar el formulario de HU09, sus validaciones y la conservación del borrador. Preparar la regresión de HU06 y HU08. Comprobar que el detalle conserve el ID elegido y que la canción se guarde en el álbum correcto. Apoyar la revisión de HU12. | Validar el envío, los errores y el comentario visible en el álbum correcto. Apoyar la regresión del corte integrado y registrar la evidencia de emulador y BackVynils. |
+| **Donaldo Andrés Gándara Correa** | Revisar la evidencia del APK W6 para el issue #53. Preparar la rama, la revisión y la compilación del corte del Sprint 3. Confirmar con Tibisay el contrato de HU12 y la configuración de BackVynils para los emuladores. [#53](https://github.com/Osaron/vinilos-android/issues/53) | Coordinar la publicación del APK desde el código aprobado. Registrar tag, SHA-256 y CI, y verificar descarga e instalación. |
+| **Óscar Andrés Rondón Estupiñán** | Priorizar HU10, agregar artistas favoritos, en un PR propio. Coordinar con Hernán la integración de HU09, incluida la selección del coleccionista activo y el uso del servicio existente. [HU09](HU09-Comentar-un-álbum) · [HU10](HU10-Agregar-artistas-favoritos) | Completar HU10 y las pruebas de HU09 y HU10. Coordinar la regresión del corte en emuladores con Hernán y Donaldo. |
+
+### Seguimiento
+
+- Vincular cada PR con su issue y solicitar revisión a otro integrante antes de integrar a `develop`.
+- Actualizar el tablero y la wiki con el avance, los resultados y los pendientes. Registrar el commit o APK probado, el entorno, el recorrido y el enlace a la evidencia.
+- Consultar la planeación, los artefactos y el corte en [Sprint 3](Sprint-3). [Tablero de Móviles](https://github.com/users/Osaron/projects/2).
 
 ## Acta 06 · Cierre del Sprint 2, semana 6
 
