@@ -1,15 +1,15 @@
 # Sprint 3 – Artefactos de prueba
 
-*(Se completa durante el Sprint 3.)*
+[Corte 0.4.0 W8, APK y matriz de CI](Corte-de-Vinilos-0.4.0-W8).
 
 | Artefacto | Estado |
 |---|---|
-| Inventario de pruebas | HU12 documentada abajo. Las demás historias continúan en seguimiento. |
+| Inventario de pruebas | Matriz del candidato en API 21, 29 y 34. Falta conciliar la cobertura por historia con la rúbrica. |
 | Scripts / casos de prueba en Espresso | HU12 con cinco escenarios aprobados en API 21, 29 y 34. |
-| Pruebas de reconocimiento aleatorias y de exploración sistemática | Pendiente |
-| Revisión de accesibilidad | Pendiente |
+| Pruebas de reconocimiento aleatorias y de exploración sistemática | Hay exploración documentada para HU12. Queda por localizar el reporte de reconocimiento aleatorio y confirmar el alcance global. |
+| Revisión de accesibilidad | HU09 con Accessibility Scanner y TalkBack. HU12 con recorrido TalkBack y comprobaciones automáticas. Queda por confirmar la cobertura de los demás flujos. |
 | Reportes de defectos | HU12 registra corrección de cierre al confirmar en API 21. |
-| Análisis de desempeño | Pendiente |
+| Análisis de desempeño | Hay mediciones de [HU04 y HU06](Perfilamiento-HU04-y-HU06-issue-52) y [HU12](HU12-Calidad-en-emulador). Falta consolidar el plan y los resultados por historia. |
 
 
 ## HU12 — validación del 19 de noviembre de 2026
@@ -66,4 +66,4 @@ El diseño y la trazabilidad de tareas están en [HU12](HU12-Agregar-músicos-a-
 
 [Antes/después y evidencia](HU12-Conservar-foco-TalkBack), PR #122, con TalkBack en API 29 y ambas escalas de fuente.
 
-- [ScannerHU09 · Hernán ·21nov](HU09-Accessibility-Scanner-Hernán): descripción duplicada corregida enPR#125; cinco escaneos posteriores sin sugerencias,5/5 regresiónHU09 aprobadas. Integración pendiente; cobertura acotada.
+- [ScannerHU09 · Hernán ·21nov](HU09-Accessibility-Scanner-Hernán): descripción duplicada corregida enPR#125; cinco escaneos posteriores sin sugerencias,5/5 regresiónHU09 aprobadas. Integrado en develop mediante PR #125. Los resultados de Scanner corresponden al flujo HU09.

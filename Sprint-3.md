@@ -4,6 +4,8 @@
 
 **Historias adicionales (ampliación del MVP):** HU09 y HU10 (Óscar), HU12 (Tibisay) · **HU acumuladas con las adicionales:** 11
 
+El [corte 0.4.0 W8](Corte-de-Vinilos-0.4.0-W8) reúne el resultado de la CI, la identificación del APK candidato y las verificaciones de publicación pendientes.
+
 ## Subsecciones
 
 - [[Historias de usuario|Sprint 3 ‐ Historias de usuario]]
@@ -30,4 +32,4 @@
 
 [HU12 · Corrección de conservación del foco con TalkBack](HU12-Conservar-foco-TalkBack)
 
-- [ScannerHU09 · Hernán ·21nov](HU09-Accessibility-Scanner-Hernán): descripción duplicada corregida enPR#125; cinco escaneos posteriores sin sugerencias,5/5 regresiónHU09 aprobadas. Integración pendiente; cobertura acotada.
+- [ScannerHU09 · Hernán ·21nov](HU09-Accessibility-Scanner-Hernán): descripción duplicada corregida enPR#125; cinco escaneos posteriores sin sugerencias,5/5 regresiónHU09 aprobadas. Integrado en develop mediante PR #125. Los escaneos corresponden a HU09.
