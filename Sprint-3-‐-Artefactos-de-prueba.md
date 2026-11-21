@@ -55,3 +55,9 @@ El diseño y la trazabilidad de tareas están en [HU12](HU12-Agregar-músicos-a-
 ## HU12 con lector de pantalla activo
 
 [TalkBack API 29, fuente 100 %/130 %](HU12-TalkBack-en-emulador): dos recorridos aprobados, con capturas, foco y textos del sintetizador. Incluye observación de conservación del foco después de seleccionar.
+
+## Validación de Hernán ·20nov
+
+- [Corte integrado4575bd2:22+2 pruebas aprobadas](Corte-integrado-Hernán-20nov).
+- [TalkBackHU09: salida real y límites pendientes](HU09-TalkBack-Hernán).
+- [Consigna/rúbricaW7-W8 y bloqueo de fechas](Requisitos-Coursera-Sprint-3-verificados).

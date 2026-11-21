@@ -37,3 +37,7 @@ No se encontró en estos pasos un defecto visual que justificara cambiar el cód
 ![Acciones en horizontal al 150 %](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-hernan/accesibilidad-hu09/font-1.5/hu09-05-acciones-horizontal.png)
 
 ![Teclado y formulario](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-hernan/accesibilidad-hu09/hu09-06-teclado.png)
+
+## Actualización20nov
+
+[Diagnóstico posterior con TalkBack activo](HU09-TalkBack-Hernán): ver nombres/roles/identidad y errores al enfocar. Sustituye el pendiente de activación de esta revisión histórica; anuncios automáticos, gestos y Scanner siguen delimitados en el nuevo informe.

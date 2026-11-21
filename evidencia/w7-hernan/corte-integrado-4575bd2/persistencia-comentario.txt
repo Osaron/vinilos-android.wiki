@@ -1,0 +1,7 @@
+ id  |               description               | rating | albumId | collectorId 
+-----+-----------------------------------------+--------+---------+-------------
+ 101 | I love this album of Queen              |      5 |     102 |         101
+ 100 | The most relevant album of Ruben Blades |      5 |     100 |         100
+   1 | HU09 Hernan validacion real 19nov       |      4 |     101 |         100
+(3 rows)
+

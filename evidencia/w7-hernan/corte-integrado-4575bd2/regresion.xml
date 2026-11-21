@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" tests="22" failures="0" errors="0" skipped="0" time="45.225" timestamp="2026-11-21T00:26:53" hostname="localhost">
+  <properties>
+    <property name="device" value="Vinilos_API_35(AVD) - 15" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="esc34_errorAlCargarPermiteReintentar" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="2.463" />
+  <testcase name="esc33_cambiaElColeccionistaYConservaLaBusquedaAlRotar" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="2.347" />
+  <testcase name="esc35_coleccionistaGuardadoQueYaNoExisteSeOlvida" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="0.767" />
+  <testcase name="listaVaciaOlvidaColeccionistaEliminado" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="0.495" />
+  <testcase name="esc32_eligeUnColeccionistaYVuelve" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="1.133" />
+  <testcase name="errorDeCargaConservaColeccionistaActivo" classname="co.edu.uniandes.vinilos.ActiveCollectorSelectionTest" time="0.522" />
+  <testcase name="esc37_pideColeccionistaYPublicaASuNombre" classname="co.edu.uniandes.vinilos.CommentAlbumTest" time="2.672" />
+  <testcase name="esc40_rotarConservaElBorradorYCancelarNoPublica" classname="co.edu.uniandes.vinilos.CommentAlbumTest" time="2.541" />
+  <testcase name="esc36_elDetalleMuestraLosComentarios" classname="co.edu.uniandes.vinilos.CommentAlbumTest" time="1.176" />
+  <testcase name="esc39_errorDelServidorPermiteReintentar" classname="co.edu.uniandes.vinilos.CommentAlbumTest" time="2.542" />
+  <testcase name="esc38_validaAntesDeEnviar" classname="co.edu.uniandes.vinilos.CommentAlbumTest" time="1.922" />
+  <testcase name="selecciona_id_abre_detalle_y_regresa_con_busqueda_conservada" classname="co.edu.uniandes.vinilos.CollectorDetailNavigationTest" time="1.052" />
+  <testcase name="maneja_fallo_y_permite_reintentar" classname="co.edu.uniandes.vinilos.CollectorDetailNavigationTest" time="0.58" />
+  <testcase name="abreConElAlbumDelDetalleYPermiteCambiarlo" classname="co.edu.uniandes.vinilos.AddTrackAlbumSelectionTest" time="3.617" />
+  <testcase name="elFormularioValidoQuedaAsociadoAlIdElegido" classname="co.edu.uniandes.vinilos.AddTrackAlbumSelectionTest" time="3.08" />
+  <testcase name="atrasRegresaAlDetalleSinPublicarNada" classname="co.edu.uniandes.vinilos.AddTrackAlbumSelectionTest" time="1.493" />
+  <testcase name="esc31_respuestaPerdidaNoDuplicaLaCancion" classname="co.edu.uniandes.vinilos.AddTrackEnvioTest" time="2.485" />
+  <testcase name="esc27_guardaYRefrescaElDetalle" classname="co.edu.uniandes.vinilos.AddTrackEnvioTest" time="2.343" />
+  <testcase name="esc29_tocarVariasVecesCreaUnaSolaCancion" classname="co.edu.uniandes.vinilos.AddTrackEnvioTest" time="2.071" />
+  <testcase name="esc28_errorDelServidorPermiteReintentar" classname="co.edu.uniandes.vinilos.AddTrackEnvioTest" time="2.749" />
+  <testcase name="esc30_albumEliminadoPideElegirOtro" classname="co.edu.uniandes.vinilos.AddTrackEnvioTest" time="3.539" />
+  <testcase name="validationAndDraftAfterRecreation" classname="co.edu.uniandes.vinilos.TrackFormTest" time="2.587" />
+</testsuite>

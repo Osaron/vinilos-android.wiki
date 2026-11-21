@@ -1,0 +1,7 @@
+ id  |          name           | duration | albumId 
+-----+-------------------------+----------+---------
+ 101 | Desapariciones          | 6:29     |     100
+ 100 | Decisiones              | 5:05     |     100
+   1 | Prueba HU08 rotacion W6 | 3:45     |     101
+(3 rows)
+
