@@ -18,6 +18,8 @@
 | 29 | 82 | 0 | 6 |
 | 34 | 82 | 0 | 6 |
 
+La [matriz de evidencias del MVP](Matriz-de-evidencias-del-MVP-W8) cruza los reportes de esta ejecución con HU01 a HU08.
+
 ## Verificación de entrega
 
 - [x] Integrar el PR aprobado a main y cotejar el árbol del commit con el árbol probado en CI.

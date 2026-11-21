@@ -4,7 +4,7 @@
 
 | Artefacto | Estado |
 |---|---|
-| Inventario de pruebas | Matriz del candidato en API 21, 29 y 34. Falta conciliar la cobertura por historia con la rúbrica. |
+| Inventario de pruebas | Matriz del candidato en API 21, 29 y 34. La [matriz de evidencias del MVP](Matriz-de-evidencias-del-MVP-W8) detalla suites, casos y pendientes por tipo de prueba. |
 | Scripts / casos de prueba en Espresso | HU12 con cinco escenarios aprobados en API 21, 29 y 34. |
 | Pruebas de reconocimiento aleatorias y de exploración sistemática | Hay exploración documentada para HU12. Queda por localizar el reporte de reconocimiento aleatorio y confirmar el alcance global. |
 | Revisión de accesibilidad | HU09 con Accessibility Scanner y TalkBack. HU12 con recorrido TalkBack y comprobaciones automáticas. Queda por confirmar la cobertura de los demás flujos. |
