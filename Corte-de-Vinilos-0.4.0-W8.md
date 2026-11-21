@@ -1,10 +1,10 @@
 # Corte de Vinilos 0.4.0 · W8
 
-**21 de noviembre de 2026.** CI aprobada. El candidato está en el [PR #127 hacia main](https://github.com/Osaron/vinilos-android/pull/127), pendiente de revisión.
+**21 de noviembre de 2026.** [Release v0.4.0-w8 publicada](https://github.com/Osaron/vinilos-android/releases/tag/v0.4.0-w8) tras aprobar la CI e integrar el [PR #127](https://github.com/Osaron/vinilos-android/pull/127). [Descargar APK](https://github.com/Osaron/vinilos-android/releases/download/v0.4.0-w8/vinilos-v0.4.0-w8-debug.apk).
 
 ## Código y APK
 
-- La ejecución compiló el merge de prueba `4dfc70223bb8d4e7a15323e4c36fe89fff92b4d3`. Su árbol Git coincide con el de la rama del PR. Verificar nuevamente el árbol al integrar a main.
+- La ejecución compiló el merge de prueba `4dfc70223bb8d4e7a15323e4c36fe89fff92b4d3`. Su árbol Git coincide con el de la rama del PR y con el del commit publicado en main, `6d64f34f2042efa98a2e1c307b1eb0ae7861e853`.
 - APK debug 0.4.0, código de versión 5, paquete `co.edu.uniandes.vinilos`, Android 5.0 (API 21) como mínimo. Firma del APK verificada.
 - SHA-256 del artefacto `vinilos-debug`: `2b26ad07a2ba0bfb520904ce2242aaee86c6afa2ffd83f62caaa5ace4e9e85e8`.
 
@@ -20,7 +20,8 @@
 
 ## Verificación de entrega
 
-- [ ] Integrar el PR aprobado a main y cotejar el árbol del commit con el árbol probado en CI.
-- [ ] Crear el tag `v0.4.0-w8` y publicar el APK de CI con su SHA-256.
-- [ ] Descargar el APK publicado, comprobar el SHA-256, instalarlo en API 21 y probar el arranque con BackVynils. El emulador local no arrancó durante la verificación del candidato.
-- [ ] Registrar los enlaces de la release y la descarga en esta página.
+- [x] Integrar el PR aprobado a main y cotejar el árbol del commit con el árbol probado en CI.
+- [x] Crear el tag `v0.4.0-w8` y publicar el APK de CI con su SHA-256.
+- [x] Descargar el APK publicado y comprobar su SHA-256 e identidad binaria con el artefacto de CI.
+- [ ] Instalar el APK descargado en API 21 y probar el arranque con BackVynils. El emulador local no arrancó durante la verificación del candidato.
+- [x] Registrar los enlaces de la release y la descarga en esta página.

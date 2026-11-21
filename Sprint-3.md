@@ -4,7 +4,7 @@
 
 **Historias adicionales (ampliación del MVP):** HU09 y HU10 (Óscar), HU12 (Tibisay) · **HU acumuladas con las adicionales:** 11
 
-El [corte 0.4.0 W8](Corte-de-Vinilos-0.4.0-W8) reúne el resultado de la CI, la identificación del APK candidato y las verificaciones de publicación pendientes.
+El [corte 0.4.0 W8](Corte-de-Vinilos-0.4.0-W8) reúne el resultado de la CI, la release publicada, la descarga del APK y la comprobación pendiente de instalación.
 
 ## Subsecciones
 
