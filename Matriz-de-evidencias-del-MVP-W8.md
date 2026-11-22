@@ -46,3 +46,5 @@ Comparación del 22 de noviembre entre `main` (`1be386e`) y `develop` (`f915d34`
 | Calidad | Regresión del MVP en API 21, 29 y 34 y validaciones con BackVynils y Accessibility Scanner en cortes identificados arriba. | Enlazar reconocimiento aleatorio y exploración sistemática del MVP. Asociar los defectos reproducibles a issues. Ejecutar CI sobre el corte final y repetir instalación, catálogo y detalle con el APK descargado. |
 
 [Requisitos de Coursera](Requisitos-Coursera-Sprint-3-verificados) · [Plan y evidencias del Sprint 3](Sprint-3) · [Actas](Actas-de-reunión)
+
+[Perfilamiento, exploración sistemática y reconocimiento aleatorio del MVP](Perfilamiento-y-exploración-del-MVP-W8).

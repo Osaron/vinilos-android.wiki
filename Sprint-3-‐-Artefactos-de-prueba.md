@@ -96,3 +96,5 @@ Dos corridas en un emulador Pixel 6 (API 34):
 **Limitaciones:** una corrida por fecha en un emulador. En la CI la prueba pasa en API 21, 29 y 34, pero los valores quedan en los artefactos de cada ejecución y no en el log del job.
 
 - [Regresión integrada deHernán ·22nov](Regresión-Hernán-develop-22nov): developf915d34,168JVM ejecutadas sinfallos(7opt-inomitidas),22/22condobles y3/3HTTP realesHU06/HU08/HU09,con7capturas ySQL. No correspondealAPKpublicadov0.4.0-w8.
+
+[Perfilamiento, exploración sistemática y reconocimiento aleatorio del MVP](Perfilamiento-y-exploración-del-MVP-W8).
