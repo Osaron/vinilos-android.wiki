@@ -12,7 +12,7 @@ APK debug con URL devalidación3001. SHA256: `71f66340b30d542f2370fb62e87e68530e
 
 | Conjunto | Resultado | Evidencia |
 |---|---|---|
-| Unitarias JVM |175 casos,sin fallos reportados|unitarias-resumen.json yregresion.log|
+| Unitarias JVM |168 ejecutados sin fallos;7omitidos de175registrados|unitarias-resumen.json yregresion.log|
 | Lint ycompilación deAPK/app de pruebas |BUILD SUCCESSFUL|regresion.log|
 | Regresión conrepositorios controlados |22/22,cero fallos/errores/omitidas|regresion.xml|
 | RecorridosconHTTP/BackVynilsreal aislado |3/3,cero fallos/errores/omitidas|backend-real.xml/log|
@@ -51,3 +51,7 @@ Todas las capturas anteriores fueron abiertas e inspeccionadas. No se observaron
 - [x] Retirar testtemporal ycerrar recursosaislados.
 - [x] Publicar informe ysincronizarpaquetedelEscritorio.
 - [ ] Siguiente tarea:TalkBackHU09automático/gestos oexploración sistemática/reconocimiento.
+
+### Conteo JVM y omisiones
+
+Los XML registran175casos: **168ejecutados sinfallos y7omitidos**. Las omisiones son3de`TrackBackendRealTest`(requieren`BACKVYNILS_URL`)y4de`BandMusicianBackendRealTest`(requieren`HU12_REAL_URL`), configurados como opt-in. No se presentan como aprobados. Las3 pruebas instrumentadas reales deeste informe sí se ejecutaron contraBackVynils aislado; no son las7omitidas. Los22 casos instrumentados con dobles no tuvieron omisiones.

@@ -52,4 +52,4 @@ Pendiente: integrar la corrección de #118, revisar el corte integrado final, re
 
 [Persistencia en base temporal](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-hernan/hu09/persistencia-db.txt) · [resultado HU09 real](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-hernan/hu09/backend-real.xml) · [regresión HU06/HU08](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-hernan/hu09/regresion-hu06-hu08.xml).
 
-- [Regresión integrada deHernán ·22nov](Regresión-Hernán-develop-22nov): developf915d34,175unitarias sinfallos,22/22condobles y3/3HTTP realesHU06/HU08/HU09,con7capturas ySQL. No correspondealAPKpublicadov0.4.0-w8.
+- [Regresión integrada deHernán ·22nov](Regresión-Hernán-develop-22nov): developf915d34,168JVM ejecutadas sinfallos(7opt-inomitidas),22/22condobles y3/3HTTP realesHU06/HU08/HU09,con7capturas ySQL. No correspondealAPKpublicadov0.4.0-w8.

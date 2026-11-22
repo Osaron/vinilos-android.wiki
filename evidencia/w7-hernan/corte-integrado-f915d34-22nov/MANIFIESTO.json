@@ -15,5 +15,8 @@
     "skipped": 0
   },
   "backend_image_id": "sha256:518d86b7334fc963808093ac2696ac4678809094bef0ea8b081f69540fc5c29b",
-  "backend_local_source_reference": "7178f83662022904dc9e88b8a2292568954b56cf (referencia local; no se afirma igualdad exacta con la imagen preexistente)"
+  "backend_local_source_reference": "7178f83662022904dc9e88b8a2292568954b56cf (referencia local; no se afirma igualdad exacta con la imagen preexistente)",
+  "unit_executed": 168,
+  "unit_skipped": 7,
+  "unit_skip_reason": "3 TrackBackendRealTest sin BACKVYNILS_URL y4 BandMusicianBackendRealTest sin HU12_REAL_URL; son opt-in, no se presentan como aprobados"
 }
