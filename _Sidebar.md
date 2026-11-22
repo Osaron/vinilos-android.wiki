@@ -42,6 +42,7 @@
   - [[Diseño arquitectónico|Sprint 3 ‐ Diseño arquitectónico]]
   - [[Estrategia de pruebas|Sprint 3 ‐ Estrategia de pruebas]]
   - [[Artefactos de prueba|Sprint 3 ‐ Artefactos de prueba]]
+  - [[Análisis de accesibilidad|Sprint 3 ‐ Análisis de accesibilidad]]
   - [[Retrospectiva|Sprint 3 ‐ Retrospectiva]]
   - [[Gráfica de velocidad|Estimación y velocidad de la Iteración 3]]
 
