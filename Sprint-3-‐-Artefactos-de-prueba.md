@@ -7,7 +7,7 @@
 | Inventario de pruebas | Matriz del candidato en API 21, 29 y 34. La [matriz de evidencias del MVP](Matriz-de-evidencias-del-MVP-W8) detalla suites, casos y pendientes por tipo de prueba. |
 | Scripts / casos de prueba en Espresso | HU12 con cinco escenarios aprobados en API 21, 29 y 34. |
 | Pruebas de reconocimiento aleatorias y de exploración sistemática | Hay exploración documentada para HU12. Queda por localizar el reporte de reconocimiento aleatorio y confirmar el alcance global. |
-| Revisión de accesibilidad | HU09 con Accessibility Scanner y TalkBack. HU12 con recorrido TalkBack y comprobaciones automáticas. Queda por confirmar la cobertura de los demás flujos. |
+| Revisión de accesibilidad | HU09 con Accessibility Scanner y TalkBack. HU12 con recorrido TalkBack y comprobaciones automáticas. Queda por confirmar la cobertura de los demás flujos. **Actualización 21 nov:** el [análisis de accesibilidad](Sprint-3-‐-Análisis-de-accesibilidad) cubre todas las historias con Accessibility Scanner (16 pantallas y estados, capturas en el repositorio) y una prueba automática en la CI; hallazgos en los issues #131–#136, corregidos en el [PR #129](https://github.com/Osaron/vinilos-android/pull/129). |
 | Reportes de defectos | HU12 registra corrección de cierre al confirmar en API 21. |
 | Análisis de desempeño | Hay mediciones de [HU04 y HU06](Perfilamiento-HU04-y-HU06-issue-52) y [HU12](HU12-Calidad-en-emulador). Falta consolidar el plan y los resultados por historia. |
 
