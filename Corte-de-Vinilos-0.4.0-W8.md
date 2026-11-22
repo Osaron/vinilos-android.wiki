@@ -27,3 +27,10 @@ La [matriz de evidencias del MVP](Matriz-de-evidencias-del-MVP-W8) cruza los rep
 - [x] Descargar el APK publicado y comprobar su SHA-256 e identidad binaria con el artefacto de CI.
 - [ ] Instalar el APK descargado en API 21 y probar el arranque con BackVynils. El emulador local no arrancó durante la verificación del candidato.
 - [x] Registrar los enlaces de la release y la descarga en esta página.
+
+
+## Candidato posterior del 22 de noviembre
+
+El candidato de develop `f915d34` incorpora accesibilidad, perfilamiento de HU09/HU10 y el ícono nuevo. Su árbol coincide con el merge de prueba `52ffb79` de la [CI del PR #129](https://github.com/Osaron/vinilos-android/actions/runs/45063258773), que aprobó API 21, 29 y 34.
+
+El artefacto `vinilos-debug` de esa ejecución declara versión 0.4.0 (5), minSdk 21 y SHA-256 `c1a9b9ad389b31e7a0614dec68b0963f00be823cbfbdb8ae653e16ae329b4e9c`. Para adoptar este corte en la entrega queda confirmar el alcance del equipo, integrar a main y publicar un tag nuevo con el APK verificado. [Matriz del MVP](Matriz-de-evidencias-del-MVP-W8).
