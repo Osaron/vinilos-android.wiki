@@ -25,3 +25,5 @@ Pendiente: revisión y merge del PR #119, repetir humo del corte que se publique
 ![Canción guardada en el álbum elegido](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-hernan/hu08/guardado-real.png)
 
 [Resultado real HU08](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-hernan/hu08/backend-real.xml) · [Regresión PR #119](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-hernan/hu08/regresion-pr119.xml).
+
+- [Regresión integrada deHernán ·22nov](Regresión-Hernán-develop-22nov): developf915d34,175unitarias sinfallos,22/22condobles y3/3HTTP realesHU06/HU08/HU09,con7capturas ySQL. No correspondealAPKpublicadov0.4.0-w8.

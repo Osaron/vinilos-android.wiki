@@ -1,0 +1,19 @@
+{
+  "code_sha": "f915d34dac51568040675451d891361c5f03df4e",
+  "branch": "review/sprint3-integrado-hernan",
+  "api": 35,
+  "avd": "Vinilos_API_35",
+  "backend": "isolated localhost3001; emulator10.0.2.2:3001",
+  "apk_sha256": "71f66340b30d542f2370fb62e87e68530e02706b42ccf579f3331cb47a5108c7",
+  "unit_test_count": 175,
+  "instrumented_regression_count": 22,
+  "not_release_apk": true,
+  "real_backend_tests": {
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "backend_image_id": "sha256:518d86b7334fc963808093ac2696ac4678809094bef0ea8b081f69540fc5c29b",
+  "backend_local_source_reference": "7178f83662022904dc9e88b8a2292568954b56cf (referencia local; no se afirma igualdad exacta con la imagen preexistente)"
+}

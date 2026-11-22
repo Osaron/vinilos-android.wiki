@@ -1,0 +1,188 @@
+[
+  {
+    "suite": "co.edu.uniandes.vinilos.AlbumSelectionViewModelTest",
+    "tests": 7,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.CollectorCatalogViewModelTest",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.BandMusicianServiceAdapterTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.AlbumCreationServiceAdapterTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.CollectorDetailViewModelTest",
+    "tests": 2,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.CreateAlbumViewModelTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest",
+    "tests": 13,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ArtistCatalogViewModelTest",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.AlbumCatalogViewModelTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.TrackServiceAdapterTest",
+    "tests": 12,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ArtistDetailServiceAdapterTest",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.CommentServiceAdapterTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.MusicianSelectionViewModelTest",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.DetailMappingDispatcherTest",
+    "tests": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.AlbumFormValidatorTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.data.ActiveCollectorStoreTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.CollectorServiceAdapterTest",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.FavoriteArtistServiceAdapterTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.BandMusicianBackendRealTest",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.AlbumServiceAdapterTest",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.LegacyImageTlsTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.FakeTrackAssociationRepositoryTest",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ArtistServiceAdapterTest",
+    "tests": 7,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.AddTrackViewModelTest",
+    "tests": 11,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ui.comments.AlbumCommentsViewModelTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.AlbumDetailViewModelTest",
+    "tests": 2,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ArtistDetailViewModelTest",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest",
+    "tests": 14,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.TrackBackendRealTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ui.tracks.TrackFormTest",
+    "tests": 2,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.CollectorDetailServiceAdapterTest",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0
+  }
+]

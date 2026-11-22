@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.ArtistServiceAdapterTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:47" hostname="MacBook-Air-de-Hernan.local" time="0.126">
+  <properties/>
+  <testcase name="fallo http de musicos permite reintentar la consulta completa" classname="co.edu.uniandes.vinilos.ArtistServiceAdapterTest" time="0.013"/>
+  <testcase name="combina musicos y bandas conservando tipo e id" classname="co.edu.uniandes.vinilos.ArtistServiceAdapterTest" time="0.009"/>
+  <testcase name="propaga corte de red sin convertirlo en catalogo vacio" classname="co.edu.uniandes.vinilos.ArtistServiceAdapterTest" time="0.008"/>
+  <testcase name="fallo en bandas no publica un listado parcial de musicos" classname="co.edu.uniandes.vinilos.ArtistServiceAdapterTest" time="0.019"/>
+  <testcase name="bandas siguen disponibles cuando no hay musicos" classname="co.edu.uniandes.vinilos.ArtistServiceAdapterTest" time="0.011"/>
+  <testcase name="rechaza identidades invalidas para no navegar a otro artista" classname="co.edu.uniandes.vinilos.ArtistServiceAdapterTest" time="0.053"/>
+  <testcase name="dos respuestas vacias producen catalogo vacio" classname="co.edu.uniandes.vinilos.ArtistServiceAdapterTest" time="0.013"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

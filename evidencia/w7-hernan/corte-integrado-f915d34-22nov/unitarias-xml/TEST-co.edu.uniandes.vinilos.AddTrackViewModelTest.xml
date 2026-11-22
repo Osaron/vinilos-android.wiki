@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.AddTrackViewModelTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:46" hostname="MacBook-Air-de-Hernan.local" time="0.16">
+  <properties/>
+  <testcase name="rechazo error del servidor o respuesta invalida permiten reintentar" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.129"/>
+  <testcase name="un error inesperado tambien deja reintentar" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.005"/>
+  <testcase name="si el album ya no existe pide elegir otro y guarda en el nuevo" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.008"/>
+  <testcase name="descartar el aviso no borra un exito ni interrumpe un envio" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.003"/>
+  <testcase name="sin red y sin la cancion en el album se puede reintentar" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.001"/>
+  <testcase name="guarda en el album elegido e indica cual detalle refrescar" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.002"/>
+  <testcase name="respuesta perdida con la cancion ya en el album no reenvia sola" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.003"/>
+  <testcase name="mientras envia muestra el estado de guardado" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.001"/>
+  <testcase name="sin album valido no envia nada" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.002"/>
+  <testcase name="respuesta perdida sin poder consultar el album queda sin confirmar" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.004"/>
+  <testcase name="pulsaciones repetidas y envios despues de guardar crean una sola cancion" classname="co.edu.uniandes.vinilos.AddTrackViewModelTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

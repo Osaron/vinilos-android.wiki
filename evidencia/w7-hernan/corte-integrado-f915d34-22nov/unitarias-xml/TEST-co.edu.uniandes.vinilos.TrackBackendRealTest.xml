@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.TrackBackendRealTest" tests="3" skipped="3" failures="0" errors="0" timestamp="2026-11-22T21:43:48" hostname="MacBook-Air-de-Hernan.local" time="0.001">
+  <properties/>
+  <testcase name="informaAlbumInexistente" classname="co.edu.uniandes.vinilos.TrackBackendRealTest" time="0.001">
+    <skipped/>
+  </testcase>
+  <testcase name="elBackendRechazaUnaCancionSinDuracion" classname="co.edu.uniandes.vinilos.TrackBackendRealTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="asociaLaCancionAlAlbumElegidoYApareceEnSusCanciones" classname="co.edu.uniandes.vinilos.TrackBackendRealTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

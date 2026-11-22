@@ -1,0 +1,5 @@
+ id |         description         | rating | albumId | collectorId 
+----+-----------------------------+--------+---------+-------------
+  1 | HU09 Hernan integrado 22nov |      4 |     101 |         100
+(1 row)
+

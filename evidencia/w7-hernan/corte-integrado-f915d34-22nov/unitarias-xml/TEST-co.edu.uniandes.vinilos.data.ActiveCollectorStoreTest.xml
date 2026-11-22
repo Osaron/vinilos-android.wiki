@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.data.ActiveCollectorStoreTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:49" hostname="MacBook-Air-de-Hernan.local" time="0.003">
+  <properties/>
+  <testcase name="cambiar de coleccionista reemplaza al anterior" classname="co.edu.uniandes.vinilos.data.ActiveCollectorStoreTest" time="0.002"/>
+  <testcase name="la eleccion persiste para una nueva instancia de la app" classname="co.edu.uniandes.vinilos.data.ActiveCollectorStoreTest" time="0.0"/>
+  <testcase name="olvidar el coleccionista lo borra tambien de lo guardado" classname="co.edu.uniandes.vinilos.data.ActiveCollectorStoreTest" time="0.0"/>
+  <testcase name="datos guardados incompletos o invalidos no cuentan como coleccionista" classname="co.edu.uniandes.vinilos.data.ActiveCollectorStoreTest" time="0.0"/>
+  <testcase name="un coleccionista activo necesita id y nombre reales" classname="co.edu.uniandes.vinilos.data.ActiveCollectorStoreTest" time="0.001"/>
+  <testcase name="en memoria empieza sin coleccionista y permite elegir, cambiar y olvidar" classname="co.edu.uniandes.vinilos.data.ActiveCollectorStoreTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

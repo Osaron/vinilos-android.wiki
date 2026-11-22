@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.ui.comments.AlbumCommentsViewModelTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:49" hostname="MacBook-Air-de-Hernan.local" time="0.007">
+  <properties/>
+  <testcase name="si falla informa y al reintentar recupera" classname="co.edu.uniandes.vinilos.ui.comments.AlbumCommentsViewModelTest" time="0.004"/>
+  <testcase name="al recargar conserva los comentarios mientras llega la respuesta" classname="co.edu.uniandes.vinilos.ui.comments.AlbumCommentsViewModelTest" time="0.002"/>
+  <testcase name="carga los comentarios del album indicado" classname="co.edu.uniandes.vinilos.ui.comments.AlbumCommentsViewModelTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

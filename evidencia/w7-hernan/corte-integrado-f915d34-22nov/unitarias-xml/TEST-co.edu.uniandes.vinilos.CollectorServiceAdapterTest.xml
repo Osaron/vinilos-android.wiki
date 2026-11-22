@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.CollectorServiceAdapterTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:48" hostname="MacBook-Air-de-Hernan.local" time="0.102">
+  <properties/>
+  <testcase name="propaga error http y permite recuperarse" classname="co.edu.uniandes.vinilos.CollectorServiceAdapterTest" time="0.016"/>
+  <testcase name="rechaza identidad invalida antes de navegar" classname="co.edu.uniandes.vinilos.CollectorServiceAdapterTest" time="0.036"/>
+  <testcase name="fallo de red no se convierte en catalogo vacio" classname="co.edu.uniandes.vinilos.CollectorServiceAdapterTest" time="0.018"/>
+  <testcase name="consulta ruta y adapta datos sin exponer relaciones del transporte" classname="co.edu.uniandes.vinilos.CollectorServiceAdapterTest" time="0.008"/>
+  <testcase name="normaliza campos opcionales y permite lista vacia" classname="co.edu.uniandes.vinilos.CollectorServiceAdapterTest" time="0.023"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

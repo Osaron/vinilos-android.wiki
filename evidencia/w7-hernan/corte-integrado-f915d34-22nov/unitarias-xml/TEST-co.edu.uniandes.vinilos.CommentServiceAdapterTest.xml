@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.CommentServiceAdapterTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:48" hostname="MacBook-Air-de-Hernan.local" time="0.065">
+  <properties/>
+  <testcase name="propaga el 404 de album o coleccionista inexistente sin reintentar" classname="co.edu.uniandes.vinilos.CommentServiceAdapterTest" time="0.03"/>
+  <testcase name="la falta de red llega como IOException para permitir reintentar" classname="co.edu.uniandes.vinilos.CommentServiceAdapterTest" time="0.008"/>
+  <testcase name="propaga el 400 de datos invalidos" classname="co.edu.uniandes.vinilos.CommentServiceAdapterTest" time="0.01"/>
+  <testcase name="transforma la respuesta 200 en el comentario guardado" classname="co.edu.uniandes.vinilos.CommentServiceAdapterTest" time="0.006"/>
+  <testcase name="envia POST al album correcto con texto calificacion y coleccionista" classname="co.edu.uniandes.vinilos.CommentServiceAdapterTest" time="0.005"/>
+  <testcase name="lista los comentarios del album y descarta los incompletos" classname="co.edu.uniandes.vinilos.CommentServiceAdapterTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

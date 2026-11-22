@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.BandMusicianServiceAdapterTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:47" hostname="MacBook-Air-de-Hernan.local" time="1.064">
+  <properties/>
+  <testcase name="propagaElFalloDeRedSinReintentar" classname="co.edu.uniandes.vinilos.BandMusicianServiceAdapterTest" time="1.02"/>
+  <testcase name="rechazaIdentificadoresInvalidosSinEnviar" classname="co.edu.uniandes.vinilos.BandMusicianServiceAdapterTest" time="0.002"/>
+  <testcase name="consultaIntegrantesParaFiltrarLaSeleccion" classname="co.edu.uniandes.vinilos.BandMusicianServiceAdapterTest" time="0.008"/>
+  <testcase name="conservaElCodigoHttpParaLaPantalla" classname="co.edu.uniandes.vinilos.BandMusicianServiceAdapterTest" time="0.013"/>
+  <testcase name="asociaLaBandaYElMusicoCorrectosSinCuerpo" classname="co.edu.uniandes.vinilos.BandMusicianServiceAdapterTest" time="0.005"/>
+  <testcase name="rechazaUnaBandaOUnMusicoDiferenteEnLaRespuesta" classname="co.edu.uniandes.vinilos.BandMusicianServiceAdapterTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[nov. 22, 2026 4:43:48 P. M. okhttp3.mockwebserver.MockWebServer$SocketHandler handle
+ADVERTENCIA: MockWebServer[53581] connection from /127.0.0.1 didn't make a request
+]]></system-err>
+</testsuite>

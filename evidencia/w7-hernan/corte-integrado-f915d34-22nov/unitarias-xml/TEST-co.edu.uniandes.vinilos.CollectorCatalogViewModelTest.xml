@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.CollectorCatalogViewModelTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:48" hostname="MacBook-Air-de-Hernan.local" time="0.009">
+  <properties/>
+  <testcase name="seleccion conserva el id y rechaza uno inexistente" classname="co.edu.uniandes.vinilos.CollectorCatalogViewModelTest" time="0.004"/>
+  <testcase name="carga y busca sin distinguir tildes o mayusculas" classname="co.edu.uniandes.vinilos.CollectorCatalogViewModelTest" time="0.002"/>
+  <testcase name="catalogo vacio no es error" classname="co.edu.uniandes.vinilos.CollectorCatalogViewModelTest" time="0.001"/>
+  <testcase name="elimina seleccion si desaparece del catalogo" classname="co.edu.uniandes.vinilos.CollectorCatalogViewModelTest" time="0.001"/>
+  <testcase name="error permite reintento sin duplicar peticiones en curso" classname="co.edu.uniandes.vinilos.CollectorCatalogViewModelTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

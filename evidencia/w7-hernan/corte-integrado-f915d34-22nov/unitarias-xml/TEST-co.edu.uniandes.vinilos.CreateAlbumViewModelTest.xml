@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.CreateAlbumViewModelTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:48" hostname="MacBook-Air-de-Hernan.local" time="0.01">
+  <properties/>
+  <testcase name="mientras envia no se puede editar el formulario" classname="co.edu.uniandes.vinilos.CreateAlbumViewModelTest" time="0.003"/>
+  <testcase name="si falla conserva los datos y permite reintentar" classname="co.edu.uniandes.vinilos.CreateAlbumViewModelTest" time="0.001"/>
+  <testcase name="envia el album valido y entrega el album creado" classname="co.edu.uniandes.vinilos.CreateAlbumViewModelTest" time="0.001"/>
+  <testcase name="pulsaciones repetidas durante el envio crean un solo album" classname="co.edu.uniandes.vinilos.CreateAlbumViewModelTest" time="0.002"/>
+  <testcase name="con errores no envia la solicitud y muestra los errores" classname="co.edu.uniandes.vinilos.CreateAlbumViewModelTest" time="0.001"/>
+  <testcase name="despues del primer intento los errores se actualizan al corregir" classname="co.edu.uniandes.vinilos.CreateAlbumViewModelTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

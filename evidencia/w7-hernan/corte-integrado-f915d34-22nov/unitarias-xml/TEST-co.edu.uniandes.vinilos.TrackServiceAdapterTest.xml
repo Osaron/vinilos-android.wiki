@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.TrackServiceAdapterTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:48" hostname="MacBook-Air-de-Hernan.local" time="0.083">
+  <properties/>
+  <testcase name="el 404 indica que el album ya no existe" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.007"/>
+  <testcase name="rechaza un cuerpo que no es JSON de cancion" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.008"/>
+  <testcase name="el 400 se informa como rechazo y no se reintenta" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.005"/>
+  <testcase name="rechaza una respuesta sin identificador" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.006"/>
+  <testcase name="la conexion cortada se informa como resultado incierto sin reintentar" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.006"/>
+  <testcase name="rechaza la cancion asociada a otro album" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.01"/>
+  <testcase name="no envia nada con un album invalido o campos vacios" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.002"/>
+  <testcase name="envia POST al album elegido con nombre y duracion recortados" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.005"/>
+  <testcase name="acepta una respuesta sin el album embebido" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.007"/>
+  <testcase name="consulta las canciones del album para revisar un envio incierto" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.007"/>
+  <testcase name="transforma la respuesta 200 en la cancion guardada" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.012"/>
+  <testcase name="el 5xx se informa como falla del servidor" classname="co.edu.uniandes.vinilos.TrackServiceAdapterTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[nov. 22, 2026 4:43:48 P. M. okhttp3.mockwebserver.MockWebServer$SocketHandler handle
+ADVERTENCIA: MockWebServer[53662] connection from /127.0.0.1 didn't make a request
+]]></system-err>
+</testsuite>

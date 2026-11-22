@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:49" hostname="MacBook-Air-de-Hernan.local" time="0.025">
+  <properties/>
+  <testcase name="pulsaciones repetidas y envios despues de guardar crean un solo comentario" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.004"/>
+  <testcase name="respuesta perdida con el comentario ya guardado no reenvia sola" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.003"/>
+  <testcase name="al corregir un campo su error desaparece" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.002"/>
+  <testcase name="sin red y sin el comentario en el album se puede reintentar" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.002"/>
+  <testcase name="el mismo texto de otro coleccionista no cuenta como guardado" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.001"/>
+  <testcase name="cambiar de coleccionista antes de publicar usa el nuevo" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.002"/>
+  <testcase name="errores del backend conservan el borrador y permiten reintentar" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.003"/>
+  <testcase name="sin coleccionista activo no envia y lo pide" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.002"/>
+  <testcase name="publica una vez a nombre del coleccionista activo con el texto recortado" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.001"/>
+  <testcase name="descartar el aviso no borra un exito" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.0"/>
+  <testcase name="respuesta perdida sin poder consultar el album queda sin confirmar" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.003"/>
+  <testcase name="sin texto ni calificacion no envia y marca ambos campos" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.002"/>
+  <testcase name="el borrador sobrevive a la recreacion del ViewModel" classname="co.edu.uniandes.vinilos.ui.comments.CommentAlbumViewModelTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

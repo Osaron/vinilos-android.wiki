@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.AlbumSelectionViewModelTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:46" hostname="MacBook-Air-de-Hernan.local" time="0.021">
+  <properties/>
+  <testcase name="informa catalogo vacio" classname="co.edu.uniandes.vinilos.AlbumSelectionViewModelTest" time="0.009"/>
+  <testcase name="abre con el album del detalle preseleccionado" classname="co.edu.uniandes.vinilos.AlbumSelectionViewModelTest" time="0.002"/>
+  <testcase name="pide elegir otro album si el preseleccionado ya no existe" classname="co.edu.uniandes.vinilos.AlbumSelectionViewModelTest" time="0.002"/>
+  <testcase name="cambia el album antes del envio y conserva el ID aunque el titulo se repita" classname="co.edu.uniandes.vinilos.AlbumSelectionViewModelTest" time="0.002"/>
+  <testcase name="ignora un ID que no esta en el catalogo" classname="co.edu.uniandes.vinilos.AlbumSelectionViewModelTest" time="0.002"/>
+  <testcase name="si falla la carga permite reintentar sin perder el album elegido" classname="co.edu.uniandes.vinilos.AlbumSelectionViewModelTest" time="0.003"/>
+  <testcase name="conserva la seleccion al recrear la pantalla" classname="co.edu.uniandes.vinilos.AlbumSelectionViewModelTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

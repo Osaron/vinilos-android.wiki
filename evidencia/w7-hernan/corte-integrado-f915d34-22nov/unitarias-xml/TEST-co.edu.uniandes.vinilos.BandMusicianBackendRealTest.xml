@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.BandMusicianBackendRealTest" tests="4" skipped="4" failures="0" errors="0" timestamp="2026-11-22T21:43:47" hostname="MacBook-Air-de-Hernan.local" time="0.001">
+  <properties/>
+  <testcase name="confirmaElCambioDeBandaAnterior" classname="co.edu.uniandes.vinilos.BandMusicianBackendRealTest" time="0.001">
+    <skipped/>
+  </testcase>
+  <testcase name="devuelve404ParaUnaBandaInexistente" classname="co.edu.uniandes.vinilos.BandMusicianBackendRealTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="devuelve404ParaUnMusicoInexistente" classname="co.edu.uniandes.vinilos.BandMusicianBackendRealTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="asociaElMusicoSoloALaBandaElegida" classname="co.edu.uniandes.vinilos.BandMusicianBackendRealTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

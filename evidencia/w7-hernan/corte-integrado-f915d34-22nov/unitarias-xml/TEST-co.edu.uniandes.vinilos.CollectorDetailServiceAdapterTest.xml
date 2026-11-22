@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.CollectorDetailServiceAdapterTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:48" hostname="MacBook-Air-de-Hernan.local" time="0.027">
+  <properties/>
+  <testcase name="rechaza id distinto al solicitado" classname="co.edu.uniandes.vinilos.CollectorDetailServiceAdapterTest" time="0.011"/>
+  <testcase name="consulta el id seleccionado y adapta relaciones reales" classname="co.edu.uniandes.vinilos.CollectorDetailServiceAdapterTest" time="0.006"/>
+  <testcase name="normaliza relaciones opcionales vacias" classname="co.edu.uniandes.vinilos.CollectorDetailServiceAdapterTest" time="0.005"/>
+  <testcase name="propaga el 404 del coleccionista" classname="co.edu.uniandes.vinilos.CollectorDetailServiceAdapterTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

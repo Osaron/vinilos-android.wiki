@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.FakeTrackAssociationRepositoryTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:48" hostname="MacBook-Air-de-Hernan.local" time="0.004">
+  <properties/>
+  <testcase name="mantiene pendiente la solicitud hasta liberarla" classname="co.edu.uniandes.vinilos.FakeTrackAssociationRepositoryTest" time="0.002"/>
+  <testcase name="informa album inexistente" classname="co.edu.uniandes.vinilos.FakeTrackAssociationRepositoryTest" time="0.001"/>
+  <testcase name="simula un fallo programado y luego responde normal" classname="co.edu.uniandes.vinilos.FakeTrackAssociationRepositoryTest" time="0.0"/>
+  <testcase name="guarda la cancion solo en el album pedido" classname="co.edu.uniandes.vinilos.FakeTrackAssociationRepositoryTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

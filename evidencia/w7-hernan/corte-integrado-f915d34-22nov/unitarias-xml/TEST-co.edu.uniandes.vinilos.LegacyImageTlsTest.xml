@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.LegacyImageTlsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:48" hostname="MacBook-Air-de-Hernan.local" time="0.396">
+  <properties/>
+  <testcase name="rejectsCertificateSignedByUnknownRoot" classname="co.edu.uniandes.vinilos.LegacyImageTlsTest" time="0.23"/>
+  <testcase name="acceptsCertificateSignedByAdditionalRoot" classname="co.edu.uniandes.vinilos.LegacyImageTlsTest" time="0.109"/>
+  <testcase name="rejectsWrongHostnameEvenWithTrustedRoot" classname="co.edu.uniandes.vinilos.LegacyImageTlsTest" time="0.056"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

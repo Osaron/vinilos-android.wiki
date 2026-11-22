@@ -1,0 +1,5 @@
+ id |            name             | duration | albumId 
+----+-----------------------------+----------+---------
+  1 | HU08 Hernan integrado 22nov | 3:45     |     101
+(1 row)
+

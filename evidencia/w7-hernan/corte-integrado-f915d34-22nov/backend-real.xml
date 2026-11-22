@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="co.edu.uniandes.vinilos.ValidacionIntegradaReal22NovTest" tests="3" failures="0" errors="0" skipped="0" time="16.148" timestamp="2026-11-22T21:45:36" hostname="localhost">
+  <properties>
+    <property name="device" value="Vinilos_API_35(AVD) - 15" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="hu09ValidacionIdentidadBorradorYComentarioPersistido" classname="co.edu.uniandes.vinilos.ValidacionIntegradaReal22NovTest" time="5.927" />
+  <testcase name="hu08AlbumElegidoBorradorRotacionYPersistencia" classname="co.edu.uniandes.vinilos.ValidacionIntegradaReal22NovTest" time="5.885" />
+  <testcase name="hu06IdentidadContenidoYBusquedaAlVolver" classname="co.edu.uniandes.vinilos.ValidacionIntegradaReal22NovTest" time="3.677" />
+</testsuite>

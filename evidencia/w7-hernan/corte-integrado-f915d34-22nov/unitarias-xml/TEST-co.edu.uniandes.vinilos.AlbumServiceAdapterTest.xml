@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.AlbumServiceAdapterTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:46" hostname="MacBook-Air-de-Hernan.local" time="0.046">
+  <properties/>
+  <testcase name="consulta el detalle por id y transforma tracks" classname="co.edu.uniandes.vinilos.AlbumServiceAdapterTest" time="0.01"/>
+  <testcase name="rechaza registros sin id para no navegar al album incorrecto" classname="co.edu.uniandes.vinilos.AlbumServiceAdapterTest" time="0.006"/>
+  <testcase name="rechaza detalle cuyo id no corresponde al solicitado" classname="co.edu.uniandes.vinilos.AlbumServiceAdapterTest" time="0.006"/>
+  <testcase name="consulta albums y transforma la respuesta real de transporte" classname="co.edu.uniandes.vinilos.AlbumServiceAdapterTest" time="0.016"/>
+  <testcase name="propaga error http para que la vista permita reintentar" classname="co.edu.uniandes.vinilos.AlbumServiceAdapterTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

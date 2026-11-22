@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:49" hostname="MacBook-Air-de-Hernan.local" time="0.02">
+  <properties/>
+  <testcase name="respuesta perdida sin poder consultar queda sin confirmar" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.005"/>
+  <testcase name="agregar mientras se consulta espera la consulta y no duplica" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.002"/>
+  <testcase name="consulta si ya es favorito del coleccionista activo" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.001"/>
+  <testcase name="un musico se agrega con su tipo" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.001"/>
+  <testcase name="sin red y sin el artista en favoritos se puede reintentar" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.001"/>
+  <testcase name="sin coleccionista no envia y pide elegir uno" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.001"/>
+  <testcase name="si la consulta falla igual permite agregar" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.0"/>
+  <testcase name="al cambiar de coleccionista se consulta de nuevo y se olvida el aviso anterior" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.001"/>
+  <testcase name="pulsaciones repetidas crean un solo favorito" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.001"/>
+  <testcase name="si ya es favorito no lo agrega de nuevo" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.001"/>
+  <testcase name="respuesta perdida con el artista ya en favoritos cuenta como agregado" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.002"/>
+  <testcase name="agrega una banda por su ruta a nombre del coleccionista activo" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.0"/>
+  <testcase name="al elegir coleccionista despues de pedirlo se puede agregar de inmediato" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.001"/>
+  <testcase name="errores del backend permiten reintentar" classname="co.edu.uniandes.vinilos.ui.favorites.FavoriteArtistViewModelTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

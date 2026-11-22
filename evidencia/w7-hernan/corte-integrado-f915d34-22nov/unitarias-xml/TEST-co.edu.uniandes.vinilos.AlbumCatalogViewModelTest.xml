@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.AlbumCatalogViewModelTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-22T21:43:46" hostname="MacBook-Air-de-Hernan.local" time="0.018">
+  <properties/>
+  <testcase name="carga catalogo y busca por artista sin distinguir acentos" classname="co.edu.uniandes.vinilos.AlbumCatalogViewModelTest" time="0.013"/>
+  <testcase name="catalogo vacio termina la carga sin convertirse en error" classname="co.edu.uniandes.vinilos.AlbumCatalogViewModelTest" time="0.003"/>
+  <testcase name="error permite reintentar y no duplica solicitudes en curso" classname="co.edu.uniandes.vinilos.AlbumCatalogViewModelTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
