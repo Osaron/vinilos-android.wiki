@@ -1,6 +1,6 @@
 # Sprint 3 – Análisis de accesibilidad
 
-Revisión de accesibilidad de **todas las pantallas** de Vinilos: las 8 historias del MVP (HU01–HU08) y las ampliaciones HU09, HU10 y HU12. Responsable: Óscar ([@Osaron](https://github.com/Osaron)). Código y evidencia en el [PR #129](https://github.com/Osaron/vinilos-android/pull/129) (commit `1bc3382`), que se integra en `develop` después del [PR #128](https://github.com/Osaron/vinilos-android/pull/128).
+Revisión de accesibilidad de **todas las pantallas** de Vinilos: las 8 historias del MVP (HU01–HU08) y las ampliaciones HU09, HU10 y HU12. Responsable: Óscar ([@Osaron](https://github.com/Osaron)). Código y evidencia en el [PR #129](https://github.com/Osaron/vinilos-android/pull/129) (commit `1bc3382`), **integrado en `develop` el 22 de noviembre de 2026** (commit `f915d34`) después del [PR #128](https://github.com/Osaron/vinilos-android/pull/128). Los issues #131–#136 quedaron cerrados con la integración.
 
 La revisión combina tres fuentes:
 
@@ -67,7 +67,7 @@ El **contraste** no se puede medir en la prueba automática: el framework report
 | 15 | Detalle de coleccionista con favoritos | HU06 | ⚠️ 1 · texto no expuesto → corregido ([#133](https://github.com/Osaron/vinilos-android/issues/133)) | [antes](https://github.com/Osaron/vinilos-android/blob/1bc33826a42596b6d4f4a60f31555ed7dbd60e57/docs/accesibilidad/scanner/15-hu06-detalle-coleccionista-antes.png) · [detalle](https://github.com/Osaron/vinilos-android/blob/1bc33826a42596b6d4f4a60f31555ed7dbd60e57/docs/accesibilidad/scanner/15-hu06-detalle-coleccionista-antes-lista.png) |
 | 16 | Error de red (backend detenido) | HU01 | ✅ Sin sugerencias | [captura](https://github.com/Osaron/vinilos-android/blob/1bc33826a42596b6d4f4a60f31555ed7dbd60e57/docs/accesibilidad/scanner/16-error-red.png) |
 
-**Resumen:** 12 de 16 pantallas sin sugerencias al primer escaneo. Las 4 con hallazgos y el diálogo en inglés se corrigieron en el PR #129; la corrección de crear álbum se verificó con un nuevo escaneo sin sugerencias. Las correcciones de las demás se verifican en cada ejecución de la CI con `AppAccessibilityTest`.
+**Resumen:** 12 de 16 pantallas sin sugerencias al primer escaneo. Las 4 con hallazgos y el diálogo en inglés se corrigieron en el PR #129 (integrado en `develop`); la corrección de crear álbum se verificó con un nuevo escaneo sin sugerencias. Las correcciones de las demás se verifican en cada ejecución de la CI con `AppAccessibilityTest`.
 
 ## 3. Hallazgos y correcciones
 
