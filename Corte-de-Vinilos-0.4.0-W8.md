@@ -41,5 +41,5 @@ El [PR #137](https://github.com/Osaron/vinilos-android/pull/137) quedó integrad
 
 - [Pre-release v0.4.1-w7](https://github.com/Osaron/vinilos-android/releases/tag/v0.4.1-w7) · [Descargar APK](https://github.com/Osaron/vinilos-android/releases/download/v0.4.1-w7/vinilos-v0.4.1-w7-debug.apk).
 - SHA-256: `58142855c994e3674d32d9a63e57ff0255fc41387f3ffffe32b371d7c0345dd1`. El APK descargado de GitHub coincide byte por byte con el de CI.
-- Queda pendiente instalar el APK descargado y comprobar el arranque con BackVynils en API 21.
+- [x] El 22 de noviembre se instaló el APK publicado en Android Studio (Nexus 5, Android 5.0, API 21). Se verificó la versión 0.4.1 (6), el arranque, la carga de cinco álbumes desde BackVynils local y la apertura del detalle de «Buscando América». La prueba se hizo en una copia del emulador porque la versión anterior tenía una firma distinta.
 - La foto de la reunión se incorpora al [Acta 07](Actas-de-reunión#acta-07--planeación-del-sprint-3-semana-7) cuando esté disponible.
