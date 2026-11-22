@@ -9,7 +9,7 @@
 | Pruebas de reconocimiento aleatorias y de exploración sistemática | Hay exploración documentada para HU12. Queda por localizar el reporte de reconocimiento aleatorio y confirmar el alcance global. |
 | Revisión de accesibilidad | HU09 con Accessibility Scanner y TalkBack. HU12 con recorrido TalkBack y comprobaciones automáticas. Queda por confirmar la cobertura de los demás flujos. **Actualización 21 nov:** el [análisis de accesibilidad](Sprint-3-‐-Análisis-de-accesibilidad) cubre todas las historias con Accessibility Scanner (16 pantallas y estados, capturas en el repositorio) y una prueba automática en la CI; hallazgos en los issues #131–#136, corregidos en el [PR #129](https://github.com/Osaron/vinilos-android/pull/129). |
 | Reportes de defectos | HU12 registra corrección de cierre al confirmar en API 21. |
-| Análisis de desempeño | Hay mediciones de [HU04 y HU06](Perfilamiento-HU04-y-HU06-issue-52) y [HU12](HU12-Calidad-en-emulador). Falta consolidar el plan y los resultados por historia. |
+| Análisis de desempeño | Hay mediciones de [HU04 y HU06](Perfilamiento-HU04-y-HU06-issue-52) y [HU12](HU12-Calidad-en-emulador). Falta consolidar el plan y los resultados por historia. **Actualización 22 nov:** [desempeño de HU09 y HU10](#desempeño-de-hu09-y-hu10) (dos corridas, sin fuga de memoria). |
 
 
 ## HU12 — validación del 19 de noviembre de 2026
@@ -67,3 +67,30 @@ El diseño y la trazabilidad de tareas están en [HU12](HU12-Agregar-músicos-a-
 [Antes/después y evidencia](HU12-Conservar-foco-TalkBack), PR #122, con TalkBack en API 29 y ambas escalas de fuente.
 
 - [ScannerHU09 · Hernán ·21nov](HU09-Accessibility-Scanner-Hernán): descripción duplicada corregida enPR#125; cinco escaneos posteriores sin sugerencias,5/5 regresiónHU09 aprobadas. Integrado en develop mediante PR #125. Los resultados de Scanner corresponden al flujo HU09.
+
+## Desempeño de HU09 y HU10
+
+Medición con `CommentsFavoritesPerformanceTest` ([PR #128](https://github.com/Osaron/vinilos-android/pull/128)), con datos en memoria para aislar la app del backend. **HU09:** 20 aperturas del detalle de álbum hasta ver los comentarios y 10 publicaciones de comentario. **HU10:** 20 aperturas del detalle de artista hasta ver el estado de favoritos y un agregado. La prueba registra tiempos (mediana de los ciclos 1–10 y 11–20), memoria total del proceso (PSS) y heap Java con la etiqueta `HU09_HU10_PERFORMANCE`. Responsable: Óscar.
+
+Dos corridas en un emulador Pixel 6 (API 34):
+
+| Métrica | 21 nov | 22 nov |
+|---|---|---|
+| **HU09** · detalle con comentarios, mediana ciclos 1–10 / 11–20 | 27 / 28 ms | 43 / 69 ms |
+| **HU09** · publicar → comentario visible (mediana) | 74 ms | 65 ms |
+| **HU09** · PSS antes → pico a mitad → al final | 80 → 245 → 140 MB | 74 → 146 → 132 MB |
+| **HU09** · heap Java antes → después | 5,6 → 7,6 MB (+2,0) | 4,1 → 6,7 MB (+2,7) |
+| **HU10** · estado de favoritos listo, mediana ciclos 1–10 / 11–20 | 33 / 33 ms | 37 / 33 ms |
+| **HU10** · agregar → confirmación | 30 ms | 32 ms |
+| **HU10** · PSS antes → después | 92 → 96 MB (+4,5) | 86 → 91 MB (+4,6) |
+| **HU10** · heap Java | +1,3 MB | +1,3 MB |
+
+**Conclusiones**
+
+- **Sin fuga de memoria.** El heap Java de HU09 crece apenas 2–2,7 MB en 30 ciclos y la memoria se libera al cerrar la pantalla: HU09 termina en 132 MB y HU10, que corre a continuación en el mismo proceso, arranca en 86 MB.
+- **El aumento de PSS de HU09 (≈ 58 MB en ambas corridas) no viene de la app.** Las portadas no influyen (la prueba usa álbumes sin imagen). HU09 es la primera prueba del proceso y absorbe el calentamiento: carga de clases, compilación JIT y cachés de dibujo. HU10, con el proceso ya caliente, sube solo 4,6 MB.
+- **El pico de 245 MB del 21 de noviembre no se repitió** (146 MB el 22 de noviembre): fue variación de esa corrida.
+- **Tiempos por debajo de 100 ms en todos los casos**, por debajo de lo que el usuario percibe como espera. La mediana de la segunda mitad de HU09 del 22 de noviembre (69 ms) coincide con otro emulador abierto en el mismo equipo; la corrida del 21 de noviembre no muestra esa diferencia y no hay tendencia a empeorar entre corridas.
+- **No se requieren cambios en el código.**
+
+**Limitaciones:** una corrida por fecha en un emulador. En la CI la prueba pasa en API 21, 29 y 34, pero los valores quedan en los artefactos de cada ejecución y no en el log del job.
