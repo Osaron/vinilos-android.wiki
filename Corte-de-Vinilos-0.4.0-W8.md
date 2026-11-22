@@ -34,3 +34,9 @@ La [matriz de evidencias del MVP](Matriz-de-evidencias-del-MVP-W8) cruza los rep
 El candidato de develop `f915d34` incorpora accesibilidad, perfilamiento de HU09/HU10 y el ícono nuevo. Su árbol coincide con el merge de prueba `52ffb79` de la [CI del PR #129](https://github.com/Osaron/vinilos-android/actions/runs/45063258773), que aprobó API 21, 29 y 34.
 
 El artefacto `vinilos-debug` de esa ejecución declara versión 0.4.0 (5), minSdk 21 y SHA-256 `c1a9b9ad389b31e7a0614dec68b0963f00be823cbfbdb8ae653e16ae329b4e9c`. Para adoptar este corte en la entrega queda confirmar el alcance del equipo, integrar a main y publicar un tag nuevo con el APK verificado. [Matriz del MVP](Matriz-de-evidencias-del-MVP-W8).
+
+## Avance W7 preparado para revisión
+
+El [PR #137](https://github.com/Osaron/vinilos-android/pull/137) lleva este código a main con versión **0.4.1** y código de versión **6**. La [CI del corte versionado](https://github.com/Osaron/vinilos-android/actions/runs/45077444726) verifica la compilación y los emuladores API 21, 29 y 34. El tag previsto es `v0.4.1-w7` como pre-release de avance.
+
+Después de la aprobación y la integración, comparar el árbol de main con el que compiló la CI, publicar su APK y SHA-256, descargarlo y comprobar el arranque con BackVynils en API 21. La foto de la reunión se incorpora al [Acta 07](Actas-de-reunión#acta-07--planeación-del-sprint-3-semana-7) cuando esté disponible.
