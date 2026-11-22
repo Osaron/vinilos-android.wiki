@@ -101,9 +101,22 @@ El **contraste** no se puede medir en la prueba automática: el framework report
 | Idioma consistente | Textos desde los recursos de la app, también en diálogos |
 | Información que no depende solo del color | Los errores y estados siempre tienen texto |
 
-## 5. Pendiente
+## 5. Lector de pantalla (TalkBack)
 
-- **TalkBack de punta a punta por historia** en la versión final. HU09 y HU12 ya tienen recorridos con TalkBack ([HU09](HU09-TalkBack-Hernán), [HU12](HU12-TalkBack-en-emulador)).
+Lo que TalkBack anuncia depende de las propiedades de accesibilidad de cada vista (nombre, rol, descripción, regiones que se anuncian solas). Esas propiedades están cubiertas así:
+
+| Cobertura | Cómo | Alcance |
+|---|---|---|
+| Automática | `AppAccessibilityTest` comprueba en cada CI (API 21, 29 y 34) que ningún elemento quede sin nombre para el lector de pantalla, que no haya descripciones repetidas y que los objetivos táctiles midan al menos 48 dp | 13 pantallas, 4 condiciones |
+| Automática | Pruebas Espresso de cada historia que verifican descripciones concretas (por ejemplo `FavoriteArtistAccessibilityTest` y ESC-45) y que los estados se anuncian en regiones `polite` | HU09, HU10 |
+| Accessibility Scanner | Detecta texto visible que TalkBack no leería (*Unexposed Text*) y descripciones repetidas; los 4 hallazgos se corrigieron ([#131](https://github.com/Osaron/vinilos-android/issues/131)–[#134](https://github.com/Osaron/vinilos-android/issues/134)) | 16 pantallas y estados |
+| Recorridos manuales del equipo | TalkBack sobre la app en emulador | [HU09](HU09-TalkBack-Hernán) (Hernán) · [HU12](HU12-TalkBack-en-emulador) y [corrección de foco](HU12-Conservar-foco-TalkBack) (Tibisay) |
+
+El recorrido manual de punta a punta del resto de historias no se completó: en BlueStacks TalkBack no reconoce de forma confiable los gestos del mouse, y el emulador disponible no tenía la voz en español configurada. Queda como mejora para una siguiente iteración; las propiedades que TalkBack lee sí están verificadas por las pruebas automáticas y el Scanner.
+
+## 6. Pendiente
+
+- **Recorrido TalkBack de punta a punta** en HU01–HU08, HU10 y HU12 sobre un emulador con imagen Google Play y voz en español.
 - **Contraste en API 21:** texto de ayuda con 2,7:1 (ver Decisiones).
 
 [← Volver a Sprint 3](Sprint-3)
