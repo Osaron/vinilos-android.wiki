@@ -39,4 +39,16 @@ Para cada ejecución registrar commit, APK o SHA-256 cuando corresponda, API, ba
 
 HU12 cuenta con cinco escenarios Espresso aprobados en cada API 21, 29 y 34, pruebas unitarias y de contrato y cuatro pruebas del servicio contra BackVynils real. Los [artefactos](Sprint-3-‐-Artefactos-de-prueba) conservan los reportes. La [evidencia específica de HU12](HU12-Calidad-en-emulador) registra comprobaciones automáticas de accesibilidad, casos de exploración y mediciones de tiempo y PSS en API 21/34 con fuente 100 %/130 %. El [recorrido automatizado con TalkBack](HU12-TalkBack-en-emulador) pasó en API 29 con fuente 100 %/130 %, conservando foco, gestos y textos enviados al sintetizador. Se documenta una mejora pendiente de conservación del foco; no se realizó escucha humana de audio. La publicación en la release final se verifica al cierre.
 
+## Revisión de accesibilidad de todas las historias (21 de noviembre de 2026)
+
+La revisión de accesibilidad cubre las 8 historias del MVP y las ampliaciones HU09, HU10 y HU12 en tres niveles:
+
+| Nivel | Cómo | Cuándo |
+|---|---|---|
+| Automático | `AppAccessibilityTest` revisa 13 pantallas con Accessibility Test Framework (el motor de Accessibility Scanner) con fuente 100 %, fuente 130 %, horizontal y estados de error, vacío y validación. Falla si aparece un hallazgo de tipo ERROR | En cada PR, en la CI de API 21, 29 y 34 |
+| Manual | Accessibility Scanner pantalla por pantalla sobre la app con BackVynils, con captura de cada resultado en `docs/accesibilidad/scanner/` | Antes de integrar cambios de interfaz y al cierre del sprint |
+| Lector de pantalla | Recorrido con TalkBack de una tarea por historia | Al cierre del sprint, sobre la versión final |
+
+Cada hallazgo se registra como issue con la etiqueta `accessibility` y se corrige antes de integrar; la prueba automática evita que vuelva a aparecer. Resultados, capturas, issues (#131–#136) y decisiones en el [análisis de accesibilidad](Sprint-3-‐-Análisis-de-accesibilidad) ([PR #129](https://github.com/Osaron/vinilos-android/pull/129)).
+
 [← Volver a Sprint 3](Sprint-3)
