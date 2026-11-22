@@ -27,9 +27,22 @@ Sobre `f915d34`, la [regresión de Hernán](Regresión-Hernán-develop-22nov) do
 
 ## Evidencias complementarias y pendientes
 
-- **BackVynils.** La [regresión de HU08](HU08-Regresión-Sprint-3-Hernán) documenta guardado real en el álbum elegido en un corte anterior. En la matriz ordinaria del #127 se omitieron los casos que requieren un backend real. Sigue pendiente instalar el APK descargado de la release en API 21 y verificar que abre con BackVynils.
+- **BackVynils.** La [regresión de HU08](HU08-Regresión-Sprint-3-Hernán) documenta guardado real en el álbum elegido en un corte anterior. En la matriz ordinaria del #127 se omitieron los casos que requieren un backend real. El APK publicado de W7 (0.4.1, código 6) se instaló en API 21, cargó cinco álbumes desde BackVynils y abrió el detalle de «Buscando América». Repetir el recorrido con el APK definitivo de W8. [Prueba de instalación W7](Corte-de-Vinilos-0.4.0-W8#avance-w7-publicado).
 - **Accesibilidad.** El [Acta 06](Actas-de-reunión#acta-06--cierre-del-sprint-2-semana-6) enlaza evidencia previa de HU05 con TalkBack. Las ampliaciones tienen evidencia de [Accessibility Scanner en HU09](HU09-Accessibility-Scanner-Hernán) y [TalkBack en HU12](HU12-Conservar-foco-TalkBack). El [análisis de accesibilidad del Sprint 3](Sprint-3-‐-Análisis-de-accesibilidad) ya reúne el inventario del MVP, la revisión automática de 13 pantallas y los escaneos manuales de 16 pantallas y estados. Esa evidencia corresponde al corte posterior en develop.
 - **Desempeño.** HU04 tiene una prueba instrumentada de navegación en el corte final. El [informe de perfilamiento HU04 y HU06](Perfilamiento-HU04-y-HU06-issue-52) identifica los cortes previos, el entorno y el alcance de las mediciones. Queda consolidar escenarios y resultados para el resto del MVP.
 - **Exploración.** La [evidencia de calidad de HU12](HU12-Calidad-en-emulador) documenta exploración de esa ampliación. Queda identificar y enlazar un reporte de reconocimiento aleatorio y reunir la exploración sistemática por historia para el MVP.
 
 [Artefactos de prueba del Sprint 3](Sprint-3-‐-Artefactos-de-prueba) · [Estrategia de pruebas](Sprint-3-‐-Estrategia-de-pruebas)
+
+## Preparación de la entrega definitiva de W8
+
+Comparación del 22 de noviembre entre `main` (`1be386e`) y `develop` (`f915d34`). El código de la app, las pruebas y la configuración de CI coinciden entre ambas puntas. El diff directo contiene dos archivos: `README.md` y `app/build.gradle.kts`. Una simulación de merge señaló conflictos en ambos. Para la integración, conservar la documentación vigente de `main` y fijar un código de versión superior a 6 si se publica un nuevo APK. Las ocho HU del MVP y las ampliaciones HU09, HU10 y HU12 ya están integradas en el código de ambas ramas. [Comparación de código](https://github.com/Osaron/vinilos-android/compare/1be386e..f915d34).
+
+| Bloque de la rúbrica | Evidencia disponible | Pendiente para W8 |
+|---|---|---|
+| Prácticas ágiles | Acta W7, retrospectiva de Sprint 2, releases y prueba del APK W7. | Incorporar la foto de W7 cuando esté disponible, cerrar el acta W8 y verificar acceso del evaluador y estado de la coevaluación final en Coursera. |
+| Documentación | Arquitectura, estrategia, estimación y velocidad de Iteración 2, microoptimizaciones y análisis de accesibilidad en la wiki. | Consolidar perfilamiento por HU del MVP e identificar entorno, corte, recorrido y resultados de cada medición. |
+| Diseño y construcción | Código del MVP y ampliaciones en ambas ramas, README de compilación, integración con BackVynils y evidencias de accesibilidad. | Actualizar las referencias del README con la versión que el equipo escoja para distribuir. |
+| Calidad | Regresión del MVP en API 21, 29 y 34 y validaciones con BackVynils y Accessibility Scanner en cortes identificados arriba. | Enlazar reconocimiento aleatorio y exploración sistemática del MVP. Asociar los defectos reproducibles a issues. Ejecutar CI sobre el corte final y repetir instalación, catálogo y detalle con el APK descargado. |
+
+[Requisitos de Coursera](Requisitos-Coursera-Sprint-3-verificados) · [Plan y evidencias del Sprint 3](Sprint-3) · [Actas](Actas-de-reunión)
