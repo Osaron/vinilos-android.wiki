@@ -21,6 +21,10 @@ Aplicación móvil en **Kotlin** del **Equipo 11 · ChatGP Team**, desarrollada 
 - [Acta 1 · Inception — Semana 1](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-01--inception-semana-1)
 - [Acta 2 · Inception — Semana 2](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-02--inception-semana-2)
 - [Acta 3 · Inicio de Iteración 1 y cierre del Inception — Semana 3](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-03--iteraci%C3%B3n-1-semana-3)
+- [Acta 4 · Cierre de Sprint 1, semana 4](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-04--cierre-de-sprint-1-semana-4)
+- [Acta 5 · Avance del Sprint 2, semana 5](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-05--avance-del-sprint-2-semana-5)
+- [Acta 6 · Cierre del Sprint 2, semana 6](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-06--cierre-del-sprint-2-semana-6)
+- [Acta 7 · Planeación del Sprint 3, semana 7](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-07--planeaci%C3%B3n-del-sprint-3-semana-7)
 
 La franja habitual de reunión es **lunes, 8:00–9:00 p. m., hora Colombia, por Slack**. Las sesiones adicionales se registran en las actas.
 
