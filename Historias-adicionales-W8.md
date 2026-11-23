@@ -33,3 +33,16 @@ Agregar cuatro flujos en el [Figma del equipo](https://www.figma.com/design/MkdU
 Orden propuesto: HU11 y HU13 pueden avanzar en paralelo. HU14 usa premios existentes o los creados por HU13. HU15 puede reutilizar el selector de álbum de HU11. Integrar con PR, pruebas y evidencia por historia antes de incluirlas en el APK final.
 
 [Backlog del equipo](Backlog-de-producto) · [Catálogo de referencia del otro equipo](https://github.com/misw-is-aplicaciones-moviles/MobileVynils/wiki/Backlog-de-Producto)
+
+## Seguimiento por historia
+
+| HU | Historia, criterios y contrato | Prototipo HTML | Figma del equipo | Código y PR | Pruebas y evidencias |
+|---|---|---|---|---|---|
+| HU11 | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
+| HU13 | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
+| HU14 | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
+| HU15 | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
+
+Para cerrar cada historia, confirmar alcance y rol con el enunciado, estimar en el tablero, publicar los enlaces de Figma, vincular el PR revisado, ejecutar las pruebas y registrar resultados de API real, accesibilidad y desempeño. Tras integrar, asociar el commit y las evidencias al APK de W8 que las incluya.
+
+Referencias del proceso anterior: [Diseño UX/UI del MVP](Diseño-UX-UI) · [Matriz de regresión HU01–HU08](Matriz-de-evidencias-del-MVP-W8) · [Integración HU09, HU10 y HU12](Integración-Sprint-3-HU09-HU10-HU12) · [Artefactos de calidad](Sprint-3-‐-Artefactos-de-prueba).
