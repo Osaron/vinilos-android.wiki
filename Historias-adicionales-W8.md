@@ -38,10 +38,10 @@ Orden propuesto: HU11 y HU13 pueden avanzar en paralelo. HU14 usa premios existe
 
 | HU | Historia, criterios y contrato | Prototipo HTML | Figma del equipo | Código y PR | Pruebas y evidencias |
 |---|---|---|---|---|---|
-| HU11 | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
-| HU13 | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
-| HU14 | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
-| HU15 | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
+| [HU11 · #140](https://github.com/Osaron/vinilos-android/issues/140) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
+| [HU13 · #138](https://github.com/Osaron/vinilos-android/issues/138) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
+| [HU14 · #139](https://github.com/Osaron/vinilos-android/issues/139) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
+| [HU15 · #141](https://github.com/Osaron/vinilos-android/issues/141) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
 
 Para cerrar cada historia, confirmar alcance y rol con el enunciado, estimar en el tablero, publicar los enlaces de Figma, vincular el PR revisado, ejecutar las pruebas y registrar resultados de API real, accesibilidad y desempeño. Tras integrar, asociar el commit y las evidencias al APK de W8 que las incluya.
 
@@ -59,3 +59,9 @@ Cada responsable lleva su historia desde la estimación y el flujo en Figma hast
 | Óscar | HU15 · Álbum para la discografía de músico o banda. Reutilizar el selector con Tibisay. | Coordinar exploración sistemática, reconocimiento aleatorio e instalación del APK publicado. | HU11 |
 
 Primero validar criterios y producir los cuatro flujos en Figma. HU11 y HU15 comparten diseño del selector; HU13 y HU14 comparten el contrato de premios. Después abrir un PR por historia a develop, hacer revisión cruzada y ejecutar regresión sobre el candidato. Para el cierre, confirmar el alcance integrado, publicar desde main y verificar el APK descargado. El MVP obligatorio debe pasar su regresión aunque alguna ampliación todavía esté en revisión.
+
+## Estado del cierre
+
+- **W7:** entrega y acceso del evaluador confirmados por el equipo. Acta 07, retrospectiva, gráfica, coevaluación y APK probado documentados en el [checklist W7](Requisitos-Coursera-Sprint-3-verificados#avance-esperado-w7).
+- **Código integrado:** HU01–HU08 y ampliaciones HU09, HU10 y HU12. Los tickets de HU12 #91–#95 y #121 todavía figuran abiertos en el tablero aunque hay evidencia de implementación, pruebas y corrección de foco. [Evidencias de HU12](Sprint-3-‐-Artefactos-de-prueba).
+- **W8 pendiente:** ejecutar y documentar las pruebas finales, cerrar el Acta 08, completar las actividades de Coursera y verificar el APK definitivo. Las cuatro ampliaciones nuevas están en TO-DO en el [tablero](https://github.com/users/Osaron/projects/2/views/1).
