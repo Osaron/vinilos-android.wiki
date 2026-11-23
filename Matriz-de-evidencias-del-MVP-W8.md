@@ -40,7 +40,7 @@ Comparación del 22 de noviembre entre `main` (`1be386e`) y `develop` (`f915d34`
 
 | Bloque de la rúbrica | Evidencia disponible | Pendiente para W8 |
 |---|---|---|
-| Prácticas ágiles | Acta W7, retrospectiva de Sprint 2, releases y prueba del APK W7. | Incorporar la foto de W7 cuando esté disponible, cerrar el acta W8 y verificar acceso del evaluador y estado de la coevaluación final en Coursera. |
+| Prácticas ágiles | [Acta W7 con captura](Actas-de-reunión#evidencia-de-la-semana-7), retrospectiva de Sprint 2, releases y prueba del APK W7. | Cerrar el acta W8 y verificar acceso del evaluador y estado de la coevaluación final en Coursera. |
 | Documentación | Arquitectura, estrategia, estimación y velocidad de Iteración 2, microoptimizaciones y análisis de accesibilidad en la wiki. | Consolidar perfilamiento por HU del MVP e identificar entorno, corte, recorrido y resultados de cada medición. |
 | Diseño y construcción | Código del MVP y ampliaciones en ambas ramas, README de compilación, integración con BackVynils y evidencias de accesibilidad. | Actualizar las referencias del README con la versión que el equipo escoja para distribuir. |
 | Calidad | Regresión del MVP en API 21, 29 y 34 y validaciones con BackVynils y Accessibility Scanner en cortes identificados arriba. | Enlazar reconocimiento aleatorio y exploración sistemática del MVP. Asociar los defectos reproducibles a issues. Ejecutar CI sobre el corte final y repetir instalación, catálogo y detalle con el APK descargado. |

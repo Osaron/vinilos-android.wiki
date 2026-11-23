@@ -29,6 +29,12 @@ La reunión de Móviles se realizó el **lunes 16 de noviembre de 2026, de 6:00 
 - Actualizar el tablero y la wiki con el avance, los resultados y los pendientes. Registrar el commit o APK probado, el entorno, el recorrido y el enlace a la evidencia.
 - Consultar la planeación, los artefactos y el corte en [Sprint 3](Sprint-3). [Tablero de Móviles](https://github.com/users/Osaron/projects/2).
 
+### Evidencia de la semana 7
+
+Captura de la sesión de revisión del avance de Vinilos. La pantalla compartida muestra el proyecto en Android Studio y el catálogo de álbumes en el emulador.
+
+![Revisión del avance de Vinilos en Android Studio durante la semana 7](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w7-tibisay/reunion-w7.png)
+
 ## Acta 06 · Cierre del Sprint 2, semana 6
 
 **Reunión de planeación.** Lunes 9 de noviembre de 2026, de **7:00 a 9:00 p. m. (hora Colombia)**. Duración: **2 horas**.
