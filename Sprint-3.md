@@ -8,6 +8,8 @@ El [corte 0.4.0 W8](Corte-de-Vinilos-0.4.0-W8) reúne el resultado de la CI, la 
 
 ## Subsecciones
 
+- [Plan de cierre y reparto de W8](Plan-de-cierre-W8)
+
 - [Acta de planeación de la semana 7](Actas-de-reunión#acta-07--planeación-del-sprint-3-semana-7)
 
 - [[Historias de usuario|Sprint 3 ‐ Historias de usuario]]
