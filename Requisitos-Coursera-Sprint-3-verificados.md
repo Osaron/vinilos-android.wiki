@@ -15,7 +15,7 @@ La lectura conserva una referencia a perfilamiento en dispositivos físicos; Her
 
 ## Avance esperado W7
 
-- [ ] Confirmar que el evaluador tiene acceso al repositorio y verificar el estado del envío en Coursera. La revisión de GitHub y de la wiki acredita las evidencias publicadas.
+- [x] Entrega W7 enviada en Coursera y acceso del evaluador al repositorio desde la actividad de la iteración confirmado por el equipo.
 - [x] [Gráfica de velocidad y reflexión de estimación frente a ejecución de la Iteración 2](Estimación-y-velocidad-de-la-Iteración-2). Se registraron 11 puntos planificados y 11 entregados.
 - [x] [Planeación del Sprint 3](Sprint-3), [diseño arquitectónico](Sprint-3-‐-Diseño-arquitectónico) y [estrategia de pruebas](Sprint-3-‐-Estrategia-de-pruebas).
 - [x] Flujo de integración documentado en [develop](Integración-Sprint-3-HU09-HU10-HU12) y corte W7 integrado a [main por el PR #137](https://github.com/Osaron/vinilos-android/pull/137).
@@ -33,10 +33,12 @@ La lectura conserva una referencia a perfilamiento en dispositivos físicos; Her
 
 W8 reafirma esta misma rúbrica y pide terminar historias, consolidar prácticas en toda la app y realizar la última coevaluación por cada compañero. La lectura de internacionalización está en el módulo, pero no se encontró como criterio independiente en estas tablas.
 
-## Fechas: bloqueo concreto
+## Consulta inicial de fechas en Coursera
 
 Se abrieron ambas actividades:
 - [Avance W7](https://www.coursera.org/learn/ingenieria-de-software-para-aplicaciones-moviles/assignment-submission/mXiTb/entrega-avance-de-la-iteracion-3-w7).
 - [Entrega final W8](https://www.coursera.org/learn/ingenieria-de-software-para-aplicaciones-moviles/assignment-submission/2C8WS/entrega-de-la-iteracion-3).
 
 En ambas, Coursera respondió: «Lo sentimos, aún no eres parte de un equipo. Comunícate con el administrador». Por eso no se pudieron confirmar desde esas actividades las fechas exactas ni su estado de envío. El 28 nov 23:59 es la fecha del documento de reparto; el 22 nov para avance sigue como fecha de planificación hasta verificación. Revisar afiliación al equipo con el curso; no se contactó a terceros desde esta sesión.
+
+El equipo confirmó posteriormente que completó el envío de W7 en Coursera y que el evaluador puede acceder al repositorio desde la actividad de la iteración.
