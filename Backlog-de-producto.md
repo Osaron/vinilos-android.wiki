@@ -61,3 +61,5 @@ El **Sprint 3** completa las funcionalidades de consulta de coleccionistas e inc
 ## Seguimiento de tareas
 
 Las tareas se consultan en cada historia y su estado actual en el [tablero](https://github.com/users/Osaron/projects/2).
+
+[Historias adicionales propuestas para W8: HU11, HU13, HU14 y HU15](Historias-adicionales-W8).

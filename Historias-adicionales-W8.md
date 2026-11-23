@@ -1,0 +1,35 @@
+# Historias adicionales de Vinilos · W8
+
+El backlog del equipo registra HU01–HU10 y HU12. Para ampliar el alcance, se propone incorporar HU11, HU13, HU14 y HU15. La numeración y el alcance se cotejaron con el catálogo de otro equipo del curso y con las rutas de BackVynils. Validar la redacción y los roles con el enunciado oficial antes de cerrar la aceptación. Las cuatro historias están en diseño.
+
+| Historia | Necesidad | Flujo para Figma | Criterios de aceptación |
+|---|---|---|---|
+| HU11 · Agregar un álbum a un coleccionista | Como coleccionista quiero asociar un álbum del catálogo a mi colección para mantenerla actualizada. | Detalle del coleccionista activo → Agregar álbum → buscar y elegir álbum → completar datos → guardar → volver a la colección. | Solo se edita la colección activa. Se identifican álbumes ya asociados. Se valida precio y estado. El álbum aparece tras recargar. Si falla, se conserva la selección y el borrador. |
+| HU13 · Crear premios | Como coleccionista quiero registrar un premio para tenerlo disponible al reconocer a un artista. | Catálogo de premios → Crear premio → nombre, descripción y organización → guardar → catálogo actualizado. | Campos requeridos y espacios en blanco validados. Se bloquea el envío mientras guarda. El premio creado queda seleccionable en HU14. Si falla, se conserva el formulario. |
+| HU14 · Agregar un premio a un artista | Como coleccionista quiero registrar qué premio recibió un artista y cuándo. | Detalle de músico o banda → Agregar premio → elegir premio → indicar fecha → guardar → regresar al detalle. | El premio y la fecha son obligatorios. Se conserva el artista y su tipo incluso al rotar. Tras guardar y recargar, se muestra el reconocimiento en el artista correcto. Verificar comportamiento de asociaciones repetidas con el backend. |
+| HU15 · Agregar un álbum a un artista | Como coleccionista quiero asociar un álbum existente a un músico o banda para completar su discografía. | Detalle de músico o banda → Agregar álbum → buscar y elegir → confirmar → discografía actualizada. | Se preserva tipo e ID del artista, se excluyen álbumes asociados y el álbum elegido aparece al volver a consultar la discografía. |
+
+## Diseño técnico
+
+Reutilizar los detalles de HU04 y HU06, el álbum del catálogo de HU01 y el selector de coleccionista activo. Mantener la estructura Fragment → ViewModel → Repository → Service Adapter. Transportar los identificadores en los argumentos de navegación y conservar selección, filtros y borradores durante la recreación de la pantalla. Actualizar el detalle desde el backend después del guardado. Si el resultado de una escritura es incierto, consultar primero el estado remoto antes de ofrecer repetirla.
+
+| HU | Contrato identificado en el código de BackVynils |
+|---|---|
+| HU11 | GET /collectors/{collectorId}/albums y POST /collectors/{collectorId}/albums/{albumId}. El DTO contiene price y status (Active o Inactive). |
+| HU13 | GET /prizes y POST /prizes con name, description y organization. |
+| HU14 | POST /prizes/{prizeId}/musicians/{musicianId} o /prizes/{prizeId}/bands/{bandId}, con premiationDate. Comprobar lectura y formato de fecha con una instancia aislada antes de fijar el DTO Android. |
+| HU15 | GET /musicians/{id}/albums o /bands/{id}/albums y POST a la ruta del tipo de artista con el ID del álbum al final. |
+
+## Prototipo y pruebas
+
+Agregar cuatro flujos en el [Figma del equipo](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI), reutilizando los componentes y las pantallas de detalle. Preparar estados de carga, vacío, error, envío y éxito. En los formularios, anunciar errores con TalkBack y devolver el foco al detalle tras guardar. Comprobar que el texto ampliado conserve acceso a las acciones.
+
+1. HU11: dos coleccionistas y dos álbumes de prueba. Asociar a uno, recargar y comprobar que el otro no cambió.
+2. HU13: intentar un envío vacío, corregirlo y comprobar que el premio se puede recuperar tras reabrir el catálogo.
+3. HU14: crear o seleccionar un premio y asignarlo con fecha a un músico y a una banda de prueba. Verificar cada asociación por tipo e ID.
+4. HU15: asociar un álbum a un músico y a una banda. Recargar ambos detalles, confirmar persistencia y verificar que otro artista no cambió.
+5. En las cuatro historias, probar rotación, regreso, fallo de red, doble toque y recorrido con TalkBack. Ejecutar las rutas reales en BackVynils aislado y la regresión de CI en API 21, 29 y 34.
+
+Orden propuesto: HU11 y HU13 pueden avanzar en paralelo. HU14 usa premios existentes o los creados por HU13. HU15 puede reutilizar el selector de álbum de HU11. Integrar con PR, pruebas y evidencia por historia antes de incluirlas en el APK final.
+
+[Backlog del equipo](Backlog-de-producto) · [Catálogo de referencia del otro equipo](https://github.com/misw-is-aplicaciones-moviles/MobileVynils/wiki/Backlog-de-Producto)
