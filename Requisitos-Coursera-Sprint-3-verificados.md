@@ -15,12 +15,12 @@ La lectura conserva una referencia a perfilamiento en dispositivos físicos; Her
 
 ## Avance esperado W7
 
-- [ ] Repositorio accesible al evaluador.
-- [ ] Gráfica de velocidad de Iteración 2 y reflexión de estimación frente a ejecución.
-- [ ] Planeación revisada de Sprint 3, diseño arquitectónico y estrategia de pruebas.
-- [ ] Uso de GitFlow: PR hacia desarrollo y squash and merge.
-- [ ] Código previo y progreso de la iteración en el repositorio (la consigna usa la expresión «progreso de la semana 6»).
-- [ ] Retrospectiva de Iteración 2, reunión W7 y coevaluación de cada compañero.
+- [ ] Confirmar que el evaluador tiene acceso al repositorio y verificar el estado del envío en Coursera. La revisión de GitHub y de la wiki acredita las evidencias publicadas.
+- [x] [Gráfica de velocidad y reflexión de estimación frente a ejecución de la Iteración 2](Estimación-y-velocidad-de-la-Iteración-2). Se registraron 11 puntos planificados y 11 entregados.
+- [x] [Planeación del Sprint 3](Sprint-3), [diseño arquitectónico](Sprint-3-‐-Diseño-arquitectónico) y [estrategia de pruebas](Sprint-3-‐-Estrategia-de-pruebas).
+- [x] Flujo de integración documentado en [develop](Integración-Sprint-3-HU09-HU10-HU12) y corte W7 integrado a [main por el PR #137](https://github.com/Osaron/vinilos-android/pull/137).
+- [x] [Avance W7 publicado con APK](Corte-de-Vinilos-0.4.0-W8#avance-w7-publicado). CI aprobada en API 21, 29 y 34. APK descargado, instalado y probado con BackVynils en API 21.
+- [x] [Acta 07 con captura](Actas-de-reunión#acta-07--planeación-del-sprint-3-semana-7) y [retrospectiva de la Iteración 2](Sprint-2-‐-Retrospectiva), que incorpora la valoración positiva de la coevaluación completada por los cuatro integrantes, según confirmación del equipo.
 
 ## Rúbrica final compartida por W7/W8: 100 puntos
 
