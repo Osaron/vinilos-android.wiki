@@ -42,3 +42,12 @@ Se abrieron ambas actividades:
 En ambas, Coursera respondió: «Lo sentimos, aún no eres parte de un equipo. Comunícate con el administrador». Por eso no se pudieron confirmar desde esas actividades las fechas exactas ni su estado de envío. El 28 nov 23:59 es la fecha del documento de reparto; el 22 nov para avance sigue como fecha de planificación hasta verificación. Revisar afiliación al equipo con el curso; no se contactó a terceros desde esta sesión.
 
 El equipo confirmó posteriormente que completó el envío de W7 en Coursera y que el evaluador puede acceder al repositorio desde la actividad de la iteración.
+
+## Verificación de W8 en Coursera
+
+La sesión del Equipo 11 muestra la Entrega de la Iteración 3 y la Reunión de equipo W8 como «No enviados». Ambas vencen el 28 de noviembre de 2026 a las 23:59 de Colombia y muestran un intento. La lectura «Ha llegado el momento» aclara que el enlace del repositorio ya se envió en la primera iteración y pide que la release quede etiquetada en la rama principal, con la wiki actualizada. Revisar el estado de la actividad final al momento del cierre.
+
+- [Reunión de equipo W8](https://www.coursera.org/learn/ingenieria-de-software-para-aplicaciones-moviles/assignment-submission/7fBks/reunion-de-equipo-w8). Realizar la reunión y presentar su evidencia.
+- [Auto y coevaluación de la Iteración 3](https://www.coursera.org/learn/ingenieria-de-software-para-aplicaciones-moviles/supplement/el32s/auto-y-coevaluacion-iteracion-3). Cada integrante completa cuatro formularios, uno propio y uno por cada compañero, antes de la retrospectiva.
+- [Examen final](https://www.coursera.org/learn/ingenieria-de-software-para-aplicaciones-moviles/assignment-submission/WA4Vh/examen-final). Actividad individual de 90 minutos. Disponible del 25 de noviembre a las 00:00 al 7 de diciembre a las 00:00, hora de Colombia.
+- El módulo incluye las lecturas «Para tener en cuenta esta semana», «Ha llegado el momento» e internacionalización en apps móviles.

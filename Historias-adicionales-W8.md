@@ -46,3 +46,16 @@ Orden propuesto: HU11 y HU13 pueden avanzar en paralelo. HU14 usa premios existe
 Para cerrar cada historia, confirmar alcance y rol con el enunciado, estimar en el tablero, publicar los enlaces de Figma, vincular el PR revisado, ejecutar las pruebas y registrar resultados de API real, accesibilidad y desempeño. Tras integrar, asociar el commit y las evidencias al APK de W8 que las incluya.
 
 Referencias del proceso anterior: [Diseño UX/UI del MVP](Diseño-UX-UI) · [Matriz de regresión HU01–HU08](Matriz-de-evidencias-del-MVP-W8) · [Integración HU09, HU10 y HU12](Integración-Sprint-3-HU09-HU10-HU12) · [Artefactos de calidad](Sprint-3-‐-Artefactos-de-prueba).
+
+## Reparto propuesto para W8
+
+Cada responsable lleva su historia desde la estimación y el flujo en Figma hasta Kotlin, PR, pruebas con BackVynils aislado, accesibilidad y evidencia en la wiki. Los responsables son una propuesta de planificación.
+
+| Responsable | Historia | Tarea de cierre | Revisa |
+|---|---|---|---|
+| Tibisay | HU11 · Álbum para una colección. Preparar el selector reutilizable con Óscar. | Coordinar acta W8, captura y enlaces de entregables en la wiki. | HU15 |
+| Hernán | HU13 · Crear premio. Entregar el catálogo de premios y alinear su contrato con Donaldo. | Consolidar perfilamiento y resultados de accesibilidad del corte final. | HU14 |
+| Donaldo | HU14 · Asignar premio a músico o banda, con fecha. Usar premios existentes para comenzar. | Coordinar CI, tag, SHA-256 y publicación del APK final desde main. | HU13 |
+| Óscar | HU15 · Álbum para la discografía de músico o banda. Reutilizar el selector con Tibisay. | Coordinar exploración sistemática, reconocimiento aleatorio e instalación del APK publicado. | HU11 |
+
+Primero validar criterios y producir los cuatro flujos en Figma. HU11 y HU15 comparten diseño del selector; HU13 y HU14 comparten el contrato de premios. Después abrir un PR por historia a develop, hacer revisión cruzada y ejecutar regresión sobre el candidato. Para el cierre, confirmar el alcance integrado, publicar desde main y verificar el APK descargado. El MVP obligatorio debe pasar su regresión aunque alguna ampliación todavía esté en revisión.
