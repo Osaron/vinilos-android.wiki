@@ -29,6 +29,12 @@ Dividimos el flujo para que cada persona pudiera avanzar y pedir revisión sobre
 - La release **v0.3.1-w6** incorporó el recorrido completo de HU08. Su CI aprobó la compilación y las pruebas instrumentadas en API 21, 29 y 34. [Release W6](https://github.com/Osaron/vinilos-android/releases/tag/v0.3.1-w6) · [CI](https://github.com/Osaron/vinilos-android/actions/runs/43782097855)
 - La retroalimentación de W6 señaló la falta de la gráfica de velocidad en la wiki. Después de la calificación se publicó la gráfica con la reflexión, los puntos por historia y sus fuentes. [Seguimiento de la retroalimentación](Retroalimentación-cierre-W6)
 
+## Qué nos dejó la coevaluación
+
+Los cuatro integrantes completamos la coevaluación y la valoración general entre compañeros fue positiva. Al revisar lo que hicimos durante la iteración, vimos un ejemplo concreto de lo que queremos mantener: cada integrante se hizo cargo de una parte de HU08, recibió revisión y luego probamos juntos que el flujo completo funcionara. Por eso decidimos seguir repartiendo el trabajo por partes que se puedan revisar y reservar una prueba integrada antes del cierre.
+
+La devolución sobre la gráfica de velocidad también nos mostró un punto de mejora. Para la siguiente iteración acordamos registrar la aceptación de las historias a medida que se cierran y revisar desde la wiki que se puedan abrir las evidencias que pide la rúbrica.
+
 ## Qué mantener y qué mejorar
 
 La prueba de HU08 nos mostró el valor de revisar juntos lo que cada uno había construido. La devolución sobre la gráfica nos dejó otro aprendizaje. Habíamos hecho el trabajo, pero a quien evaluó le faltó una evidencia que debía encontrar en la wiki. En la siguiente entrega queremos revisar esos enlaces con la misma atención con la que revisamos el APK.
@@ -40,7 +46,5 @@ La prueba de HU08 nos mostró el valor de revisar juntos lo que cada uno había 
 ## Aplicación en la planeación de la Iteración 3
 
 La división del trabajo y la revisión cruzada funcionaron bien en HU08. Para la siguiente iteración conservamos ese reparto por flujo y acordamos vincular cada PR con su issue, solicitar revisión antes de integrar y registrar el corte y la evidencia de las pruebas. La distribución del trabajo y los acuerdos quedaron registrados en el [Acta 07](Actas-de-reunión#acta-07--planeación-del-sprint-3-semana-7).
-
-Para incorporar la coevaluación a la retrospectiva queda por registrar una síntesis de los temas que el equipo acuerde compartir, junto con las acciones de mejora que se desprendan de ellos.
 
 [[← Volver a Sprint 2|Sprint 2]]
