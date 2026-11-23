@@ -37,4 +37,10 @@ La prueba de HU08 nos mostró el valor de revisar juntos lo que cada uno había 
 - **Registrar la aceptación de cada historia en el tablero cuando ocurra.** Guardar la fecha, los puntos y la evidencia facilita cerrar la velocidad y reconstruir el trabajo pendiente durante el sprint.
 - **Revisar la wiki contra la rúbrica antes de entregar.** Comprobar desde la página del sprint que se puede abrir la gráfica, el acta, los reportes y el APK. En los informes de desempeño, registrar el emulador, el commit, el escenario y las repeticiones para que las mediciones sean comparables.
 
+## Aplicación en la planeación de la Iteración 3
+
+La división del trabajo y la revisión cruzada funcionaron bien en HU08. Para la siguiente iteración conservamos ese reparto por flujo y acordamos vincular cada PR con su issue, solicitar revisión antes de integrar y registrar el corte y la evidencia de las pruebas. La distribución del trabajo y los acuerdos quedaron registrados en el [Acta 07](Actas-de-reunión#acta-07--planeación-del-sprint-3-semana-7).
+
+Para incorporar la coevaluación a la retrospectiva queda por registrar una síntesis de los temas que el equipo acuerde compartir, junto con las acciones de mejora que se desprendan de ellos.
+
 [[← Volver a Sprint 2|Sprint 2]]
