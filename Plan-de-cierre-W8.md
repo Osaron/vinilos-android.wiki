@@ -15,6 +15,8 @@ HU01–HU08 y las ampliaciones HU09, HU10 y HU12 ya están integradas. El siguie
 
 HU11 y HU15 comparten el selector de álbumes. HU13 y HU14 comparten el contrato de premios. Donaldo puede iniciar HU14 con premios existentes. Al preparar este plan los cuatro issues están abiertos y no hay PR abiertos. [Diseño y criterios por historia](Historias-adicionales-W8) · [Tablero](https://github.com/users/Osaron/projects/2/views/1).
 
+**Avance al 23 de noviembre:** HU15 tiene Figma (Flow 10), código y pruebas en el [PR #142](https://github.com/Osaron/vinilos-android/pull/142), en revisión por Tibisay. El selector de álbumes quedó en `ui/albums/picker` para que HU11 lo reutilice. [Resultados de HU15](Historias-adicionales-W8#hu15--implementación-y-pruebas).
+
 ## Fechas internas propuestas
 
 | Fecha | Resultado esperado |
