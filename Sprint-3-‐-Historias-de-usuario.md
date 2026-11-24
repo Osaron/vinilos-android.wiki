@@ -22,6 +22,8 @@ Acordadas por el equipo el 14 de noviembre de 2026. Se planean con la misma meto
 | [[HU12|HU12 Agregar músicos a una banda]] | Agregar músicos a una banda | Coleccionista | 3 | @Tibisaytarazona |
 | | **Total adicionales** | | **11** | |
 
+**Ampliación W8** (una historia por integrante, [plan de cierre](Plan-de-cierre-W8)): HU11 (Tibisay, [#140](https://github.com/Osaron/vinilos-android/issues/140)), HU13 (Hernán, [#138](https://github.com/Osaron/vinilos-android/issues/138)), HU14 (Donaldo, [#139](https://github.com/Osaron/vinilos-android/issues/139)) y HU15 (Óscar, [#141](https://github.com/Osaron/vinilos-android/issues/141)). Criterios, diseño y resultados en [Historias adicionales W8](Historias-adicionales-W8). HU15 está en revisión en el [PR #142](https://github.com/Osaron/vinilos-android/pull/142).
+
 Con las adicionales, el sprint cierra con **11 historias de usuario acumuladas**.
 
 ## Estado de implementación
