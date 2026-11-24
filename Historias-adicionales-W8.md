@@ -41,9 +41,38 @@ Orden propuesto: HU11 y HU13 pueden avanzar en paralelo. HU14 usa premios existe
 | [HU11 · #140](https://github.com/Osaron/vinilos-android/issues/140) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
 | [HU13 · #138](https://github.com/Osaron/vinilos-android/issues/138) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
 | [HU14 · #139](https://github.com/Osaron/vinilos-android/issues/139) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
-| [HU15 · #141](https://github.com/Osaron/vinilos-android/issues/141) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
+| [HU15 · #141](https://github.com/Osaron/vinilos-android/issues/141) | Criterios y contrato verificados ([detalle](#hu15--implementación-y-pruebas)) | Disponible | [Flow 10](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-2): [discografía](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-2) · [agregar](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-70) · [agregado](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-149) | [PR #142](https://github.com/Osaron/vinilos-android/pull/142) en revisión (Tibisay) | ESC-46 a ESC-52, 24 unitarias, backend real y accesibilidad ([resultados](#hu15--implementación-y-pruebas)) |
 
 Para cerrar cada historia, confirmar alcance y rol con el enunciado, estimar en el tablero, publicar los enlaces de Figma, vincular el PR revisado, ejecutar las pruebas y registrar resultados de API real, accesibilidad y desempeño. Tras integrar, asociar el commit y las evidencias al APK de W8 que las incluya.
+
+## HU15 · Implementación y pruebas
+
+Responsable: Óscar ([@Osaron](https://github.com/Osaron)). Rama `feature/HU15-album-artista`, commit `b0574b5`, [PR #142](https://github.com/Osaron/vinilos-android/pull/142) hacia `develop`.
+
+**Flujo:** Detalle de músico o banda → **+ Agregar álbum** (visible con coleccionista activo, como HU12) → buscar por nombre o intérprete → elegir → confirmar → vuelve al detalle con el aviso "Álbum agregado a la discografía." y la discografía recargada.
+
+**Hallazgo en BackVynils y decisión de contrato.** La ruta prevista arriba, `POST /bands/{id}/albums/{albumId}`, reemplaza los intérpretes del álbum (`album.performers = [band]`): asociar una banda borraría a los músicos o bandas que ya tenía. Por eso la app usa las rutas del lado del álbum, que agregan sin borrar:
+
+| Acción | Ruta usada |
+|---|---|
+| Leer discografía | `GET /musicians/{id}/albums/` · `GET /bands/{id}/albums/` |
+| Asociar | `POST /albums/{albumId}/musicians/{id}` · `POST /albums/{albumId}/bands/{id}` |
+
+**Selector compartido con HU11.** `AlbumPicker` y `view_album_picker.xml` (paquete `ui/albums/picker`) excluyen los álbumes ya asociados, filtran sin tildes por nombre o intérprete y ofrecen opciones de 48 dp con descripción completa para TalkBack, sin perder el foco al filtrar.
+
+| Caso | Prueba | Qué verifica |
+|---|---|---|
+| ESC-46 | `ArtistAlbumFlowTest` | Sin coleccionista activo no aparece **+ Agregar álbum** |
+| ESC-47 | `ArtistAlbumFlowTest` | Músico: buscar, elegir, rotar (conserva búsqueda y selección), confirmar y ver el aviso en el detalle |
+| ESC-48 | `ArtistAlbumFlowTest` | Banda: la asociación usa la ruta de bandas con su ID |
+| ESC-49 | `ArtistAlbumFlowTest` | Error de red al cargar: mensaje y **Reintentar** |
+| ESC-50 | `ArtistAlbumFlowTest` | Cancelar la confirmación (botón en español) no envía nada |
+| ESC-51 | `ArtistAlbumFlowTest` | Si todos los álbumes ya están asociados se muestra el estado vacío |
+| ESC-52 | `ArtistAlbumFlowTest` | Accessibility Test Framework sobre la pantalla, sin ERROR |
+| Unitarias | `AlbumPickerTest` (3) · `ArtistAlbumServiceAdapterTest` (8, MockWebServer) · `ArtistAlbumViewModelTest` (13) | Filtro y exclusión, rutas por tipo, validación de la respuesta, un solo envío, consulta antes de reenviar si se pierde la respuesta |
+| Backend real | `ArtistAlbumBackendRealTest` + workflow `artist-albums-real.yml` | Contra BackVynils aislado: tras asociar solo cambia la discografía del artista elegido; álbum inexistente responde 404 |
+
+**Resultados locales (22 nov, Pixel 6 API 34 a 320×640):** 24/24 unitarias, suite instrumentada completa con 97 pruebas y 0 fallos (6 omitidas por requerir backend real), lint sin errores. La CI del PR (API 21, 29 y 34 y backend real) queda enlazada en el [PR #142](https://github.com/Osaron/vinilos-android/pull/142/checks).
 
 Referencias del proceso anterior: [Diseño UX/UI del MVP](Diseño-UX-UI) · [Matriz de regresión HU01–HU08](Matriz-de-evidencias-del-MVP-W8) · [Integración HU09, HU10 y HU12](Integración-Sprint-3-HU09-HU10-HU12) · [Artefactos de calidad](Sprint-3-‐-Artefactos-de-prueba).
 
