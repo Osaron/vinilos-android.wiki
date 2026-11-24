@@ -23,6 +23,8 @@ La revisión combina tres fuentes:
 
 **Pantallas:** HU01 catálogo de álbumes · HU02 detalle de álbum (con comentarios de HU09) · HU07 crear álbum · HU08 agregar canción · HU09 comentar · selector de coleccionista ([#80](https://github.com/Osaron/vinilos-android/issues/80)) · HU03 catálogo de artistas · HU04 detalle de músico y de banda (con favoritos de HU10 e integrantes de HU12) · HU12 seleccionar músico · HU05 catálogo de coleccionistas · HU06 detalle de coleccionista.
 
+**Ampliación W8:** desde el [PR #142](https://github.com/Osaron/vinilos-android/pull/142) la prueba también revisa la pantalla de **HU15 agregar álbum a la discografía** (selector de álbumes con búsqueda), en las mismas cuatro condiciones, y `ArtistAlbumFlowTest` ESC-52 la valida por separado. Resultado local: sin ERROR. La etiqueta del buscador está enlazada con `labelFor` y sin texto de ayuda duplicado, por lo que lint ya no reporta `LabelFor`.
+
 La prueba falla si aparece un hallazgo de tipo **ERROR**. Para levantar el inventario sin cortar la corrida:
 
 ```powershell
