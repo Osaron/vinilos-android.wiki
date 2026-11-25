@@ -17,6 +17,8 @@ HU11 y HU15 comparten el selector de álbumes. HU13 y HU14 comparten el contrato
 
 **Avance al 23 de noviembre:** HU15 tiene Figma (Flow 10), código y pruebas en el [PR #142](https://github.com/Osaron/vinilos-android/pull/142), en revisión por Tibisay. El selector de álbumes quedó en `ui/albums/picker` para que HU11 lo reutilice. [Resultados de HU15](Historias-adicionales-W8#hu15--implementación-y-pruebas).
 
+**Avance al 25 de noviembre:** HU14 tiene Figma (Flow 11), código y pruebas en el [PR #143](https://github.com/Osaron/vinilos-android/pull/143), fusionado en `develop` con revisión de Hernán y CI aprobada en API 21, 29 y 34 y contra BackVynils aislado. El contrato de premios quedó comprobado para HU13: fecha `yyyy-MM-dd` y lectura previa para no repetir entregas. [Resultados de HU14](Historias-adicionales-W8#hu14--implementación-y-pruebas).
+
 ## Fechas internas propuestas
 
 | Fecha | Resultado esperado |

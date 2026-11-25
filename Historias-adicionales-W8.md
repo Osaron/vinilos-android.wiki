@@ -17,7 +17,7 @@ Reutilizar los detalles de HU04 y HU06, el álbum del catálogo de HU01 y el sel
 |---|---|
 | HU11 | GET /collectors/{collectorId}/albums y POST /collectors/{collectorId}/albums/{albumId}. El DTO contiene price y status (Active o Inactive). |
 | HU13 | GET /prizes y POST /prizes con name, description y organization. |
-| HU14 | POST /prizes/{prizeId}/musicians/{musicianId} o /prizes/{prizeId}/bands/{bandId}, con premiationDate. Comprobar lectura y formato de fecha con una instancia aislada antes de fijar el DTO Android. |
+| HU14 | POST /prizes/{prizeId}/musicians/{musicianId} o /prizes/{prizeId}/bands/{bandId}, con premiationDate. Comprobado con una instancia aislada: la fecha se envía como `yyyy-MM-dd` ([detalle](#hu14--implementación-y-pruebas)). |
 | HU15 | GET /musicians/{id}/albums o /bands/{id}/albums y POST a la ruta del tipo de artista con el ID del álbum al final. |
 
 ## Prototipo y pruebas
@@ -40,7 +40,7 @@ Orden propuesto: HU11 y HU13 pueden avanzar en paralelo. HU14 usa premios existe
 |---|---|---|---|---|---|
 | [HU11 · #140](https://github.com/Osaron/vinilos-android/issues/140) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
 | [HU13 · #138](https://github.com/Osaron/vinilos-android/issues/138) | Contrato HTTP comprobado; rol/acuerdo de equipo pendientes | Disponible | [Flow 12](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2445&starting-point-node-id=154-2445&scaling=scale-down) · [catálogo](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2474) · [formulario](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2500) | Pendiente | Prototipo recorrido y estructura verificados; Android pendiente ([detalle](HU13-Crear-premio-Diseno-y-contrato)) |
-| [HU14 · #139](https://github.com/Osaron/vinilos-android/issues/139) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
+| [HU14 · #139](https://github.com/Osaron/vinilos-android/issues/139) | Criterios y contrato verificados ([detalle](#hu14--implementación-y-pruebas)) | Disponible | [Flow 11 · HU14](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI): frames `HU14-01` a `HU14-08` | [PR #143](https://github.com/Osaron/vinilos-android/pull/143) fusionado en `develop` (revisó Hernán) | ESC-53 a ESC-59, 27 unitarias, backend real y accesibilidad ([resultados](#hu14--implementación-y-pruebas)) |
 | [HU15 · #141](https://github.com/Osaron/vinilos-android/issues/141) | Criterios y contrato verificados ([detalle](#hu15--implementación-y-pruebas)) | Disponible | [Flow 10](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-2): [discografía](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-2) · [agregar](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-70) · [agregado](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-149) | [PR #142](https://github.com/Osaron/vinilos-android/pull/142) en revisión (Tibisay) | ESC-46 a ESC-52, 24 unitarias, backend real y accesibilidad ([resultados](#hu15--implementación-y-pruebas)) |
 
 Para cerrar cada historia, confirmar alcance y rol con el enunciado, estimar en el tablero, publicar los enlaces de Figma, vincular el PR revisado, ejecutar las pruebas y registrar resultados de API real, accesibilidad y desempeño. Tras integrar, asociar el commit y las evidencias al APK de W8 que las incluya.
@@ -73,6 +73,45 @@ Responsable: Óscar ([@Osaron](https://github.com/Osaron)). Rama `feature/HU15-a
 | Backend real | `ArtistAlbumBackendRealTest` + workflow `artist-albums-real.yml` | Contra BackVynils aislado: tras asociar solo cambia la discografía del artista elegido; álbum inexistente responde 404 |
 
 **Resultados locales (22 nov, Pixel 6 API 34 a 320×640):** 24/24 unitarias, suite instrumentada completa con 97 pruebas y 0 fallos (6 omitidas por requerir backend real), lint sin errores. La CI del PR (API 21, 29 y 34 y backend real) queda enlazada en el [PR #142](https://github.com/Osaron/vinilos-android/pull/142/checks).
+
+## HU14 · Implementación y pruebas
+
+Responsable: Donaldo ([@gandaraco](https://github.com/gandaraco)). Rama `feature/HU14-premio-artista`, commits `a648622` y `a5bfc1a`, [PR #143](https://github.com/Osaron/vinilos-android/pull/143) fusionado en `develop` el 25 de noviembre (commit `f5cf482`), con revisión de Hernán. Documento técnico: [`docs/HU14-asignar-premio.md`](https://github.com/Osaron/vinilos-android/blob/develop/docs/HU14-asignar-premio.md).
+
+**Flujo:** Detalle de músico o banda → sección **Premios** (nombre · organización · fecha) → **+ Agregar premio** (visible con coleccionista activo, como HU12 y HU15) → elegir un premio existente → **Elegir fecha** en el calendario del sistema, sin fechas futuras → **Asignar premio** → vuelve al detalle con el aviso "Premio asignado." y los premios recargados. Diseño en el [Figma del equipo](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI), Flow 11, frames `HU14-01` a `HU14-08`.
+
+**Contrato comprobado con BackVynils aislado** (commit `7178f83`) **y decisiones:**
+
+| Acción | Ruta usada |
+|---|---|
+| Catálogo de premios | `GET /prizes` |
+| Premios del artista | `GET /musicians/{id}` · `GET /bands/{id}` (`performerPrizes` trae solo ID y fecha; la app cruza con `/prizes` para mostrar el nombre) |
+| Asignar | `POST /prizes/{prizeId}/musicians/{id}` · `POST /prizes/{prizeId}/bands/{id}` con `{"premiationDate":"yyyy-MM-dd"}` |
+
+| Hallazgo en el backend | Decisión en la app |
+|---|---|
+| Con `dd/MM/yyyy` guarda otra fecha sin avisar (lee mes/día); sin fecha responde 500 | Se envía siempre `yyyy-MM-dd` y se muestra `dd/MM/yyyy`; el botón exige premio y fecha |
+| Repetir el mismo envío crea dos entregas | Se leen los premios del artista antes de enviar y se bloquea el mismo premio con la misma fecha; otra fecha sí se permite |
+| El `POST` no valida el tipo: acepta un ID de banda en la ruta de músicos | La lectura previa por la ruta del tipo responde 404 y evita el envío |
+| Si se pierde la respuesta, no se sabe si guardó | Se vuelve a leer al artista para confirmar antes de ofrecer el reintento; no hay reintento automático |
+
+**Integración con HU13:** el selector usa solo `id`, `name` y `organization` de `GET /prizes`, así que un premio creado en HU13 aparece sin cambios. El recorrido integrado queda pendiente hasta que HU13 esté en `develop`.
+
+| Caso | Prueba | Qué verifica |
+|---|---|---|
+| ESC-53 | `ArtistPrizeFlowTest` | Sin coleccionista activo se ven los premios, pero no **+ Agregar premio** |
+| ESC-54 | `ArtistPrizeFlowTest` | Músico: elegir premio y fecha, rotar (conserva el borrador), asignar y ver el aviso en el detalle |
+| ESC-55 | `ArtistPrizeFlowTest` | Banda: la asignación usa su tipo y su ID |
+| ESC-56 | `ArtistPrizeFlowTest` | Un error al guardar conserva premio y fecha, y el reintento guarda |
+| ESC-57 | `ArtistPrizeFlowTest` | No permite repetir el mismo premio con la misma fecha |
+| ESC-58 | `ArtistPrizeFlowTest` | Fallo de red al cargar: mensaje y **Reintentar** |
+| ESC-59 | `ArtistPrizeFlowTest` | Accessibility Test Framework sobre el formulario y los premios del detalle, sin ERROR |
+| Unitarias | `AssignPrizeViewModelTest` (15) · `ArtistPrizeServiceAdapterTest` (12, MockWebServer) | Premio y fecha obligatorios, fecha futura rechazada, un solo envío con doble toque, borrador tras recrear, rutas por tipo, validación de la confirmación, sin reintento automático |
+| Backend real | `ArtistPrizeBackendRealTest` (5) + workflow `artist-prizes-real.yml` | Contra BackVynils aislado: tras asignar a un músico y a una banda solo cambian los premios del artista elegido; premio inexistente responde 404; un ID de otro tipo responde 404 en la lectura |
+
+**Resultados.** Local (24 nov): 234 unitarias sin fallos (15 omitidas por requerir backend real), las 5 de backend real aprobadas contra una instancia aislada y lint sin errores; sin emulador local, las instrumentadas se ejecutaron en la CI. CI del PR sobre `a5bfc1a` (25 nov), todo aprobado: [Android](https://github.com/Osaron/vinilos-android/actions/runs/45615401614) con las pruebas instrumentadas en API 21, 29 y 34, [HU14 Backend real](https://github.com/Osaron/vinilos-android/actions/runs/45615401559), [HU03 Backend real](https://github.com/Osaron/vinilos-android/actions/runs/45615401635) y [Portada HTTPS real](https://github.com/Osaron/vinilos-android/actions/runs/45615401841). La primera corrida falló en `ArtistDetailNavigationTest` porque la sección Premios dejaba el álbum fuera de pantalla; la prueba ahora se desplaza hasta el álbum.
+
+**Pendiente:** recorrido manual con TalkBack y texto ampliado, recorrido integrado con HU13 y evidencia sobre el APK final que incluya la historia.
 
 Referencias del proceso anterior: [Diseño UX/UI del MVP](Diseño-UX-UI) · [Matriz de regresión HU01–HU08](Matriz-de-evidencias-del-MVP-W8) · [Integración HU09, HU10 y HU12](Integración-Sprint-3-HU09-HU10-HU12) · [Artefactos de calidad](Sprint-3-‐-Artefactos-de-prueba).
 
