@@ -47,4 +47,4 @@ El [corte 0.4.0 W8](Corte-de-Vinilos-0.4.0-W8) reúne el resultado de la CI, la 
 HU13 integrada en develop6f52aa4 mediante PR144. [Validación postmerge y perfilamiento medido](HU13-Validacion-y-perfilamiento-Hernan) · [Matriz de accesibilidad, evidencias y límites](Matriz-de-accesibilidad-W8-Hernan). El APK oficial y la regresión del candidato final siguen por confirmar; los cortes anteriores se conservan como antecedentes.
 
 
-[Revisión HU14 por Hernán y corrección de confirmación de fecha, PR146](HU14-Revision-Hernan-W8). Corte base6f52aa4 yfix943dd29 separados; CI aprobada enAPI21/29/34 ybackend real; revisión/merge pendientes.
+[Revisión HU14 por Hernán y corrección de confirmación de fecha, PR146](HU14-Revision-Hernan-W8). Corte base6f52aa4 yfix943dd29 separados; CI aprobada enAPI21/29/34 ybackend real; PR146 fusionado en developcc75082;29JVM y8API35 postmerge aprobadas.

@@ -137,4 +137,4 @@ Primero validar criterios y producir los cuatro flujos en Figma. HU11 y HU15 com
 
 ## Revisión cruzada HU14 · Hernán · 26nov2026
 
-R03 ejecutada:27 pruebas JVM y7 recorridos API35 del corte integrado aprobados. Se detectó una confirmación de fecha incompleta mediante respuesta simulada; la corrección y2 pruebas nuevas están en [PR146](https://github.com/Osaron/vinilos-android/pull/146), conCI aprobada enAPI21/29/34 ybackend real;pendiente de revisión/merge. [Informe de revisión y evidencias](HU14-Revision-Hernan-W8). No se declara el cambio como integrado ni el APK como oficial.
+R03 ejecutada:27 pruebas JVM y7 recorridos API35 del corte integrado aprobados. Se detectó una confirmación de fecha incompleta mediante respuesta simulada; la corrección y2 pruebas nuevas están en [PR146](https://github.com/Osaron/vinilos-android/pull/146), conCI aprobada enAPI21/29/34 ybackend real;fusionado en developcc75082 yvalidado después delmerge. [Informe de revisión y evidencias](HU14-Revision-Hernan-W8). La corrección está integrada y validada; el APK oficial sigue por confirmar.

@@ -79,7 +79,7 @@ La herramienta opt-in no modifica código de producción y se conserva como evid
 - [ ] Diagnóstico del GET auxiliar si reaparece; no afirmar una corrida diagnóstica completamente aprobada.
 - [ ] Confirmar SHA/hash/URL del APK oficial y su representatividad respecto de este corte.
 - [ ] Recibir exploración/Monkey de Óscar y cerrar la matriz del candidato con evidencias del resto de historias.
-- [x] Revisión cruzada HU14 ejecutada: [resultado y corrección PR146](HU14-Revision-Hernan-W8). La corrección sigue pendiente de revisión/merge.
+- [x] Revisión cruzada HU14 ejecutada: [resultado y corrección PR146](HU14-Revision-Hernan-W8). La corrección está integrada en develop cc75082 y validada después del merge.
 - [ ] Cobertura hablada detallada150%/horizontal y cierre grupal según el plan.
 
 Datos: [JSON original](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu13-6f52aa4/perfilamiento/intento-1/HU13-perf-1795711626765.json) · [resumen](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu13-6f52aa4/perfilamiento/RESUMEN.json) · [entorno](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu13-6f52aa4/perfilamiento/ENTORNO.json) · [log](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu13-6f52aa4/perfilamiento/ANDROID_INTENTO_1.log) · [verificación posterior](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu13-6f52aa4/perfilamiento/VERIFICACION_POSTERIOR.json) · [fuente diagnóstica](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu13-6f52aa4/perfilamiento/PrizeProfilingTest.kt).

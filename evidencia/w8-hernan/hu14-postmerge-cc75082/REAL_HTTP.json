@@ -1,0 +1,215 @@
+{
+  "baseUrl": "http:\/\/10.0.2.2:3001\/",
+  "prizeId": 18,
+  "uniqueName": "HU13-real-1795722813490",
+  "postCreateCount": 1,
+  "backendPostCount": 1,
+  "otherArtistsUnchanged": true,
+  "targetsVerified": 2,
+  "requests": [
+    {
+      "method": "GET",
+      "path": "\/musicians",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/bands",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/musicians\/100",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/bands\/101",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/collectors",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "request": "{\"description\":\"Integración real HU13-HU14\",\"name\":\"HU13-real-1795722813490\",\"organization\":\"Vinilos pruebas aisladas\"}"
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/musicians\/100",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/musicians\/100",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes\/18\/musicians\/100",
+      "status": 200,
+      "request": "{\"premiationDate\":\"2020-05-01\"}"
+    },
+    {
+      "method": "GET",
+      "path": "\/musicians\/100",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/bands\/101",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/bands\/101",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/bands\/101",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes\/18\/bands\/101",
+      "status": 200,
+      "request": "{\"premiationDate\":\"2020-05-01\"}"
+    },
+    {
+      "method": "GET",
+      "path": "\/musicians\/100",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/bands\/101",
+      "status": 200,
+      "request": null
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "request": null
+    }
+  ]
+}

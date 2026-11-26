@@ -2,7 +2,13 @@
 
 26 de noviembre de 2026, Colombia. Modelo recomendado: Sol. Revisión del corte integrado `develop` `6f52aa4ab81aced67296e0735ff985335a9e1794`, con una corrección posterior aislada en `943dd297a01ae79981f4e70ea232e49cb1587069`.
 
-**Resultado:** revisión R03 ejecutada; se encontró una validación incompleta de la confirmación de fecha. Se reprodujo con respuesta HTTP simulada y se corrigió en [PR #146 hacia develop](https://github.com/Osaron/vinilos-android/pull/146). CI aprobada enAPI21/29/34 ybackend real. El PR sigue pendiente de revisión/merge; no se presenta la corrección como integrada ni se publica un APK oficial.
+**Resultado:** revisión R03 ejecutada; se encontró una validación incompleta de la confirmación de fecha. Se reprodujo con respuesta HTTP simulada y se corrigió en [PR #146 hacia develop](https://github.com/Osaron/vinilos-android/pull/146). CI aprobada enAPI21/29/34 ybackend real. PR146 fusionado el26nov en developcc75082; corrección integrada yvalidación postmerge aprobada. El APKoficial sigue por confirmar.
+
+## Validación después del merge · 26nov2026
+
+PR146 **MERGED** en developcc75082. Se ejecutaron **29/29 JVM y8/8 pruebas API35**,0 fallos/omisiones:7 recorridosHU14 con dobles y1HTTP real. PremioID18 creado una vez y asignado a músico100/banda101 confecha2020-05-01, verificando que el otro artista no cambiara. R06 cerrado. El código de app coincide con943dd29; el árbol completo suma documentación/concurrency dePR147, sin nueva matrizCI delmerge. APKlocal3001/debug, nooficial.
+
+[Informe postmerge](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu14-postmerge-cc75082/RESULTADO.md) · [Corte yhashes](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu14-postmerge-cc75082/CORTE.json) · [Log Android](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu14-postmerge-cc75082/ANDROID.log) · [HTTP real](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu14-postmerge-cc75082/REAL_HTTP.json) · [Creación](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu14-postmerge-cc75082/real-03-creado.png) · [Premio seleccionado para banda](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8-hernan/hu14-postmerge-cc75082/real-05-BAND-premio-seleccionado.png).
 
 ## Hallazgo reproducido y corrección
 
@@ -42,7 +48,7 @@ PR146, SHA943dd29: [Android45869895654](https://github.com/Osaron/vinilos-androi
 | API34 | 109 | 10 | 0 |
 | HU14 backend real | 5 | 0 | 0 |
 
-Los7 casos HU14 pasan sin omisiones en cada API. La suite JVM incluye29 casos HU14 (15 ViewModel+14 adaptador). El primer intento API21 falló antes de tests por HTTP429; se reintentó solo el job fallido y se conservó la evidencia inicial. No hubo cambio de código para resolver ese incidente. **El PR sigue abierto: falta revisión del equipo ymerge autorizado.**
+Los7 casos HU14 pasan sin omisiones en cada API. La suite JVM incluye29 casos HU14 (15 ViewModel+14 adaptador). El primer intento API21 falló antes de tests por HTTP429; se reintentó solo el job fallido y se conservó la evidencia inicial. No hubo cambio de código para resolver ese incidente. **Actualización: PR146 ya está fusionado en developcc75082; ver validación postmerge.**
 
 ## Ejecuciones separadas
 
@@ -79,10 +85,10 @@ En el APK base, instalar app/testAPK y ejecutar `adb shell am instrument -w -e c
 - [x] Reproducir el hallazgo antes del cambio; conservar resultado fallido.
 - [x] Preparar ypublicar corrección mínima y2 pruebas nuevas en PR146.
 - [x] Verificar conclusión yartefactos de CI del nuevo SHA.
-- [ ] Revisión del equipo ymerge explícito del PR146.
+- [x] PR146 fusionado yvalidación afectada delcorte integrado aprobada.
 - [ ] Vincular el APK oficial al corte que incluya las correcciones aceptadas.
 
-R03 cierra la tarea de revisión, no los pendientes de integración/candidato. Mantener las limitaciones de TalkBack, Q01/Q02/Q07/Q08 yfase6 del plan. No se cerró #139 ni se realizó merge/release.
+R03 y R06 están cerrados: revisión, corrección y validación posterior al merge. Sigue pendiente el candidato oficial. Mantener las limitaciones de TalkBack, Q01/Q02/Q07/Q08 yfase6 del plan. En esta validación no se cerró #139 ni se publicó una release; el merge de146 quedó confirmado.
 
 ## Archivos de soporte
 

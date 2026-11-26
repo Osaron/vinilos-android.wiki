@@ -1,0 +1,61 @@
+{
+  "url": "https://github.com/Osaron/vinilos-android/pull/146",
+  "number": 146,
+  "state": "closed",
+  "merged": true,
+  "mergeable": false,
+  "draft": false,
+  "body": "Al asignar un premio con fecha 2020-05-01, HU14 aceptaba una respuesta 200 que confirmara el mismo premio y artista con otra fecha, por ejemplo 2020-01-05. El adaptador ahora compara la fecha normalizada de la respuesta con la enviada y rechaza una fecha distinta, inválida o ausente. Conserva la aceptación de yyyy-MM-dd y del timestamp ISO del backend.\n\nValidación de 943dd29: 29/29 pruebas JVM de HU14 locales aprobadas; dos pruebas nuevas cubren confirmaciones incorrectas y el timestamp correcto. Compilación app/testAPK y Lint sin errores (25 advertencias). CI Android 45869895654 aprobada: 240 JVM aprobadas y 15 omitidas; 109 instrumentadas aprobadas por API21/29/34, con 8/10/10 omitidas. Los 7 escenarios HU14 pasan sin omisiones en cada API. HU14 Backend real 45869895690: 5/5 aprobadas; HU03 Backend real también aprobado. Los 6 checks del PR están verdes. API21 falló inicialmente antes de los tests por HTTP429 al descargar dependencias; se reintentó solo el job fallido, sin cambios de código, y pasó.\n\n[Revisión R03 de Hernán y evidencias](https://github.com/Osaron/vinilos-android/wiki/HU14-Revision-Hernan-W8). La sonda de regresión reproduce la aceptación incorrecta con MockWebServer antes del cambio; no se afirma haber observado una fecha errónea en el backend real. Relacionado con #139, sin cierre automático. No modifica fecha elegida, rutas, selección, backend, versión ni publicación del APK.",
+  "title": "fix(HU14): validar la fecha confirmada al asignar un premio",
+  "base": "develop",
+  "base_sha": "6f52aa4ab81aced67296e0735ff985335a9e1794",
+  "head": "fix/hu14-validar-fecha-confirmada",
+  "head_sha": "943dd297a01ae79981f4e70ea232e49cb1587069",
+  "head_repo_id": 1413479679,
+  "head_repo_full_name": "Osaron/vinilos-android",
+  "merge_commit_sha": "cc75082c0f2e55bd63b2e0f48f887d6a4d6f499e",
+  "user": {
+    "login": "h-gordillog",
+    "name": "h-gordillog",
+    "email": null,
+    "avatar_url": "https://avatars.githubusercontent.com/u/256697259?v=4",
+    "id": 256697259
+  },
+  "requested_reviewers": null,
+  "requested_team_reviewers": null,
+  "diff": "@@ -113,6 +113,9 @@ class ArtistPrizeServiceAdapter(private val service: ArtistPrizeService) {\n         }\n         require(response.prize?.id == prizeId) { \"La confirmación no corresponde al premio solicitado\" }\n         require(response.performer?.id == artistId) { \"La confirmación no corresponde al artista solicitado\" }\n+        require(PrizeDate.fromBackend(response.premiationDate) == date) {\n+            \"La confirmación no corresponde a la fecha solicitada\"\n+        }\n     }\n \n     private fun toPrize(dto: PrizeDto): Prize? {\n@@ -147,6 +147,26 @@ class ArtistPrizeServiceAdapterTest {\n         }\n     }\n \n+    @Test fun rechazaUnaConfirmacionConFechaDistintaInvalidaOAusente() = runTest {\n+        val dates = listOf(\"\\\"2020-01-05T00:00:00.000Z\\\"\", \"\\\"no-fecha\\\"\", \"null\")\n+        dates.forEach { date ->\n+            server.enqueue(json(\"\"\"{\"id\":7,\"prize\":{\"id\":100},\"performer\":{\"id\":100},\"premiationDate\":$date}\"\"\"))\n+            try {\n+                repository.assignPrize(ArtistType.MUSICIAN, 100, 100, \"2020-05-01\")\n+                fail(\"Debe rechazar la confirmación con fecha $date\")\n+            } catch (error: IllegalArgumentException) {\n+                assertEquals(\"La confirmación no corresponde a la fecha solicitada\", error.message)\n+            }\n+        }\n+        assertEquals(\"Un POST por intento explícito, sin reenvíos automáticos\", 3, server.requestCount)\n+    }\n+\n+    @Test fun aceptaUnaConfirmacionConLaMismaFechaEnFormatoCompletoDelBackend() = runTest {\n+        server.enqueue(json(\"\"\"{\"id\":7,\"prize\":{\"id\":100},\"performer\":{\"id\":100},\"premiationDate\":\"2020-05-01T00:00:00.000Z\"}\"\"\"))\n+        repository.assignPrize(ArtistType.MUSICIAN, 100, 100, \"2020-05-01\")\n+        assertEquals(1, server.requestCount)\n+    }\n+\n     @Test fun propagaElNoEncontradoDelBackend() = runTest {\n         server.enqueue(json(\"\"\"{\"statusCode\":404,\"message\":\"The prize with the given id was not found\"}\"\"\", 404))\n         try {",
+  "comments": [
+    {
+      "url": "https://github.com/Osaron/vinilos-android/pull/146#pullrequestreview-6079759791",
+      "body": "",
+      "user": {
+        "login": "Osaron",
+        "name": "Osaron",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/109883733?u=0e08a806d6202143412869946b7c467816392d6f&v=4",
+        "id": 109883733
+      },
+      "id": 6079759791,
+      "pull_request_review_id": null,
+      "in_reply_to_id": null,
+      "created_at": "2026-11-26T19:49:19Z",
+      "updated_at": null,
+      "review": "APPROVED",
+      "side": null,
+      "line": null,
+      "start_line": null,
+      "path": null,
+      "body_html": ""
+    }
+  ],
+  "created_at": "2026-11-26T17:41:44Z",
+  "updated_at": "2026-11-26T19:49:49Z",
+  "closed_at": "2026-11-26T19:49:49Z",
+  "merged_at": "2026-11-26T19:49:48Z",
+  "commits": 1,
+  "changed_files": 2,
+  "additions": 23,
+  "deletions": 0,
+  "display_url": "https://github.com/Osaron/vinilos-android/pull/146",
+  "display_title": "fix(HU14): validar la fecha confirmada al asignar un premio"
+}
