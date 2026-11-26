@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-11-26T17:38:41" hostname="Mac.lan" time="0.223">
+  <properties/>
+  <testcase name="asignaAUnMusicoConLaFechaEnElCuerpo" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.173"/>
+  <testcase name="leeLosPremiosDeUnaBandaPorLaRutaDeBandas" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.008"/>
+  <testcase name="sinPremiosNoConsultaElCatalogo" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.004"/>
+  <testcase name="noEnviaIdentificadoresNiFechasInvalidas" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.002"/>
+  <testcase name="rechazaUnaConfirmacionDeOtroPremioOArtista" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.004"/>
+  <testcase name="listaLosPremiosValidosOrdenadosPorNombre" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.003"/>
+  <testcase name="laFechaSeValidaYSeMuestraEnFormatoLocal" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.003"/>
+  <testcase name="unaConexionCortadaNoSeReintentaSola" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.008"/>
+  <testcase name="propagaElNoEncontradoDelBackend" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.005"/>
+  <testcase name="asignaAUnaBandaPorLaRutaDeBandas" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.003"/>
+  <testcase name="cruzaLosPremiosDelMusicoConElCatalogoPorSuRuta" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.005"/>
+  <testcase name="rechazaUnDetalleDeOtroArtista" classname="co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[nov. 26, 2026 12:38:41 P. M. okhttp3.mockwebserver.MockWebServer$SocketHandler handle
+ADVERTENCIA: MockWebServer[63697] connection from /127.0.0.1 didn't make a request
+]]></system-err>
+</testsuite>

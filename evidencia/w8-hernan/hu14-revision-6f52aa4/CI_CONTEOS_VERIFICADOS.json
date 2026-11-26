@@ -1,0 +1,70 @@
+{
+  "sha": "943dd297a01ae79981f4e70ea232e49cb1587069",
+  "run": 45869895654,
+  "build": {
+    "tests": 255,
+    "failures": 0,
+    "ignored": 15,
+    "passed": 240,
+    "zip_sha256": "892297fe9f17fb4a2b8628182e6630c9d38e190e118cd207997bd45459c61d49",
+    "hu14": {
+      "ArtistPrizeServiceAdapterTest": {
+        "tests": 14,
+        "failures": 0,
+        "ignored": 0,
+        "passed": 14
+      },
+      "AssignPrizeViewModelTest": {
+        "tests": 15,
+        "failures": 0,
+        "ignored": 0,
+        "passed": 15
+      }
+    }
+  },
+  "api29": {
+    "tests": 119,
+    "failures": 0,
+    "skipped": 10,
+    "passed": 109,
+    "zip_sha256": "f28325d358a95fb959164b24df6ae43aa0b5f1021711d78b84c956b385e69ae2",
+    "hu14": {
+      "ArtistPrizeFlowTest": {
+        "tests": 7,
+        "failures": 0,
+        "skipped": 0,
+        "passed": 7
+      }
+    }
+  },
+  "api34": {
+    "tests": 119,
+    "failures": 0,
+    "skipped": 10,
+    "passed": 109,
+    "zip_sha256": "5de751eac8cd5feb8b428bb8f3df81d413aa09e6afa4d30be7fb01b07d20ccaf",
+    "hu14": {
+      "ArtistPrizeFlowTest": {
+        "tests": 7,
+        "failures": 0,
+        "skipped": 0,
+        "passed": 7
+      }
+    }
+  },
+  "api21": {
+    "tests": 117,
+    "failures": 0,
+    "skipped": 8,
+    "passed": 109,
+    "zip_sha256": "e67db8d112e24c2c09c0c8cacf5d1066407c568a0ece8debee55daa3d1012597",
+    "hu14": {
+      "ArtistPrizeFlowTest": {
+        "tests": 7,
+        "failures": 0,
+        "skipped": 0,
+        "passed": 7
+      }
+    }
+  }
+}

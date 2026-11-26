@@ -1,0 +1,43 @@
+{
+  "baseline_sha": "6f52aa4ab81aced67296e0735ff985335a9e1794",
+  "fix_sha": "943dd297a01ae79981f4e70ea232e49cb1587069",
+  "jvm": [
+    {
+      "name": "co.edu.uniandes.vinilos.AssignPrizeViewModelTest",
+      "tests": "15",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "timestamp": "2026-11-26T17:40:38",
+      "hostname": "Mac.lan",
+      "time": "0.025"
+    },
+    {
+      "name": "co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest",
+      "tests": "14",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "timestamp": "2026-11-26T17:40:38",
+      "hostname": "Mac.lan",
+      "time": "0.374"
+    }
+  ],
+  "lint": {
+    "Warning": 25
+  },
+  "previous_ui_on_baseline": {
+    "passed": 7,
+    "failed": 0,
+    "duration_seconds": 17.26,
+    "api": 35,
+    "data": "in-memory repositories"
+  },
+  "regression_before_fix": {
+    "tests": 1,
+    "failures": 1,
+    "scope": "MockWebServer wrong-date 200 response"
+  },
+  "apk_sha256": "c334f5ff339d6c020dce5ec212c65291fac03d1d1a4355872064b4770b6e0350",
+  "candidate_official": false
+}

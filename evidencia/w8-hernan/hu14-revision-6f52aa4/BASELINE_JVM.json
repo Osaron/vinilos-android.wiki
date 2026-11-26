@@ -1,0 +1,24 @@
+[
+  {
+    "class": "AssignPrizeViewModelTest",
+    "name": "co.edu.uniandes.vinilos.AssignPrizeViewModelTest",
+    "tests": "15",
+    "skipped": "0",
+    "failures": "0",
+    "errors": "0",
+    "timestamp": "2026-11-26T17:38:41",
+    "hostname": "Mac.lan",
+    "time": "0.017"
+  },
+  {
+    "class": "ArtistPrizeServiceAdapterTest",
+    "name": "co.edu.uniandes.vinilos.ArtistPrizeServiceAdapterTest",
+    "tests": "12",
+    "skipped": "0",
+    "failures": "0",
+    "errors": "0",
+    "timestamp": "2026-11-26T17:38:41",
+    "hostname": "Mac.lan",
+    "time": "0.223"
+  }
+]

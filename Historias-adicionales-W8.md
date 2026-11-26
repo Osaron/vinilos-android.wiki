@@ -133,3 +133,8 @@ Primero validar criterios y producir los cuatro flujos en Figma. HU11 y HU15 com
 - **W7:** entrega y acceso del evaluador confirmados por el equipo. Acta 07, retrospectiva, gráfica, coevaluación y APK probado documentados en el [checklist W7](Requisitos-Coursera-Sprint-3-verificados#avance-esperado-w7).
 - **Código integrado:** HU01–HU08 y ampliaciones HU09, HU10 y HU12. Se cerraron los tickets #92–#95 de servicio, selección, estados y pruebas de HU12. El #91 conserva pendiente la confirmación de revisión del diseño. El #121 registra la corrección del foco y las pruebas del sintetizador; queda verificar el anuncio mediante escucha humana. [Evidencias de HU12](Sprint-3-‐-Artefactos-de-prueba).
 - **W8 pendiente:** ejecutar y documentar las pruebas finales, cerrar el Acta 08, completar las actividades de Coursera y verificar el APK definitivo. El estado actual de tarjetas debe comprobarse en el [tablero](https://github.com/users/Osaron/projects/2/views/1).
+
+
+## Revisión cruzada HU14 · Hernán · 26nov2026
+
+R03 ejecutada:27 pruebas JVM y7 recorridos API35 del corte integrado aprobados. Se detectó una confirmación de fecha incompleta mediante respuesta simulada; la corrección y2 pruebas nuevas están en [PR146](https://github.com/Osaron/vinilos-android/pull/146), conCI aprobada enAPI21/29/34 ybackend real;pendiente de revisión/merge. [Informe de revisión y evidencias](HU14-Revision-Hernan-W8). No se declara el cambio como integrado ni el APK como oficial.

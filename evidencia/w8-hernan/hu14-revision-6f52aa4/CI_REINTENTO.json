@@ -1,0 +1,13 @@
+{
+  "run": 45869895654,
+  "sha": "943dd297a01ae79981f4e70ea232e49cb1587069",
+  "reason": "API21 dependency resolution HTTP429 from Maven Central and Gradle plugins; before instrumented tests",
+  "initial_results": {
+    "build": "success",
+    "api29": "success",
+    "api34": "success",
+    "api21": "failure_before_tests"
+  },
+  "action": "rerun failed jobs only; no source changes",
+  "status": "requested"
+}

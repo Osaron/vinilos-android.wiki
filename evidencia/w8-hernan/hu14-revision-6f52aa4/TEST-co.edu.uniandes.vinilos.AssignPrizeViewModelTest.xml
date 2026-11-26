@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-11-26T17:38:41" hostname="Mac.lan" time="0.017">
+  <properties/>
+  <testcase name="siSePierdeLaRespuestaConfirmaLeyendoAlArtista" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.007"/>
+  <testcase name="rechazaUnaFechaFuturaYConservaLaAnterior" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.001"/>
+  <testcase name="laFechaSolaNoBasta" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.001"/>
+  <testcase name="cargaLosPremiosYExigePremioYFecha" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.001"/>
+  <testcase name="unRechazoConservaElBorradorYElReintentoGuarda" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.0"/>
+  <testcase name="bloqueaElMismoPremioConLaMismaFecha" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.001"/>
+  <testcase name="asignaAUnMusicoConElPremioYLaFechaElegidos" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.001"/>
+  <testcase name="elDetalleMuestraLosPremiosYSeRecargaTrasAsignar" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.0"/>
+  <testcase name="siNoPuedeConfirmarElReintentoNoDuplicaLaEntrega" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.001"/>
+  <testcase name="asignaAUnaBandaConservandoSuTipo" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.001"/>
+  <testcase name="unDobleToqueEnviaUnaSolaVez" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.0"/>
+  <testcase name="unErrorDeCargaPermiteReintentar" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.001"/>
+  <testcase name="descartaUnPremioGuardadoQueYaNoExiste" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.001"/>
+  <testcase name="conservaPremioYFechaAlRecrear" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.0"/>
+  <testcase name="ignoraFechasMalFormadasYPremiosQueNoExisten" classname="co.edu.uniandes.vinilos.AssignPrizeViewModelTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
