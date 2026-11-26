@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "method": "host fresh HTTP connection, separate from timed Android run",
+  "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "3565",
+    "ETag": "W/\"ded-gF6VOtVMoiejpAYTvRh2KZ0CJ/8\"",
+    "Date": "Thu, 26 Nov 2026 16:48:05 GMT",
+    "Connection": "close"
+  },
+  "run_id": "HU13-perf-1795711626765",
+  "raw_before": 9,
+  "raw_after": 19,
+  "new_records": 10,
+  "created_ids": [
+    11,
+    17,
+    12,
+    10,
+    15,
+    13,
+    8,
+    16,
+    14,
+    9
+  ],
+  "all_previous_prize_fields_unchanged": true,
+  "scope": "verification of persisted fields; not a successful completion of failed Android test"
+}

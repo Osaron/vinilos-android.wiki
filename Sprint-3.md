@@ -40,3 +40,8 @@ El [corte 0.4.0 W8](Corte-de-Vinilos-0.4.0-W8) reúne el resultado de la CI, la 
 - [ScannerHU09 · Hernán ·21nov](HU09-Accessibility-Scanner-Hernán): descripción duplicada corregida enPR#125; cinco escaneos posteriores sin sugerencias,5/5 regresiónHU09 aprobadas. Integrado en develop mediante PR #125. Los escaneos corresponden a HU09.
 
 - [Regresión integrada deHernán ·22nov](Regresión-Hernán-develop-22nov): developf915d34,168JVM ejecutadas sinfallos(7opt-inomitidas),22/22condobles y3/3HTTP realesHU06/HU08/HU09,con7capturas ySQL. No correspondealAPKpublicadov0.4.0-w8.
+
+
+## Aporte HU13 · 26 de noviembre
+
+HU13 integrada en develop6f52aa4 mediante PR144. [Validación postmerge y perfilamiento medido](HU13-Validacion-y-perfilamiento-Hernan) · [Matriz de accesibilidad, evidencias y límites](Matriz-de-accesibilidad-W8-Hernan). El APK oficial y la regresión del candidato final siguen por confirmar; los cortes anteriores se conservan como antecedentes.

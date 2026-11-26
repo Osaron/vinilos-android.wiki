@@ -1,0 +1,18 @@
+{
+  "sha": "6f52aa4ab81aced67296e0735ff985335a9e1794",
+  "branch": "develop",
+  "tree": "e715014356e94c5a02d58650c370170210653aa1",
+  "validated_pr_head": "f9783a62a21778a37da9a9d50a3c8dafc24f7d4f",
+  "pr_head_tree": "e715014356e94c5a02d58650c370170210653aa1",
+  "same_tree_as_validated_pr": true,
+  "apk": "app-develop-6f52aa4-local3001-debug.apk",
+  "apk_sha256": "e2f8031b99211ae5cd45821c77b70c0d5093591835b534e679cf0acfb8aa7243",
+  "local_api": 35,
+  "smoke_passed": 4,
+  "quality_passed": 7,
+  "real_http_passed": 1,
+  "total_passed": 12,
+  "failed": 0,
+  "elapsed_seconds": 35.349,
+  "official_candidate_confirmed": false
+}

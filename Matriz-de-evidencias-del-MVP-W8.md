@@ -48,3 +48,8 @@ Comparación del 22 de noviembre entre `main` (`1be386e`) y `develop` (`f915d34`
 [Requisitos de Coursera](Requisitos-Coursera-Sprint-3-verificados) · [Plan y evidencias del Sprint 3](Sprint-3) · [Actas](Actas-de-reunión)
 
 [Perfilamiento, exploración sistemática y reconocimiento aleatorio del MVP](Perfilamiento-y-exploración-del-MVP-W8).
+
+
+## Aporte HU13 · 26 de noviembre
+
+HU13 integrada en develop6f52aa4 mediante PR144. [Validación postmerge y perfilamiento medido](HU13-Validacion-y-perfilamiento-Hernan) · [Matriz de accesibilidad, evidencias y límites](Matriz-de-accesibilidad-W8-Hernan). El APK oficial y la regresión del candidato final siguen por confirmar; los cortes anteriores se conservan como antecedentes.

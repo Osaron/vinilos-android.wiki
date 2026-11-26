@@ -1,6 +1,8 @@
 # HU13 · Diseño de crear premios y contrato
 
-Actualizado el **25 de noviembre de 2026**, Colombia. Responsable: Hernán. Issue [#138](https://github.com/Osaron/vinilos-android/issues/138). Estado: **diseño navegable publicado; Kotlin y pruebas Android pendientes**.
+Actualizado el **26 de noviembre de 2026**, Colombia. Responsable: Hernán. Issue [#138](https://github.com/Osaron/vinilos-android/issues/138). Estado: **Android integrado en develop6f52aa4 mediante PR144; pruebas y perfilamiento publicados**.
+
+[Resultados Android, CI, integración HU14 y mediciones](HU13-Validacion-y-perfilamiento-Hernan) · [Accesibilidad y límites](Matriz-de-accesibilidad-W8-Hernan). Los apartados de diseño/contrato siguientes documentan el avance original; las referencias a Android pendiente se corrigen abajo con su alcance.
 
 ## Enlaces del entregable
 
@@ -50,7 +52,7 @@ El caso de resultado incierto tiene catálogo contextual propio y regreso al bor
 - **Estructura:** 984 descendientes, 209 textos, 145 instancias, 18 instancias de campo Material, 24 botones Material y 259 nodos con variables vinculadas. No hay imágenes aplanadas usadas como pantallas.
 - **Tipografía:** todos los textos del nuevo flujo pertenecen a Roboto. Son recuentos estructurales del diseño, no métricas de rendimiento de Android.
 
-**Límites:** Figma simula la escritura con datos fijos al tocar un campo; no es un formulario con entrada libre ni realiza HTTP. Las pantallas alternas muestran el tratamiento previsto de los errores, sin provocar una caída real de la API. No se han probado todavía borrador real, rotación, doble toque, TalkBack, Scanner ni API 21/29/34 de HU13. La referencia al selector HU14 es visual; no acredita integración real ni modifica el flujo original de Donaldo.
+**Límites:** Figma simula la escritura con datos fijos al tocar un campo; no es un formulario con entrada libre ni realiza HTTP. Las pantallas alternas muestran el tratamiento previsto de los errores, sin provocar una caída real de la API. Al publicar el diseño todavía faltaban esas pruebas Android. Posteriormente se probaron borrador, rotación, doble toque, Scanner y CI API21/29/34; TalkBack tiene confirmación funcional manual y límites de cobertura detallada. Ver el informe Android enlazado arriba. La referencia del prototipo al selector HU14 es visual. La integración HTTP posterior queda documentada por separado en el informe Android.
 
 ## Contrato HTTP previo, comprobado el 24 de noviembre
 
@@ -71,11 +73,11 @@ Se ejecutaron 16 consultas. El formulario debe conservar borrador ante fallo con
 
 ## Accesibilidad prevista
 
-Etiquetas permanentes, errores por campo además del color, foco en primer inválido, objetivos táctiles de 48 dp y anuncios de carga/guardado/éxito una vez. Contenido desplazable para fuente ampliada y horizontal. Se conservarán campos/errores/estado al rotar y no se relanzará un POST desde la recreación del Fragment. La verificación ejecutada en este avance es del diseño; las pruebas de accesibilidad Android están pendientes.
+Etiquetas permanentes, errores por campo además del color, foco en primer inválido, objetivos táctiles de 48 dp y anuncios de carga/guardado/éxito una vez. Contenido desplazable para fuente ampliada y horizontal. Se conservarán campos/errores/estado al rotar y no se relanzará un POST desde la recreación del Fragment. La verificación de este apartado corresponde al diseño. Los resultados Android posteriores están separados en la matriz de accesibilidad enlazada arriba.
 
 ## Siguiente paso
 
-Implementar modelo/Service Adapter/Repository/ViewModel y pantallas HU13 en `feature/HU13-crear-premio`, base develop `1ff9bd906b00e731818476907a10187971a9c39f`. Acordar consumo compartido con Donaldo. Después: pruebas, revisión y recorrido integrado con HU14; consolidar calidad sobre el candidato final.
+La implementación y el merge ya terminaron. Confirmar el SHA/hash del APK oficial, cruzar las evidencias con ese corte y cerrar los pendientes declarados de calidad/revisión. No hace falta abrir otro PR de HU13.
 
 ## Captura revisada
 

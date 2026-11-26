@@ -122,3 +122,8 @@ El recorrido manual de punta a punta del resto de historias no se completó: en 
 - **Contraste en API 21:** texto de ayuda con 2,7:1 (ver Decisiones).
 
 [← Volver a Sprint 3](Sprint-3)
+
+
+## Aporte HU13 · 26 de noviembre
+
+HU13 integrada en develop6f52aa4 mediante PR144. [Validación postmerge y perfilamiento medido](HU13-Validacion-y-perfilamiento-Hernan) · [Matriz de accesibilidad, evidencias y límites](Matriz-de-accesibilidad-W8-Hernan). El APK oficial y la regresión del candidato final siguen por confirmar; los cortes anteriores se conservan como antecedentes.

@@ -1,0 +1,64 @@
+[
+  {
+    "state": "catalogo",
+    "counts": {
+      "NOT_RUN": 133
+    },
+    "findings": []
+  },
+  {
+    "state": "formulario",
+    "counts": {
+      "NOT_RUN": 161,
+      "WARNING": 3
+    },
+    "findings": [
+      {
+        "type": "WARNING",
+        "viewId": 2131231004,
+        "message": "This clickable item's speakable text: \"Organización *\" is identical to that of 1 other item(s)."
+      },
+      {
+        "type": "WARNING",
+        "viewId": 2131231000,
+        "message": "This clickable item's speakable text: \"Nombre *\" is identical to that of 1 other item(s)."
+      },
+      {
+        "type": "WARNING",
+        "viewId": 2131230994,
+        "message": "This clickable item's speakable text: \"Descripción *\" is identical to that of 1 other item(s)."
+      }
+    ]
+  },
+  {
+    "state": "validacion",
+    "counts": {
+      "NOT_RUN": 158,
+      "WARNING": 3
+    },
+    "findings": [
+      {
+        "type": "WARNING",
+        "viewId": 2131231004,
+        "message": "This clickable item's speakable text: \"Organización *\" is identical to that of 1 other item(s)."
+      },
+      {
+        "type": "WARNING",
+        "viewId": 2131231000,
+        "message": "This clickable item's speakable text: \"Nombre *\" is identical to that of 1 other item(s)."
+      },
+      {
+        "type": "WARNING",
+        "viewId": 2131230994,
+        "message": "This clickable item's speakable text: \"Descripción *\" is identical to that of 1 other item(s)."
+      }
+    ]
+  },
+  {
+    "state": "creado",
+    "counts": {
+      "NOT_RUN": 159
+    },
+    "findings": []
+  }
+]

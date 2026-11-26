@@ -1,6 +1,6 @@
 # Historias adicionales de Vinilos · W8
 
-El backlog del equipo registra HU01–HU10 y HU12. Para ampliar el alcance, se propone incorporar HU11, HU13, HU14 y HU15. La numeración y el alcance se cotejaron con el catálogo de otro equipo del curso y con las rutas de BackVynils. Validar la redacción y los roles con el enunciado oficial antes de cerrar la aceptación. Las cuatro historias están en diseño.
+El backlog del equipo registra HU01–HU10 y HU12. Para ampliar el alcance, se propone incorporar HU11, HU13, HU14 y HU15. La numeración y el alcance se cotejaron con el catálogo de otro equipo del curso y con las rutas de BackVynils. Validar la redacción y los roles con el enunciado oficial antes de cerrar la aceptación. El estado inicial era diseño; el seguimiento siguiente y las actualizaciones fechadas distinguen los avances de cada historia.
 
 | Historia | Necesidad | Flujo para Figma | Criterios de aceptación |
 |---|---|---|---|
@@ -39,7 +39,7 @@ Orden propuesto: HU11 y HU13 pueden avanzar en paralelo. HU14 usa premios existe
 | HU | Historia, criterios y contrato | Prototipo HTML | Figma del equipo | Código y PR | Pruebas y evidencias |
 |---|---|---|---|---|---|
 | [HU11 · #140](https://github.com/Osaron/vinilos-android/issues/140) | Diseño inicial | Disponible | Pendiente | Pendiente | Casos previstos |
-| [HU13 · #138](https://github.com/Osaron/vinilos-android/issues/138) | Contrato HTTP comprobado; rol/acuerdo de equipo pendientes | Disponible | [Flow 12](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2445&starting-point-node-id=154-2445&scaling=scale-down) · [catálogo](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2474) · [formulario](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2500) | Pendiente | Prototipo recorrido y estructura verificados; Android pendiente ([detalle](HU13-Crear-premio-Diseno-y-contrato)) |
+| [HU13 · #138](https://github.com/Osaron/vinilos-android/issues/138) | Contrato HTTP comprobado; rol/acuerdo de equipo pendientes | Disponible | [Flow 12](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2445&starting-point-node-id=154-2445&scaling=scale-down) · [catálogo](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2474) · [formulario](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2500) | [PR144](https://github.com/Osaron/vinilos-android/pull/144) integrado en develop6f52aa4 | [Pruebas, perfilamiento e integración HU14](HU13-Validacion-y-perfilamiento-Hernan); [accesibilidad y límites](Matriz-de-accesibilidad-W8-Hernan) |
 | [HU14 · #139](https://github.com/Osaron/vinilos-android/issues/139) | Criterios y contrato verificados ([detalle](#hu14--implementación-y-pruebas)) | Disponible | [Flow 11 · HU14](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI): frames `HU14-01` a `HU14-08` | [PR #143](https://github.com/Osaron/vinilos-android/pull/143) fusionado en `develop` (revisó Hernán) | ESC-53 a ESC-59, 27 unitarias, backend real y accesibilidad ([resultados](#hu14--implementación-y-pruebas)) |
 | [HU15 · #141](https://github.com/Osaron/vinilos-android/issues/141) | Criterios y contrato verificados ([detalle](#hu15--implementación-y-pruebas)) | Disponible | [Flow 10](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-2): [discografía](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-2) · [agregar](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-70) · [agregado](https://www.figma.com/design/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=126-149) | [PR #142](https://github.com/Osaron/vinilos-android/pull/142) en revisión (Tibisay) | ESC-46 a ESC-52, 24 unitarias, backend real y accesibilidad ([resultados](#hu15--implementación-y-pruebas)) |
 
@@ -95,7 +95,7 @@ Responsable: Donaldo ([@gandaraco](https://github.com/gandaraco)). Rama `feature
 | El `POST` no valida el tipo: acepta un ID de banda en la ruta de músicos | La lectura previa por la ruta del tipo responde 404 y evita el envío |
 | Si se pierde la respuesta, no se sabe si guardó | Se vuelve a leer al artista para confirmar antes de ofrecer el reintento; no hay reintento automático |
 
-**Integración con HU13:** el selector usa solo `id`, `name` y `organization` de `GET /prizes`, así que un premio creado en HU13 aparece sin cambios. El recorrido integrado queda pendiente hasta que HU13 esté en `develop`.
+**Integración con HU13:** el selector usa solo `id`, `name` y `organization` de `GET /prizes`, así que un premio creado en HU13 aparece sin cambios. Integración posterior comprobada el26nov sobre develop6f52aa4: premioID7 creado por HU13 y asignado al músico100 y banda101; el otro artista no cambió. El selector se abrió programáticamente, sin acreditar recorrido manual completo desde ArtistDetail. [Evidencia](HU13-Validacion-y-perfilamiento-Hernan).
 
 | Caso | Prueba | Qué verifica |
 |---|---|---|
@@ -111,7 +111,7 @@ Responsable: Donaldo ([@gandaraco](https://github.com/gandaraco)). Rama `feature
 
 **Resultados.** Local (24 nov): 234 unitarias sin fallos (15 omitidas por requerir backend real), las 5 de backend real aprobadas contra una instancia aislada y lint sin errores; sin emulador local, las instrumentadas se ejecutaron en la CI. CI del PR sobre `a5bfc1a` (25 nov), todo aprobado: [Android](https://github.com/Osaron/vinilos-android/actions/runs/45615401614) con las pruebas instrumentadas en API 21, 29 y 34, [HU14 Backend real](https://github.com/Osaron/vinilos-android/actions/runs/45615401559), [HU03 Backend real](https://github.com/Osaron/vinilos-android/actions/runs/45615401635) y [Portada HTTPS real](https://github.com/Osaron/vinilos-android/actions/runs/45615401841). La primera corrida falló en `ArtistDetailNavigationTest` porque la sección Premios dejaba el álbum fuera de pantalla; la prueba ahora se desplaza hasta el álbum.
 
-**Pendiente:** recorrido manual con TalkBack y texto ampliado, recorrido integrado con HU13 y evidencia sobre el APK final que incluya la historia.
+**Pendiente:** recorrido manual con TalkBack y texto ampliado, recorrido manual completo desde el detalle y evidencia sobre el APK final que incluya la historia. La integración HTTP con HU13 ya está documentada el26nov.
 
 Referencias del proceso anterior: [Diseño UX/UI del MVP](Diseño-UX-UI) · [Matriz de regresión HU01–HU08](Matriz-de-evidencias-del-MVP-W8) · [Integración HU09, HU10 y HU12](Integración-Sprint-3-HU09-HU10-HU12) · [Artefactos de calidad](Sprint-3-‐-Artefactos-de-prueba).
 
@@ -132,4 +132,4 @@ Primero validar criterios y producir los cuatro flujos en Figma. HU11 y HU15 com
 
 - **W7:** entrega y acceso del evaluador confirmados por el equipo. Acta 07, retrospectiva, gráfica, coevaluación y APK probado documentados en el [checklist W7](Requisitos-Coursera-Sprint-3-verificados#avance-esperado-w7).
 - **Código integrado:** HU01–HU08 y ampliaciones HU09, HU10 y HU12. Se cerraron los tickets #92–#95 de servicio, selección, estados y pruebas de HU12. El #91 conserva pendiente la confirmación de revisión del diseño. El #121 registra la corrección del foco y las pruebas del sintetizador; queda verificar el anuncio mediante escucha humana. [Evidencias de HU12](Sprint-3-‐-Artefactos-de-prueba).
-- **W8 pendiente:** ejecutar y documentar las pruebas finales, cerrar el Acta 08, completar las actividades de Coursera y verificar el APK definitivo. Las cuatro ampliaciones nuevas están en TO-DO en el [tablero](https://github.com/users/Osaron/projects/2/views/1).
+- **W8 pendiente:** ejecutar y documentar las pruebas finales, cerrar el Acta 08, completar las actividades de Coursera y verificar el APK definitivo. El estado actual de tarjetas debe comprobarse en el [tablero](https://github.com/users/Osaron/projects/2/views/1).

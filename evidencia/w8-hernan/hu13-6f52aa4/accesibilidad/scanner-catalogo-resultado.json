@@ -1,0 +1,268 @@
+[
+  {
+    "package": "com.android.systemui",
+    "clickable": false,
+    "bounds": "[0,0][1080,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/status_bar_launch_animation_container",
+    "clickable": false,
+    "bounds": "[0,0][1080,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/status_bar_container",
+    "clickable": false,
+    "bounds": "[0,0][1080,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/status_bar",
+    "clickable": false,
+    "bounds": "[0,0][1080,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/status_bar_contents",
+    "clickable": false,
+    "bounds": "[50,0][1027,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/status_bar_start_side_container",
+    "clickable": false,
+    "bounds": "[50,1][474,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/status_bar_start_side_content",
+    "clickable": false,
+    "bounds": "[50,1][270,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/status_bar_start_side_except_heads_up",
+    "clickable": false,
+    "bounds": "[50,1][270,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "text": "5:44",
+    "description": "5:44 PM",
+    "viewId": "com.android.systemui:id\/clock",
+    "clickable": false,
+    "bounds": "[50,43][154,86]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/notification_icon_area",
+    "clickable": false,
+    "bounds": "[154,1][270,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/notificationIcons",
+    "clickable": false,
+    "bounds": "[154,1][270,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "description": "Security & privacy notification: Set a screen lock",
+    "clickable": false,
+    "bounds": "[154,1][212,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "description": "Android System notification: Serial console enabled",
+    "clickable": false,
+    "bounds": "[212,1][270,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/cutout_space_view",
+    "clickable": false,
+    "bounds": "[474,1][592,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/status_bar_end_side_container",
+    "clickable": false,
+    "bounds": "[592,1][1016,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/status_bar_end_side_content",
+    "clickable": false,
+    "bounds": "[876,1][1016,128]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/system_icons",
+    "clickable": false,
+    "bounds": "[876,35][1016,93]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/statusIcons",
+    "clickable": false,
+    "bounds": "[884,35][985,93]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/wifi_combo",
+    "clickable": false,
+    "bounds": "[884,35][930,93]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/wifi_group",
+    "clickable": false,
+    "bounds": "[891,35][930,93]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/wifi_combo",
+    "clickable": false,
+    "bounds": "[891,44][930,83]"
+  },
+  {
+    "package": "com.android.systemui",
+    "description": "Wifi signal full.",
+    "viewId": "com.android.systemui:id\/wifi_signal",
+    "clickable": false,
+    "bounds": "[891,44][930,83]"
+  },
+  {
+    "package": "com.android.systemui",
+    "clickable": false,
+    "bounds": "[884,64][884,64]"
+  },
+  {
+    "package": "com.android.systemui",
+    "description": "Phone signal full.",
+    "viewId": "com.android.systemui:id\/mobile_combo",
+    "clickable": false,
+    "bounds": "[930,35][969,93]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/mobile_group",
+    "clickable": false,
+    "bounds": "[930,35][969,93]"
+  },
+  {
+    "package": "com.android.systemui",
+    "clickable": false,
+    "bounds": "[930,44][969,83]"
+  },
+  {
+    "package": "com.android.systemui",
+    "viewId": "com.android.systemui:id\/mobile_signal",
+    "clickable": false,
+    "bounds": "[930,44][969,83]"
+  },
+  {
+    "package": "com.android.systemui",
+    "description": "Battery 100 percent.",
+    "viewId": "com.android.systemui:id\/battery",
+    "clickable": false,
+    "bounds": "[985,47][1005,81]"
+  },
+  {
+    "package": "com.android.systemui",
+    "clickable": false,
+    "bounds": "[985,47][1005,81]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "clickable": false,
+    "bounds": "[0,0][1080,2400]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "clickable": false,
+    "bounds": "[0,0][1080,2400]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "clickable": false,
+    "bounds": "[0,0][1080,2400]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "viewId": "com.google.android.apps.accessibility.auditor:id\/action_bar_root",
+    "clickable": false,
+    "bounds": "[0,0][1080,2400]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "viewId": "android:id\/content",
+    "clickable": false,
+    "bounds": "[0,0][1080,2400]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "clickable": false,
+    "bounds": "[0,128][1080,2337]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "viewId": "com.google.android.apps.accessibility.auditor:id\/toolbar",
+    "clickable": false,
+    "bounds": "[0,128][1080,275]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "description": "Navigate up",
+    "clickable": true,
+    "bounds": "[0,128][147,275]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "text": "No suggestions",
+    "clickable": false,
+    "bounds": "[189,166][569,237]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "clickable": false,
+    "bounds": "[975,128][1080,275]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "description": "More options",
+    "clickable": true,
+    "bounds": "[975,138][1080,264]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "viewId": "com.google.android.apps.accessibility.auditor:id\/execution_display_root",
+    "clickable": false,
+    "bounds": "[0,275][1080,2337]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "viewId": "com.google.android.apps.accessibility.auditor:id\/result_success_container",
+    "clickable": false,
+    "bounds": "[0,275][1080,2337]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "clickable": false,
+    "bounds": "[492,1101][587,1196]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "text": "No suggestions",
+    "clickable": false,
+    "bounds": "[319,1196][761,1355]"
+  },
+  {
+    "package": "com.google.android.apps.accessibility.auditor",
+    "text": "Accessibility Scanner has no suggestions for improvement, but remember to test with real users.",
+    "viewId": "com.google.android.apps.accessibility.auditor:id\/result_success_summary",
+    "clickable": false,
+    "bounds": "[152,1355][928,1510]"
+  }
+]

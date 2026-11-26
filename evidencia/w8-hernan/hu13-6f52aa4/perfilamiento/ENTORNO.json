@@ -1,0 +1,19 @@
+{
+  "date_colombia": "2026-11-26T11:48:32.022190-05:00",
+  "sha": "6f52aa4ab81aced67296e0735ff985335a9e1794",
+  "avd": "Vinilos_API_35",
+  "api": 35,
+  "resolution": "1080x2400",
+  "density_dpi": 420,
+  "font_scale": 1.0,
+  "orientation": "portrait",
+  "backend": "isolated BackVynils host127.0.0.1:3001 / emulator10.0.2.2:3001",
+  "backend_image": "sha256:518d86b7334fc963808093ac2696ac4678809094bef0ea8b081f69540fc5c29b",
+  "build_fingerprint": "google/sdk_gphone64_arm64/emu64a:15/AE3A.240806.043/12960925:userdebug/dev-keys",
+  "apk_scope": "local debug; not official delivery APK",
+  "sha256": {
+    "app": "e2f8031b99211ae5cd45821c77b70c0d5093591835b534e679cf0acfb8aa7243",
+    "diagnostic_test_apk": "5480ede3de92ddb9a5d17f27bc32958656847c3ebd2a14694d51d06500fa751c",
+    "diagnostic_source": "0ddeedd7c3ab196b683d1e8a13efa9a741e0598e31bf47e5bffe04bda1bbd6fc"
+  }
+}

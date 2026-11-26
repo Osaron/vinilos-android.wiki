@@ -18,6 +18,10 @@ Usar el APK candidato de W8 en API 21 y repetir en API 34 cuando esté disponibl
 
 Para latencias, registrar por separado la primera carga y diez repeticiones con la app ya abierta. Informar mediana y máximo de las repeticiones, con datos comparables y el mismo emulador. Cuando se mida memoria, registrar PSS inicial, final y después de una espera fija, además de la cantidad de ciclos. Para HU07 y HU08 usar registros nuevos en cada repetición. Registrar ANR o cierres observados junto con el log y el issue correspondiente. Un resultado sin incidentes solo describe esa ejecución.
 
+## HU13 · medición del 26 de noviembre
+
+Corte develop6f52aa4, API35, HTTP real local aislado. Primera apertura645.25 ms;10 aperturas mediana80.46/máximo94.94 ms;10 creaciones mediana79.41/máximo112.32 ms;20 ciclos, PSS94 814→93 473→88 173 KB tras espera5 s/GC. Se registró1 fallo del GET auxiliar final y verificación posterior separada; no se presenta el diagnóstico como completamente aprobado. [Informe, datos originales, entorno y límites](HU13-Validacion-y-perfilamiento-Hernan). No reemplaza las mediciones pendientes del APK oficial en API21/34.
+
 ## Mediciones localizadas
 
 - **HU04.** En API 35, con repositorio en memoria, el diagnóstico de 100 ciclos pasó de 83 857 KB de PSS inicial a 104 611 KB en el ciclo 100 y a 85 223 KB después de una espera de cinco segundos y otra solicitud de GC. El informe también conserva la medición sintética del mapeo. [Informe y registros](Perfilamiento-HU04-y-HU06-issue-52).

@@ -1,0 +1,41 @@
+{
+  "catalogue_warm": {
+    "n": 10,
+    "median_ms": 80.46041650000001,
+    "max_ms": 94.937375
+  },
+  "creation_ui": {
+    "n": 10,
+    "median_ms": 79.409021,
+    "max_ms": 112.315625
+  },
+  "catalogue_cycles": {
+    "n": 20,
+    "median_ms": 78.62802049999999,
+    "max_ms": 102.73425
+  },
+  "http_GET": {
+    "n": 51,
+    "median_to_headers_ms": 7.657916,
+    "max_to_headers_ms": 512.117875
+  },
+  "http_POST": {
+    "n": 10,
+    "median_to_headers_ms": 6.655687,
+    "max_to_headers_ms": 14.099375
+  },
+  "http_errors": [
+    {
+      "method": "GET",
+      "path": "/prizes",
+      "error": "java.io.IOException: unexpected end of stream on http://10.0.2.2:3001/..."
+    }
+  ],
+  "instrumentation_test_passed": false,
+  "ui_scenarios_completed": {
+    "warm_openings": 10,
+    "writes": 10,
+    "navigation_cycles": 20
+  },
+  "post_verification": "VERIFICACION_POSTERIOR.json"
+}

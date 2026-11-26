@@ -57,3 +57,8 @@ Cada sprint agrupa sus historias, arquitectura, estrategia de pruebas, artefacto
 
 - [API backend · BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)
 - [Repositorio del proyecto](https://github.com/Osaron/vinilos-android)
+
+
+## Aporte HU13 · 26 de noviembre
+
+HU13 integrada en develop6f52aa4 mediante PR144. [Validación postmerge y perfilamiento medido](HU13-Validacion-y-perfilamiento-Hernan) · [Matriz de accesibilidad, evidencias y límites](Matriz-de-accesibilidad-W8-Hernan). El APK oficial y la regresión del candidato final siguen por confirmar; los cortes anteriores se conservan como antecedentes.

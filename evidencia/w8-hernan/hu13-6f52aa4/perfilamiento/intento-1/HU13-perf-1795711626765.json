@@ -1,0 +1,1048 @@
+{
+  "run_id": "HU13-perf-1795711626765",
+  "source_sha": "6f52aa4ab81aced67296e0735ff985335a9e1794",
+  "api": 35,
+  "base_url": "http:\/\/10.0.2.2:3001\/",
+  "ui_poll_ms": 10,
+  "album_data": "empty repository fixture, no cover downloads",
+  "prize_data": "real HTTP with production adapter; client timeout20s and no automatic connection retry",
+  "completed": false,
+  "font_scale": 1,
+  "orientation": 1,
+  "screen_width_px": 1080,
+  "screen_height_px": 2209,
+  "first_catalogue_ui_ms": 645.246833,
+  "initial_normalized_records": 8,
+  "initial_normalized_ids": [
+    100,
+    4,
+    7,
+    5,
+    6,
+    1,
+    3,
+    101
+  ],
+  "memory_phase_normalized_records": 18,
+  "weak_after20": {
+    "fragments": 0,
+    "views": 0
+  },
+  "weak_after_idle5s": {
+    "fragments": 0,
+    "views": 0
+  },
+  "failure": "java.io.IOException: unexpected end of stream on http:\/\/10.0.2.2:3001\/...",
+  "warm_catalogue_ui_ms": [
+    57.656792,
+    81.449375,
+    76.559916,
+    85.292709,
+    82.149375,
+    79.471458,
+    63.867208,
+    94.937375,
+    89.499375,
+    62.447708
+  ],
+  "creations": [
+    {
+      "index": 0,
+      "id": 8,
+      "name": "HU13-perf-1795711626765-0",
+      "ui_ms": 100.578833,
+      "post_count": 1
+    },
+    {
+      "index": 1,
+      "id": 9,
+      "name": "HU13-perf-1795711626765-1",
+      "ui_ms": 96.11325,
+      "post_count": 1
+    },
+    {
+      "index": 2,
+      "id": 10,
+      "name": "HU13-perf-1795711626765-2",
+      "ui_ms": 49.718083,
+      "post_count": 1
+    },
+    {
+      "index": 3,
+      "id": 11,
+      "name": "HU13-perf-1795711626765-3",
+      "ui_ms": 98.520125,
+      "post_count": 1
+    },
+    {
+      "index": 4,
+      "id": 12,
+      "name": "HU13-perf-1795711626765-4",
+      "ui_ms": 78.536083,
+      "post_count": 1
+    },
+    {
+      "index": 5,
+      "id": 13,
+      "name": "HU13-perf-1795711626765-5",
+      "ui_ms": 66.607458,
+      "post_count": 1
+    },
+    {
+      "index": 6,
+      "id": 14,
+      "name": "HU13-perf-1795711626765-6",
+      "ui_ms": 112.315625,
+      "post_count": 1
+    },
+    {
+      "index": 7,
+      "id": 15,
+      "name": "HU13-perf-1795711626765-7",
+      "ui_ms": 33.950583,
+      "post_count": 1
+    },
+    {
+      "index": 8,
+      "id": 16,
+      "name": "HU13-perf-1795711626765-8",
+      "ui_ms": 45.924542,
+      "post_count": 1
+    },
+    {
+      "index": 9,
+      "id": 17,
+      "name": "HU13-perf-1795711626765-9",
+      "ui_ms": 80.281959,
+      "post_count": 1
+    }
+  ],
+  "memory_cycle_ui_ms": [
+    46.316542,
+    82.462708,
+    82.545792,
+    63.057875,
+    72.210208,
+    94.2315,
+    73.771041,
+    91.357417,
+    102.73425,
+    80.570208,
+    52.966334,
+    59.965167,
+    86.754,
+    89.49775,
+    72.591292,
+    64.216209,
+    67.986042,
+    89.437375,
+    76.685833,
+    91.208792
+  ],
+  "memory": [
+    {
+      "stage": "before20",
+      "elapsed_realtime_ms": 24260150,
+      "gc_requested": true,
+      "gc_wait_ms": 500,
+      "pss_kb": 94814,
+      "private_dirty_kb": 77408,
+      "java_heap_used_kb": 7415,
+      "native_heap_allocated_kb": 23684
+    },
+    {
+      "stage": "after10_no_gc",
+      "elapsed_realtime_ms": 24261092,
+      "gc_requested": false,
+      "gc_wait_ms": 0,
+      "pss_kb": 105189,
+      "private_dirty_kb": 86664,
+      "java_heap_used_kb": 12051,
+      "native_heap_allocated_kb": 29786
+    },
+    {
+      "stage": "after20_gc",
+      "elapsed_realtime_ms": 24262458,
+      "gc_requested": true,
+      "gc_wait_ms": 500,
+      "pss_kb": 93473,
+      "private_dirty_kb": 74752,
+      "java_heap_used_kb": 6248,
+      "native_heap_allocated_kb": 22139
+    },
+    {
+      "stage": "after_idle5s_gc",
+      "elapsed_realtime_ms": 24268033,
+      "gc_requested": true,
+      "gc_wait_ms": 500,
+      "pss_kb": 88173,
+      "private_dirty_kb": 69456,
+      "java_heap_used_kb": 4464,
+      "native_heap_allocated_kb": 18700
+    }
+  ],
+  "post_count": 10,
+  "repository_calls": [
+    {
+      "method": "GET",
+      "duration_ms": 528.503875,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 7.454584,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 13.7385,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 8.95875,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 10.110417,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 14.73375,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 28.568375,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 6.24375,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 20.550791,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 12.731042,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 5.277042,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 12.957208,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 8
+    },
+    {
+      "method": "POST",
+      "duration_ms": 17.079792,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "id": 8
+    },
+    {
+      "method": "GET",
+      "duration_ms": 10.688083,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 9
+    },
+    {
+      "method": "GET",
+      "duration_ms": 10.245542,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 9
+    },
+    {
+      "method": "POST",
+      "duration_ms": 16.883,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "id": 9
+    },
+    {
+      "method": "GET",
+      "duration_ms": 11.97175,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 10
+    },
+    {
+      "method": "GET",
+      "duration_ms": 14.735583,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 10
+    },
+    {
+      "method": "POST",
+      "duration_ms": 12.159625,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "id": 10
+    },
+    {
+      "method": "GET",
+      "duration_ms": 12.942417,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 11
+    },
+    {
+      "method": "GET",
+      "duration_ms": 7.209917,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 11
+    },
+    {
+      "method": "POST",
+      "duration_ms": 25.452333,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "id": 11
+    },
+    {
+      "method": "GET",
+      "duration_ms": 13.494583,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 12
+    },
+    {
+      "method": "GET",
+      "duration_ms": 29.08775,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 12
+    },
+    {
+      "method": "POST",
+      "duration_ms": 20.20925,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "id": 12
+    },
+    {
+      "method": "GET",
+      "duration_ms": 13.509,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 13
+    },
+    {
+      "method": "GET",
+      "duration_ms": 7.551916,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 13
+    },
+    {
+      "method": "POST",
+      "duration_ms": 11.19525,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "id": 13
+    },
+    {
+      "method": "GET",
+      "duration_ms": 5.430709,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 14
+    },
+    {
+      "method": "GET",
+      "duration_ms": 8.03625,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 14
+    },
+    {
+      "method": "POST",
+      "duration_ms": 7.275583,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "id": 14
+    },
+    {
+      "method": "GET",
+      "duration_ms": 17.461375,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 15
+    },
+    {
+      "method": "GET",
+      "duration_ms": 10.203291,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 15
+    },
+    {
+      "method": "POST",
+      "duration_ms": 11.255,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "id": 15
+    },
+    {
+      "method": "GET",
+      "duration_ms": 9.525,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 16
+    },
+    {
+      "method": "GET",
+      "duration_ms": 7.339,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 16
+    },
+    {
+      "method": "POST",
+      "duration_ms": 11.633083,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "id": 16
+    },
+    {
+      "method": "GET",
+      "duration_ms": 9.695667,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 17
+    },
+    {
+      "method": "GET",
+      "duration_ms": 7.552125,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 17
+    },
+    {
+      "method": "POST",
+      "duration_ms": 11.770791,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "id": 17
+    },
+    {
+      "method": "GET",
+      "duration_ms": 18.577792,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 5.1175,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 14.562208,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 16.052333,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 10.639958,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 10.883083,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 13.536625,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 12.828875,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 12.006708,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 27.499042,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 7.163625,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 10.696709,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 9.046583,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 12.922208,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 14.016791,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 7.233292,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 6.843958,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 9.603125,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 13.523708,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 15.182917,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    },
+    {
+      "method": "GET",
+      "duration_ms": 16.435709,
+      "main_at_entry": true,
+      "main_at_return": true,
+      "records": 18
+    }
+  ],
+  "http_calls": [
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 512.117875,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.9125,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 7.10275,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 7.657916,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 8.296375,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 7.796667,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 4.724167,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.074417,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 7.677917,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 6.594416,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 4.264542,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 11.070708,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 14.099375,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 7.265208,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 8.657375,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.51925,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 4.650875,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 8.028875,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.346875,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 6.434541,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.405083,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 6.202833,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 8.504209,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.001667,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 7.108541,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 12.132875,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 6.323333,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.416833,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 4.386542,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.66375,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 6.179958,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 16.374917,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 7.514667,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 10.401583,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 7.843792,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.638542,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 8.3165,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 4.417667,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 4.969209,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "POST",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 10.574584,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 6.109,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 3.860125,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 10.296583,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 12.407417,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 7.439708,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 9.505916,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 11.703791,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 11.552875,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 10.24025,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 25.53625,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.743416,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 9.005083,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 7.974584,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 10.888083,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 8.204583,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.452166,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.67175,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 8.222708,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 5.647083,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 9.303625,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "status": 200,
+      "to_headers_ms": 9.35925,
+      "thread": "OkHttp http:\/\/10.0.2.2:3001\/..."
+    },
+    {
+      "method": "GET",
+      "path": "\/prizes",
+      "error": "java.io.IOException: unexpected end of stream on http:\/\/10.0.2.2:3001\/..."
+    }
+  ]
+}
