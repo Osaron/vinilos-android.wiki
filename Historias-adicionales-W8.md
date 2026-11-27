@@ -53,7 +53,7 @@ Los 11 chequeos del PR pasaron. El reporte de la prueba instrumentada `guardaDes
 
 En el candidato 0.4.2 del [PR #148](https://github.com/Osaron/vinilos-android/pull/148), la prueba de guardado y recarga de la colección activa volvió a pasar con BackVynils aislado. [Reporte del corte](https://github.com/Osaron/vinilos-android/actions/runs/45921780317/artifacts/15164766364).
 
-Quedan el enlace específico a Figma, la verificación de lectura y orden de foco con TalkBack, y la instalación y publicación del APK final. [Plan de pruebas](https://github.com/Osaron/vinilos-android/blob/28e2d93/docs/HU11-plan-pruebas.md).
+Queda el enlace específico de HU11 en Figma. TalkBack se comprobó sobre el candidato del PR #148. La release oficial se registra en el cierre W8 de esta página. [Plan de pruebas](https://github.com/Osaron/vinilos-android/blob/28e2d93/docs/HU11-plan-pruebas.md).
 
 ## HU15 · Implementación y pruebas
 
@@ -142,22 +142,22 @@ Primero validar criterios y producir los cuatro flujos en Figma. HU11 y HU15 com
 
 ## Estado del cierre
 
-Las ocho historias del MVP y las ampliaciones HU09 a HU15 están integradas en `main` mediante el [PR #148](https://github.com/Osaron/vinilos-android/pull/148), commit `5e8609d`. Pasaron los siete chequeos del corte, incluida la matriz Android API 21, 29 y 34. El APK 0.4.2 está en [el borrador de la release](https://github.com/Osaron/vinilos-android/releases/tag/untagged-82e60ec0367c1b994da5), con firma y SHA-256 verificados.
+Las ocho historias del MVP y las ampliaciones HU09 a HU15 están en la [release oficial v0.4.2-w8](https://github.com/Osaron/vinilos-android/releases/tag/v0.4.2-w8), commit `e0747b3` de `main`. El [PR #151](https://github.com/Osaron/vinilos-android/pull/151) pasó ocho chequeos, incluida la matriz Android API 21, 29 y 34 y las pruebas contra BackVynils real. Se descargó el [APK oficial](https://github.com/Osaron/vinilos-android/releases/download/v0.4.2-w8/vinilos-v0.4.2-w8-debug.apk) y se comprobó su firma y SHA-256 `d33f2910b3dbc62d8fd19d398e4d994d29b96e9570658d2d8c1a6a5c437a1bde`.
 
 | Tarjeta | Estado | Evidencia o pendiente |
 |---|---|---|
 | [HU15 · #141](https://github.com/Osaron/vinilos-android/issues/141) | Cerrada | Figma, PR #142, recorridos instrumentados, accesibilidad automatizada y [BackVynils en el corte final](https://github.com/Osaron/vinilos-android/actions/runs/45921780347). |
 | [HU14 · #139](https://github.com/Osaron/vinilos-android/issues/139) | Abierta | Implementación y regresión aprobadas. Queda el recorrido manual desde el detalle con TalkBack y texto ampliado en el APK de entrega. |
 | [HU13 · #138](https://github.com/Osaron/vinilos-android/issues/138) | Abierta | Figma, código y confirmación manual de TalkBack documentados. Queda ratificar el rol y completar la evidencia de anuncios de error y éxito, texto ampliado y orientación horizontal. |
-| [HU11 · #140](https://github.com/Osaron/vinilos-android/issues/140) | Abierta | Guardado y recarga aprobados con BackVynils. Quedan el flujo específico de Figma y la revisión manual de etiquetas, foco y anuncios con TalkBack. |
+| [HU11 · #140](https://github.com/Osaron/vinilos-android/issues/140) | Abierta | Guardado y recarga aprobados con BackVynils. En el candidato de CI del PR #148 se verificaron búsqueda, foco, selección, precio y guardado con TalkBack en Android 17. Tibisay confirmó que la voz se escuchó con claridad. Queda el flujo específico de HU11 en Figma. |
 
 En HU12, #92–#95 están cerradas. #91 queda pendiente de confirmación de la revisión de diseño y #121 de verificar el anuncio mediante escucha humana. [Evidencias de HU12](Sprint-3-‐-Artefactos-de-prueba).
 
-Para la entrega W8 queda verificar la instalación y el arranque del APK con BackVynils, registrar las pruebas manuales y publicar la release etiquetada. También queda completar el Acta 08 con evidencia de la reunión y confirmar en Coursera el envío final, la evidencia de la reunión y la auto y coevaluación. [Requisitos de Coursera](Requisitos-Coursera-Sprint-3-verificados#verificación-de-w8-en-coursera).
+El equipo confirmó el envío de la entrega final de Móviles en Coursera. La reunión y su captura quedaron en el [Acta 08](Actas-de-reunión#acta-08--entrega-final-de-vinilos-semana-8). La prueba manual de Android 17 corresponde al candidato del PR #148. Al intentar instalar el APK oficial sobre ese candidato, Android rechazó la actualización por diferencia de firmas. Los resultados del APK de cierre y su CI están en las notas de la release oficial.
 
 W7 se entregó con acceso del evaluador confirmado. [Checklist W7](Requisitos-Coursera-Sprint-3-verificados#avance-esperado-w7).
 
 
 ## Revisión cruzada HU14 · Hernán · 26nov2026
 
-R03 ejecutada:27 pruebas JVM y7 recorridos API35 del corte integrado aprobados. Se detectó una confirmación de fecha incompleta mediante respuesta simulada; la corrección y2 pruebas nuevas están en [PR146](https://github.com/Osaron/vinilos-android/pull/146), conCI aprobada enAPI21/29/34 ybackend real;fusionado en developcc75082 yvalidado después delmerge. [Informe de revisión y evidencias](HU14-Revision-Hernan-W8). La corrección está integrada y validada; el APK oficial sigue por confirmar.
+R03 ejecutada:27 pruebas JVM y7 recorridos API35 del corte integrado aprobados. Se detectó una confirmación de fecha incompleta mediante respuesta simulada; la corrección y2 pruebas nuevas están en [PR146](https://github.com/Osaron/vinilos-android/pull/146), conCI aprobada enAPI21/29/34 ybackend real;fusionado en developcc75082 yvalidado después delmerge. [Informe de revisión y evidencias](HU14-Revision-Hernan-W8). La corrección está integrada en la release oficial documentada arriba.
