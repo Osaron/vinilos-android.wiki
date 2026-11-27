@@ -10,6 +10,20 @@ La tabla compara los puntos de historia (SP) del compromiso base de cada sprint.
 
 En el Sprint 3, el total incluye 11 SP adelantados en W6 y 11 SP incorporados durante la iteración.
 
+## Burndown de los tres sprints
+
+Puntos de historia (SP) pendientes del compromiso base de cada sprint, día a día. Una historia se descuenta el día en que quedó integrada en `develop` con la CI en verde (hora de Colombia). Datos y script: [`docs/graficas`](https://github.com/Osaron/vinilos-android/tree/develop/docs/graficas).
+
+![Burndown de los sprints 1, 2 y 3](https://raw.githubusercontent.com/Osaron/vinilos-android/develop/docs/graficas/burndown-sprints.png)
+
+| Sprint | Compromiso | Historias e integración | Lectura |
+|---|---:|---|---|
+| Sprint 1 | 6 SP | HU01 y HU02 · 28 oct | Todo el alcance llegó en un solo escalón, cuando las pruebas E2E pasaron en API 21, 29 y 34 |
+| Sprint 2 | 11 SP | HU03 · 7 nov; HU04 y HU07 · 8 nov | Se cerró una semana antes del fin del sprint, lo que permitió adelantar HU05, HU06 y HU08 |
+| Sprint 3 | 22 SP | HU05, HU06 y HU08 · adelantos (11 SP al inicio); HU09, HU10 y HU12 · 19 nov | El saldo restante se integró a mitad del sprint; la semana 8 se dedicó a HU11, HU13, HU14 y HU15 y a la calidad del cierre |
+
+La entrega llega en escalones y no de forma continua porque una historia solo cuenta cuando su PR pasa toda la CI. El [burnup de la Iteración 3](Estimación-y-velocidad-de-la-Iteración-3) muestra el mismo avance acumulado.
+
 ## Sprint 1
 
 ![Sprint 1: 6 puntos planificados y 6 entregados](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/velocidad/velocidad-sprint-1.png)
