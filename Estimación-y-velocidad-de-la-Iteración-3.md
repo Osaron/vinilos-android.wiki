@@ -2,9 +2,9 @@
 
 ## Burnup de la iteración
 
-![Burnup de Vinilos: 11 puntos al inicio y 22 desde la integración del 19 de noviembre, sobre un alcance de 22 puntos](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/velocidad/burnup-sprint-3.png)
+![Burnup del Sprint 3: 11 puntos al inicio, 22 el 19 de noviembre y 38 el 26 de noviembre, con la ampliación de 16 puntos de W8](https://raw.githubusercontent.com/Osaron/vinilos-android/develop/docs/graficas/burnup-sprint-3.png)
 
-La línea discontinua muestra los **22 puntos de historia (SP) del alcance base**. La línea escalonada muestra el avance técnico acumulado en hitos comprobables, con fechas de Colombia. Las líneas coinciden cuando todo el alcance base queda integrado. La evidencia disponible permite reconstruir hitos de integración y entrega.
+La línea naranja muestra el alcance: **22 SP del compromiso base** y, desde el 23 de noviembre, **38 SP** con la ampliación de W8 (HU11 5, HU13 3, HU14 5, HU15 3). La tabla siguiente detalla el alcance base; la ampliación está en la sección **Ampliación W8**. La línea escalonada muestra el avance técnico acumulado en hitos comprobables, con fechas de Colombia. Las líneas coinciden cuando todo el alcance base queda integrado. La evidencia disponible permite reconstruir hitos de integración y entrega.
 
 | Hito | SP incorporados al seguimiento | SP acumulados | SP pendientes del alcance base | Evidencia |
 |---|---:|---:|---:|---|
@@ -38,8 +38,6 @@ El 23 de noviembre el equipo agregó una historia por integrante. Puntos por ana
 | HU13 · Crear un premio | Hernán | 3 | 26 nov | [#144](https://github.com/Osaron/vinilos-android/pull/144) |
 | HU11 · Álbum para una colección | Tibisay | 5 | 26 nov | [#145](https://github.com/Osaron/vinilos-android/pull/145) |
 | **Total ampliación** | | **16** | | Release v0.4.2-w8 · [PR #148](https://github.com/Osaron/vinilos-android/pull/148) |
-
-![Burnup del Sprint 3 con la ampliación de W8](https://raw.githubusercontent.com/Osaron/vinilos-android/develop/docs/graficas/burnup-sprint-3.png)
 
 **Velocidad total del Sprint 3: 38 SP** (22 del compromiso base + 16 de la ampliación), todos integrados el 26 de noviembre. [Burndown de los tres sprints](Velocidad-del-equipo#burndown-de-los-tres-sprints).
 
