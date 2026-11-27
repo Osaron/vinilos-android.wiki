@@ -19,6 +19,9 @@ El [corte 0.4.0 W8](Corte-de-Vinilos-0.4.0-W8) reúne el resultado de la CI, la 
 - [[Análisis de accesibilidad|Sprint 3 ‐ Análisis de accesibilidad]]: revisión de todas las historias con Accessibility Scanner y prueba automática en la CI (PR #129, issues #131–#136)
 - [[Retrospectiva|Sprint 3 ‐ Retrospectiva]]
 - [Gráfica de velocidad y estimación](Estimación-y-velocidad-de-la-Iteración-3)
+- [[Reporte de perfilamiento|Sprint 3 ‐ Reporte de perfilamiento]]: arranque, tiempos por historia, memoria, fluidez y Monkey, con gráficas y datos
+- [[Microoptimizaciones y buenas prácticas|Sprint 3 ‐ Microoptimizaciones y buenas prácticas]]: memoria, ANR y accesibilidad
+- [Resultados de pruebas en el repositorio](https://github.com/Osaron/vinilos-android/blob/develop/docs/resultados-pruebas-w8.md): E2E, reconocimiento y perfilamiento
 
 - [Validación independiente de Hernán: HU09 y regresión HU06/HU08](https://github.com/Osaron/vinilos-android/wiki/HU09-Validaci%C3%B3n-de-Hern%C3%A1n): corrección de selector PR #118, recorrido HU09 con backend aislado y 11 pruebas de regresión con dobles.
 - [HU08 real y regresión conjunta de Hernán](https://github.com/Osaron/vinilos-android/wiki/HU08-Regresi%C3%B3n-Sprint-3-Hern%C3%A1n): guardado real en develop y 22 pruebas con dobles del PR #119, con versiones diferenciadas.
