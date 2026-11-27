@@ -1,0 +1,81 @@
+{
+  "fileKey": "MkdUukCRycnXvpfRPQj8Tp",
+  "sessionId": "fa1396c4-32a9-459f-8c49-246d2ed3ffe3",
+  "method": "Figma browser editor; MCP read limited by Starter quota",
+  "mainStart": "42:1272",
+  "hu13Start": "154:2445",
+  "changes": [
+    {
+      "nodeId": "193:774",
+      "parentScreen": "2:5381",
+      "source": "154:2462",
+      "label": "Ver premios",
+      "target": "154:2470",
+      "placement": "first child of Screen content, y16"
+    },
+    {
+      "nodeId": "193:781",
+      "parentScreen": "42:1186",
+      "source": "193:774",
+      "label": "Ver premios",
+      "target": "154:2470",
+      "placement": "first child of Screen content, y16"
+    },
+    {
+      "nodeId": "2:5425",
+      "name": "Add album floating action",
+      "previousY": 536,
+      "newY": 472,
+      "reason": "avoid covering album title after new entry"
+    }
+  ],
+  "observedRoutes": {
+    "collector": [
+      "42:1272",
+      "2:5381",
+      "154:2470",
+      "154:2474",
+      "154:2899",
+      "154:2500",
+      "154:2567",
+      "154:2636",
+      "154:2699",
+      "154:2819"
+    ],
+    "visitor": [
+      "42:1272",
+      "42:1186",
+      "154:2470",
+      "154:2474"
+    ],
+    "albumRegression": [
+      "154:2819",
+      "2:5381",
+      "2:5771"
+    ],
+    "directFlow12": "154:2445"
+  },
+  "limitations": [
+    "Interactive Figma prototype with preset example data",
+    "No HTTP, APK build, or new Android testing in this task",
+    "No complete new API graph audit because MCP quota was exhausted"
+  ],
+  "screenshots": [
+    "01-catalogo-coleccionista.jpg",
+    "02-validacion-campos.jpg",
+    "03-premio-creado.jpg",
+    "04-catalogo-visitante.jpg",
+    "05-flow12-disponible.jpg"
+  ],
+  "date_colombia": "2026-11-26T21:52:57.347517-05:00",
+  "main_url": "https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=42-1272&starting-point-node-id=42-1272&show-proto-sidebar=1&scaling=scale-down&content-scaling=fixed",
+  "hu13_url": "https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2445&starting-point-node-id=154-2445&show-proto-sidebar=1&scaling=scale-down&content-scaling=fixed",
+  "apk_code_changed": false,
+  "screenshots_sha256": {
+    "05-flow12-disponible.jpg": "5ddd29b9afb7e432a296552c458d690be4dea5014c773de14789d09d36a60ad2",
+    "01-catalogo-coleccionista.jpg": "6e9c8a9f5f2fe187699f74e4d2fa24f792c470f3fb6c74e9d4bc8be292f4c829",
+    "03-premio-creado.jpg": "67fcc37a2ffba6316a0a2cf94a3dbcdd4796e86dc1185b5585c78d568e25ac44",
+    "02-validacion-campos.jpg": "8a2903aaf5af7d90120a86141bf73f0231f04fc34a6c1477893114a2e0828194",
+    "04-catalogo-visitante.jpg": "36e6649ffa5e8dc4cd3fb0568066d740e89396b69d8881f4dda3ed5d546415fd"
+  }
+}

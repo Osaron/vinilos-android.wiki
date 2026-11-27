@@ -1,5 +1,11 @@
 # HU13 · Diseño de crear premios y contrato
 
+## Acceso integrado actualizado · 26 nov
+
+[Principal desde selección de rol](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=42-1272&starting-point-node-id=42-1272&show-proto-sidebar=1&scaling=scale-down&content-scaling=fixed) · [Directo a HU13](https://www.figma.com/proto/MkdUukCRycnXvpfRPQj8Tp/Vinilos---Wireframes-UX-UI?node-id=154-2445&starting-point-node-id=154-2445&show-proto-sidebar=1&scaling=scale-down&content-scaling=fixed) · [Recorridos y capturas](HU13-Prototipo-integrado-W8).
+
+Ya se llega a HU13 desde «Ver premios» en Álbumes para coleccionista y visitante. El prototipo utiliza un ejemplo fijo para completar el formulario; la validación HTTP pertenece a los informes Android separados.
+
 Actualizado el **26 de noviembre de 2026**, Colombia. Responsable: Hernán. Issue [#138](https://github.com/Osaron/vinilos-android/issues/138). Estado: **Android integrado en develop6f52aa4 mediante PR144; pruebas y perfilamiento publicados**.
 
 [Resultados Android, CI, integración HU14 y mediciones](HU13-Validacion-y-perfilamiento-Hernan) · [Accesibilidad y límites](Matriz-de-accesibilidad-W8-Hernan). Los apartados de diseño/contrato siguientes documentan el avance original; las referencias a Android pendiente se corrigen abajo con su alcance.

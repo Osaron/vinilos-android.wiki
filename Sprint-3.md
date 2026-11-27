@@ -51,3 +51,6 @@ HU13 integrada en develop6f52aa4 mediante PR144. [Validación postmerge y perfil
 
 
 [Revisión HU14 por Hernán y corrección de confirmación de fecha, PR146](HU14-Revision-Hernan-W8). Corte base6f52aa4 yfix943dd29 separados; CI aprobada enAPI21/29/34 ybackend real; PR146 fusionado en developcc75082;29JVM y8API35 postmerge aprobadas.
+
+
+[HU13: prototipo integrado desde selección de rol, con capturas y recorridos comprobados](HU13-Prototipo-integrado-W8). Actualización de Figma 26 nov; no modifica el APK.

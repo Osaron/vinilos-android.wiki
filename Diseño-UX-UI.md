@@ -50,3 +50,8 @@ Coleccionista y Visitante no tienen las mismas historias de usuario: el Visitant
 - Desde Álbumes, el botón flotante (+) abre el formulario **Crear álbum**; al guardar, regresa al catálogo.
 - Desde Detalle de álbum, "+ Agregar canción" abre el formulario **Agregar canción**; al guardar, regresa al detalle del álbum.
 
+
+
+## HU13 conectada al prototipo principal · 26 nov2026
+
+Desde el enlace principal existente: Seleccionar rol → Álbumes → Ver premios. El acceso funciona en los catálogos de coleccionista y visitante; el flujo de creación ofrece selección de coleccionista y datos de ejemplo. [Informe, enlaces y capturas](HU13-Prototipo-integrado-W8).
