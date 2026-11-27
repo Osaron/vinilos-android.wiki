@@ -22,8 +22,12 @@ Acordadas por el equipo el 14 de noviembre de 2026 para el Sprint 3. Amplían el
 | [HU09](https://github.com/Osaron/vinilos-android/wiki/HU09-Comentar-un-%C3%A1lbum) | Comentar un álbum | Coleccionista | 3 | Sprint 3 | @Osaron |
 | [HU10](https://github.com/Osaron/vinilos-android/wiki/HU10-Agregar-artistas-favoritos) | Agregar artistas favoritos | Coleccionista | 5 | Sprint 3 | @Osaron |
 | [HU12](https://github.com/Osaron/vinilos-android/wiki/HU12-Agregar-m%C3%BAsicos-a-una-banda) | Agregar músicos a una banda | Coleccionista | 3 | Sprint 3 | @Tibisaytarazona |
+| [HU11](Historias-adicionales-W8#hu11--implementación-y-pruebas) | Agregar un álbum a la colección de un coleccionista | Coleccionista | 5 | Sprint 3 · W8 | @Tibisaytarazona |
+| [HU13](HU13-Crear-premio-Diseno-y-contrato) | Crear un premio | Coleccionista | 3 | Sprint 3 · W8 | @h-gordillog |
+| [HU14](Historias-adicionales-W8#hu14--implementación-y-pruebas) | Asignar un premio a un músico o una banda | Coleccionista | 5 | Sprint 3 · W8 | @gandaraco |
+| [HU15](Historias-adicionales-W8#hu15--implementación-y-pruebas) | Agregar un álbum a la discografía de un artista | Coleccionista | 3 | Sprint 3 · W8 | @Osaron |
 
-> **Nota de estimación:** los Story Points corresponden a una estimación inicial del equipo y serán validados mediante Planning Poker. La distribución propuesta permite completar 5 HU acumuladas al finalizar el Sprint 2 y las 8 HU del MVP al finalizar el Sprint 3. Las historias adicionales HU09, HU10 y HU12 suman 11 SP al Sprint 3.
+> **Nota de estimación:** los Story Points corresponden a una estimación inicial del equipo y serán validados mediante Planning Poker. La distribución propuesta permite completar 5 HU acumuladas al finalizar el Sprint 2 y las 8 HU del MVP al finalizar el Sprint 3. Las historias adicionales HU09, HU10 y HU12 suman 11 SP al Sprint 3. La ampliación de W8 (una historia por integrante, acordada el 23 de noviembre) suma 16 SP: HU11 (5) y HU14 (5) por analogía con HU12 más un formulario con validación (precio y estado; premio y fecha), y HU13 (3) y HU15 (3) por analogía con HU12.
 
 
 ## Calendario oficial de cierres
@@ -48,6 +52,7 @@ La distribución busca entregar funcionalidades de forma incremental, cumpliendo
 | Sprint 2 | HU03 – Consultar listado de artistas; HU04 – Consultar información detallada de un artista; HU07 – Crear un álbum | 3 | 11 |
 | Sprint 3 | HU05 – Consultar listado de coleccionistas; HU06 – Consultar información detallada de un coleccionista; HU08 – Asociar tracks con un álbum | 3 | 11 |
 | Sprint 3 · adicionales | HU09 – Comentar un álbum; HU10 – Agregar artistas favoritos; HU12 – Agregar músicos a una banda | 3 | 11 |
+| Sprint 3 · ampliación W8 | HU11 – Agregar un álbum a una colección; HU13 – Crear un premio; HU14 – Asignar un premio a un artista; HU15 – Agregar un álbum a la discografía de un artista | 4 | 16 |
 
 ### Justificación de la distribución
 
