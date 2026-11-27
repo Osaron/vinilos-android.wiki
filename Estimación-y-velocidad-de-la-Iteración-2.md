@@ -15,12 +15,12 @@ La velocidad del alcance comprometido fue de **11 SP**, con tres historias entre
 
 ## Criterio de cómputo
 
-Se cuentan los puntos originales de las historias comprometidas en esta iteración. HU01 y HU02 se contabilizaron en el Sprint 1. Los adelantos HU05, HU06 y HU08 se conservan identificados en el Sprint 3 según la planificación documentada y se excluyen de estos 11 SP. Esta gráfica muestra el cumplimiento del compromiso base del Sprint 2; no representa todo el trabajo adicional realizado durante ese período. La aceptación de esos adelantos deberá conciliarse al cierre del Sprint 3 para evitar duplicar puntos.
+Se cuentan los puntos originales de las historias comprometidas en esta iteración. HU01 y HU02 se contabilizaron en el Sprint 1. Los adelantos HU05, HU06 y HU08 se conservan identificados en el Sprint 3 según la planificación documentada y se excluyen de estos 11 SP. Esta gráfica muestra el cumplimiento del compromiso base del Sprint 2; no representa todo el trabajo adicional realizado durante ese período. La [conciliación del Sprint 3](Estimación-y-velocidad-de-la-Iteración-3) registra esos 11 SP como saldo inicial de su burnup.
 
 ## Reflexión de estimación
 
 El compromiso pasó de 6 SP en el Sprint 1 a 11 SP en el Sprint 2. Se completó el alcance previsto y se adelantaron funcionalidades del siguiente sprint. La capacidad observada debe interpretarse junto con las tareas de integración, compatibilidad, pruebas y publicación del APK. Los puntos son estimaciones relativas y no equivalen a horas trabajadas.
 
-Para el Sprint 3 se registran 11 SP del MVP y 11 SP adicionales. Esa suma es alcance planificado, no una velocidad ya alcanzada. Al cierre se deben conciliar historias aceptadas, adelantos y pendientes antes de informar el resultado final.
+Para el Sprint 3 se registran 11 SP del MVP y 11 SP adicionales. El [seguimiento de cierre](Estimación-y-velocidad-de-la-Iteración-3) detalla los hitos de integración, los adelantos y el alcance base entregado.
 
 [Seguimiento de las tres iteraciones](Velocidad-del-equipo) · [Sprint 2](Sprint-2)

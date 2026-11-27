@@ -4,6 +4,16 @@
 
 Validar el MVP HU05, HU06 y HU08 y las historias adicionales HU09, HU10 y HU12, junto con la regresión de los recorridos ya entregados. Los adelantos de W6 se vuelven a comprobar sobre el APK final del Sprint 3. El [estado por historia](Sprint-3-‐-Historias-de-usuario) distingue ramas intermedias, develop y release.
 
+## Estrategia acumulativa de las tres iteraciones
+
+| Iteración | Qué se incorpora a la regresión de cierre | Fuentes |
+|---|---|---|
+| Sprint 1 | Catálogo y detalle de álbumes (HU01 y HU02). | [Estrategia Sprint 1](Sprint-1-‐-Estrategia-de-pruebas) · [Artefactos Sprint 1](Sprint-1-‐-Artefactos-de-prueba) |
+| Sprint 2 | Listado y detalle de artistas y creación de álbumes (HU03, HU04 y HU07), además de los recorridos del Sprint 1. | [Estrategia Sprint 2](Sprint-2-‐-Estrategia-de-pruebas) · [Artefactos Sprint 2](Sprint-2-‐-Artefactos-de-prueba) |
+| Sprint 3 | Regresión de HU01 a HU08 y ampliaciones de la iteración, con evidencia por historia, entorno y tipo de prueba. | [Matriz MVP W8](Matriz-de-evidencias-del-MVP-W8) · [Artefactos Sprint 3](Sprint-3-‐-Artefactos-de-prueba) · [Ampliaciones W8](Historias-adicionales-W8) |
+
+La estrategia conserva los escenarios de las iteraciones anteriores. La matriz y los artefactos identifican qué recorridos se ejecutaron con Espresso, BackVynils, exploración y herramientas de accesibilidad, y qué evidencia corresponde a cada corte.
+
 ## Niveles de prueba
 
 | Nivel | Alcance | Herramientas y evidencia |
