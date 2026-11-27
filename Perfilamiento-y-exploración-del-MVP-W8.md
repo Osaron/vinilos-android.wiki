@@ -36,3 +36,5 @@ Ejecutar Android Monkey limitado al paquete de Vinilos en un emulador de prueba 
 ## Estado
 
 Quedan por ejecutar y registrar el reconocimiento aleatorio, la exploración sistemática completa y las mediciones pendientes sobre el candidato definitivo. La prueba publicada de W7 acredita arranque, carga del catálogo y apertura del detalle en API 21. [Prueba del APK W7](Corte-de-Vinilos-0.4.0-W8#avance-w7-publicado).
+
+**Actualización 26 de noviembre (Óscar):** el reconocimiento aleatorio ya se ejecutó sobre `develop` `28e2d93` en un emulador Pixel 6 API 34 con BackVynils: semillas 20261122 y 20261123, **500/500 eventos cada una, 0 cierres, 0 ANR** y ningún error de la app en logcat. También se midieron 10 arranques en frío (mediana 2414 ms), la memoria al terminar (79–82 MB de PSS) y los fotogramas. Salidas originales en [`docs/resultados/w8`](https://github.com/Osaron/vinilos-android/tree/develop/docs/resultados/w8) · [Reporte de perfilamiento](Sprint-3-‐-Reporte-de-perfilamiento) · [Resultados en el repositorio](https://github.com/Osaron/vinilos-android/blob/develop/docs/resultados-pruebas-w8.md).
