@@ -51,7 +51,9 @@ La HU11 reutiliza el selector de HU15 desde el detalle del coleccionista activo.
 
 Los 11 chequeos del PR pasaron. El reporte de la prueba instrumentada `guardaDesdeElDetalleYRecargaLaColeccionActiva` registra el resultado aprobado con BackVynils aislado. [Ejecución](https://github.com/Osaron/vinilos-android/actions/runs/45918996889) · [Reporte descargable](https://github.com/Osaron/vinilos-android/actions/runs/45918996889/artifacts/15164011717).
 
-Quedan el enlace a Figma, la verificación de lectura y orden de foco con TalkBack, y el APK final que incluya la HU11. [Plan de pruebas](https://github.com/Osaron/vinilos-android/blob/28e2d93/docs/HU11-plan-pruebas.md).
+En el candidato 0.4.2 del [PR #148](https://github.com/Osaron/vinilos-android/pull/148), la prueba de guardado y recarga de la colección activa volvió a pasar con BackVynils aislado. [Reporte del corte](https://github.com/Osaron/vinilos-android/actions/runs/45921780317/artifacts/15164766364).
+
+Quedan el enlace específico a Figma, la verificación de lectura y orden de foco con TalkBack, y la instalación y publicación del APK final. [Plan de pruebas](https://github.com/Osaron/vinilos-android/blob/28e2d93/docs/HU11-plan-pruebas.md).
 
 ## HU15 · Implementación y pruebas
 
