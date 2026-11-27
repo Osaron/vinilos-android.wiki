@@ -27,4 +27,20 @@ La línea discontinua muestra los **22 puntos de historia (SP) del alcance base*
 
 Los 11 SP de adelantos corresponden al compromiso del Sprint 3 según el [backlog](Backlog-de-producto). Se registran una sola vez porque los 11 SP del Sprint 2 corresponden a HU03, HU04 y HU07. Para interpretar la velocidad, el alcance base entregado suma **22 SP** y el avance desde el punto inicial del Sprint 3 suma **11 SP**. Las ampliaciones W8 HU11, HU13, HU14 y HU15 se integraron al candidato del [PR #148](https://github.com/Osaron/vinilos-android/pull/148) y se registran en [Historias adicionales W8](Historias-adicionales-W8). El total conserva las seis historias con estimaciones documentadas en el compromiso base.
 
+## Ampliación W8 · HU11, HU13, HU14 y HU15
+
+El 23 de noviembre el equipo agregó una historia por integrante. Puntos por analogía con historias ya entregadas: HU11 y HU14 (5) equivalen a HU12 más un formulario con validación (precio y estado; premio y fecha); HU13 y HU15 (3) equivalen a HU12.
+
+| Historia | Responsable | Puntos | Integrada en `develop` (hora de Colombia) | PR |
+|---|---|---:|---|---|
+| HU15 · Álbum para la discografía de un artista | Óscar | 3 | 23 nov | [#142](https://github.com/Osaron/vinilos-android/pull/142) |
+| HU14 · Asignar un premio a un artista | Donaldo | 5 | 25 nov | [#143](https://github.com/Osaron/vinilos-android/pull/143) |
+| HU13 · Crear un premio | Hernán | 3 | 26 nov | [#144](https://github.com/Osaron/vinilos-android/pull/144) |
+| HU11 · Álbum para una colección | Tibisay | 5 | 26 nov | [#145](https://github.com/Osaron/vinilos-android/pull/145) |
+| **Total ampliación** | | **16** | | Release v0.4.2-w8 · [PR #148](https://github.com/Osaron/vinilos-android/pull/148) |
+
+![Burnup del Sprint 3 con la ampliación de W8](https://raw.githubusercontent.com/Osaron/vinilos-android/develop/docs/graficas/burnup-sprint-3.png)
+
+**Velocidad total del Sprint 3: 38 SP** (22 del compromiso base + 16 de la ampliación), todos integrados el 26 de noviembre. [Burndown de los tres sprints](Velocidad-del-equipo#burndown-de-los-tres-sprints).
+
 [Comparación de las tres iteraciones](Velocidad-del-equipo) · [Sprint 3](Sprint-3)
