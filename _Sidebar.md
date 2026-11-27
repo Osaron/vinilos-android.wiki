@@ -24,6 +24,7 @@
 - [Acta 5 · Avance del Sprint 2, semana 5](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-05--avance-del-sprint-2-semana-5)
 - [Acta 6 · Cierre del Sprint 2, semana 6](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-06--cierre-del-sprint-2-semana-6)
 - [Acta 7 · Planeación del Sprint 3, semana 7](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-07--planeaci%C3%B3n-del-sprint-3-semana-7)
+- [Acta 8 · Entrega final de Vinilos, semana 8](https://github.com/Osaron/vinilos-android/wiki/Actas-de-reuni%C3%B3n#acta-08--entrega-final-de-vinilos-semana-8)
 
 ### Sprints de desarrollo
 
@@ -47,6 +48,8 @@
   - [[Estrategia de pruebas|Sprint 3 ‐ Estrategia de pruebas]]
   - [[Artefactos de prueba|Sprint 3 ‐ Artefactos de prueba]]
   - [[Análisis de accesibilidad|Sprint 3 ‐ Análisis de accesibilidad]]
+  - [[Reporte de perfilamiento|Sprint 3 ‐ Reporte de perfilamiento]]
+  - [[Microoptimizaciones y buenas prácticas|Sprint 3 ‐ Microoptimizaciones y buenas prácticas]]
   - [[Retrospectiva|Sprint 3 ‐ Retrospectiva]]
   - [[Gráfica de velocidad|Estimación y velocidad de la Iteración 3]]
 
