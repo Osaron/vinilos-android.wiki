@@ -9,6 +9,23 @@ Registro de coordinación del **ChatGP Team**. Las reuniones se realizan por **S
 | 5 | Lunes 2 de noviembre · 7:00–9:00 p. m.; domingo 8 de noviembre · 12:00–1:00 p. m. (Colombia) | [Acta 05](#acta-05--avance-del-sprint-2-semana-5) |
 | 6 | Lunes 9 de noviembre de 2026 · 7:00–9:00 p. m.; domingo 15 de noviembre de 2026 · 7:00–9:00 p. m. | [Acta 06](#acta-06--cierre-del-sprint-2-semana-6) |
 | 7 | Lunes 16 de noviembre de 2026 · 6:00–8:00 p. m. | [Acta 07](#acta-07--planeación-del-sprint-3-semana-7) |
+| 8 | Jueves 26 de noviembre de 2026 · 8:20–10:30 p. m. | [Acta 08](#acta-08--entrega-final-de-vinilos-semana-8) |
+
+## Acta 08 · Entrega final de Vinilos, semana 8
+
+| Campo | Información |
+|---|---|
+| Fecha y horario | Jueves 26 de noviembre de 2026, de 8:20 a 10:30 p. m., hora de Colombia. Duración de 2 horas y 10 minutos. |
+| Medio | Reunión de Slack con pantalla compartida. |
+| Participantes | Tibisay Paola Tarazona Uribe, Donaldo Andrés Gándara Correa, Hernán Enrique Gordillo Garzón y Óscar Andrés Rondón Estupiñán. |
+| Propósito | Reunir al equipo para hacer la entrega final del proyecto Vinilos. |
+
+Durante la sesión se compartió el catálogo de álbumes de Vinilos en el emulador Android. Como parte de las validaciones de cierre, se comprobó que HU11 permite buscar y seleccionar un álbum, ingresar el precio y guardarlo en la colección activa. BackVynils confirmó el guardado. Tibisay confirmó que la voz de TalkBack se escuchó con claridad durante la validación.
+
+### Evidencia de la reunión
+
+![Reunión de entrega final de Vinilos en Slack con el catálogo de álbumes en el emulador](https://raw.githubusercontent.com/wiki/Osaron/vinilos-android/evidencia/w8/reunion-entrega-final-2026-11-26.png)
+
 
 ## Acta 07 · Planeación del Sprint 3, semana 7
 
